@@ -1,0 +1,182 @@
+=== 1
+<p>Oblicz \(\dfrac{\log_35\cdot\log_{25}27}{\log_7\sqrt[6]{49}}\).</p>
+--- rozw
+<div class="rule"><p>\(\log_{a^m}b^n=\dfrac nm\log_ab\), \(\log_ab\cdot\log_ba=1\).</p></div>
+<h4>Krok 1. Licznik</h4>
+\[\log_{25}27=\log_{5^2}3^3=\frac32\log_53,\qquad\log_35\cdot\tfrac32\log_53=\frac32\]
+<h4>Krok 2. Mianownik</h4>
+\[\log_7\sqrt[6]{49}=\log_77^{2/6}=\frac13\]
+<h4>Krok 3</h4>
+\[\frac{3/2}{1/3}=\frac92\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac92\).</p></div>
+
+=== 2.1
+<p>\(g(x)=\left|-\frac14x^2+3x-5\right|\). Wyznacz zbiór wartości funkcji \(g\) w przedziale \([9,11]\).</p>
+<img src="data/img/probna-2022-grudzien-2.png" alt="Wykres funkcji g">
+--- rozw
+<div class="rule"><p>Najpierw badamy wyrażenie w środku modułu, potem odbijamy wartości ujemne.</p></div>
+<h4>Krok 1. Funkcja wewnętrzna</h4>
+<p>\(h(x)=-\frac14x^2+3x-5\) ma wierzchołek w \(x=6\), więc w \([9,11]\) maleje.</p>
+<h4>Krok 2. Krańce</h4>
+\[h(9)=\frac74,\qquad h(11)=-\frac94\]
+<p>\(h\) przyjmuje wszystkie wartości z \([-\frac94,\frac74]\).</p>
+<h4>Krok 3. Moduł</h4>
+<p>\(|h|\) przyjmuje wartości od \(0\) (bo \(h(10)=0\)) do większej z liczb \(\frac74,\frac94\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(\left[0,\dfrac94\right]\).</p></div>
+
+=== 2.2
+<p>\(g(x)=\left|-\frac14x^2+3x-5\right|\). Wyznacz wszystkie \(m\), dla których równanie \(g(x)=|m|\) ma dokładnie dwa rozwiązania dodatnie.</p>
+<img src="data/img/probna-2022-grudzien-2.png" alt="Wykres funkcji g">
+--- rozw
+<div class="rule"><p>Liczba rozwiązań równania \(g(x)=c\) to liczba punktów wspólnych wykresu z prostą poziomą \(y=c\).</p></div>
+<h4>Krok 1. Ważne punkty</h4>
+<p>Miejsca zerowe: \(2\) i \(10\). Szczyt „garbu”: \(g(6)=4\). \(g(0)=5\).</p>
+<h4>Krok 2. Liczba dodatnich rozwiązań dla c = |m|</h4>
+<ul><li>\(c=0\): \(x=2,10\) – dwa.</li>
+<li>\(0\lt c\lt4\): cztery.</li>
+<li>\(c=4\): trzy.</li>
+<li>\(4\lt c\lt5\): dwa (jedno w \((0,2)\), jedno za \(10\)).</li>
+<li>\(c\ge5\): jedno.</li></ul>
+<h4>Krok 3</h4>
+<p>\(|m|=0\) lub \(|m|\in(4,5)\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(-5,-4)\cup\{0\}\cup(4,5)\).</p></div>
+
+=== 3
+<p>Wykaż, że dla \(x+y\ge1\) prawdziwa jest nierówność \(x^3+2xy+y^3\ge x^2+xy(x+y)+y^2\).</p>
+--- rozw
+<div class="rule"><p>\(x^3+y^3=(x+y)(x^2-xy+y^2)\), \((x-y)^2=x^2-2xy+y^2\).</p></div>
+<h4>Krok 1. Wszystko na lewo</h4>
+\[(x^3+y^3-x^2y-xy^2)-(x^2-2xy+y^2)\ge0\]
+<h4>Krok 2. Rozkład</h4>
+\[(x+y)(x-y)^2-(x-y)^2=(x-y)^2(x+y-1)\ge0\]
+<h4>Krok 3. Znak</h4>
+<p>\((x-y)^2\ge0\) i z założenia \(x+y-1\ge0\).</p>
+<div class="wynik"><p>Iloczyn jest nieujemny. Co kończy dowód.</p></div>
+
+=== 4
+<p>Prawdopodobieństwo, że torebka herbaty ma niedowagę, wynosi \(0{,}1\). Wybrano \(20\) torebek. Oblicz prawdopodobieństwo, że będą wśród nich co najwyżej dwie z niedowagą. Zaokrąglij do setnych.</p>
+--- rozw
+<div class="rule"><p><b>Schemat Bernoulliego:</b> \(P_n(k)=\binom nk p^k(1-p)^{n-k}\).</p></div>
+<h4>Krok 1</h4>
+\[P=0{,}9^{20}+20\cdot0{,}1\cdot0{,}9^{19}+\binom{20}2\cdot0{,}01\cdot0{,}9^{18}\]
+<h4>Krok 2. Wyłączamy 0,9¹⁸</h4>
+\[P=0{,}9^{18}(0{,}81+1{,}8+1{,}9)=0{,}9^{18}\cdot4{,}51\approx0{,}1501\cdot4{,}51\approx0{,}677\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(0{,}68\).</p></div>
+
+=== 5
+<p>Rozwiąż równanie \(6\sin x+2\sqrt3\cos x+3\operatorname{tg}x+\sqrt3=0\).</p>
+--- rozw
+<div class="rule"><p>\(\operatorname{tg}x=\dfrac{\sin x}{\cos x}\), \(\cos x\ne0\).</p></div>
+<h4>Krok 1. Mnożymy przez cos x</h4>
+\[6\sin x\cos x+2\sqrt3\cos^2x+3\sin x+\sqrt3\cos x=0\]
+<h4>Krok 2. Grupujemy</h4>
+\[2\sqrt3\cos x(\sqrt3\sin x+\cos x)+\sqrt3(\sqrt3\sin x+\cos x)=0\]
+\[\sqrt3\,(\sqrt3\sin x+\cos x)(2\cos x+1)=0\]
+<h4>Krok 3. Przypadki</h4>
+<p>\(\sqrt3\sin x=-\cos x\), czyli \(\operatorname{tg}x=-\frac{\sqrt3}{3}\): \(x=-\frac\pi6+k\pi\).</p>
+<p>\(\cos x=-\frac12\): \(x=\pm\frac{2\pi}{3}+2k\pi\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=-\dfrac\pi6+k\pi\) lub \(x=\pm\dfrac{2\pi}3+2k\pi\).</p></div>
+
+=== 6
+<p>W trójkącie \(ABC\) dwusieczne przecinają boki \(BC,AC,AB\) w punktach \(K,L,M\) i przecinają się w \(P\). Na czworokątach \(CLPK\) i \(BKPM\) można opisać okrąg. Udowodnij, że trójkąt \(ABC\) jest równoboczny.</p>
+--- rozw
+<div class="rule"><p>W czworokącie wpisanym w okrąg przeciwległe kąty sumują się do \(180^\circ\). Kąty wierzchołkowe są równe.</p></div>
+<h4>Krok 1. Kąt między dwusiecznymi</h4>
+\[\angle APB=180^\circ-\tfrac A2-\tfrac B2=90^\circ+\tfrac C2\]
+<h4>Krok 2. Czworokąt CLPK</h4>
+<p>\(\angle LPK=\angle APB\) (wierzchołkowe). Zatem \(90^\circ+\frac C2+C=180^\circ\), więc \(C=60^\circ\).</p>
+<h4>Krok 3. Czworokąt BKPM</h4>
+<p>\(\angle KPM=\angle APC=90^\circ+\frac B2\). Zatem \(90^\circ+\frac B2+B=180^\circ\), więc \(B=60^\circ\).</p>
+<div class="wynik"><p>Wtedy też \(A=60^\circ\): trójkąt jest równoboczny. Co kończy dowód.</p></div>
+
+=== 7
+<p>Przeciętny koszt litra oleju przy produkcji \(480+x\) litrów to \(K(x)=\dfrac{22x^2-621{,}5x+23430}{480+x}\), \(x\in[0,50]\). Ile litrów dziennie produkować, żeby koszt był najmniejszy? Oblicz go.</p>
+--- rozw
+<div class="rule"><p><b>Pochodna ilorazu.</b> Minimum: pochodna zmienia znak z minusa na plus.</p></div>
+<h4>Krok 1. Licznik pochodnej</h4>
+\[(44x-621{,}5)(480+x)-(22x^2-621{,}5x+23430)=22x^2+21120x-321750\]
+<h4>Krok 2. Miejsce zerowe</h4>
+<p>Dzielimy przez \(22\): \(x^2+960x-14625=0\), \(\Delta=980100=990^2\), \(x=15\) (drugi pierwiastek ujemny).</p>
+<h4>Krok 3. Znak</h4>
+<p>Na \([0,15)\) pochodna ujemna, na \((15,50]\) dodatnia: minimum w \(x=15\).</p>
+<h4>Krok 4. Wartość</h4>
+\[K(15)=\frac{19057{,}5}{495}=38{,}5\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(495\) litrów; najmniejszy koszt \(38{,}50\) zł za litr.</p></div>
+
+=== 8
+<p>Rozwiąż nierówność \(\dfrac{x-1}{x^2-4}-\dfrac1{2-x}\ge\dfrac3{2+x}+2\).</p>
+--- rozw
+<div class="rule"><p>Nie mnożymy przez wyrażenie o nieznanym znaku. Przenosimy wszystko na jedną stronę; \(\frac LM\ge0\Leftrightarrow L\cdot M\ge0\) i \(M\ne0\).</p></div>
+<h4>Krok 1. Dziedzina</h4>
+<p>\(x\ne\pm2\).</p>
+<h4>Krok 2. Wspólny mianownik</h4>
+<p>\(-\frac1{2-x}=\frac1{x-2}\):</p>
+\[\frac{(x-1)+(x+2)-3(x-2)-2(x^2-4)}{x^2-4}\ge0\]
+\[\frac{-2x^2-x+15}{x^2-4}\ge0\]
+<h4>Krok 3. Rozkład</h4>
+\[-(2x-5)(x+3)(x-2)(x+2)\ge0\ \Leftrightarrow\ (2x-5)(x+3)(x-2)(x+2)\le0\]
+<h4>Krok 4. Siatka znaków</h4>
+<p>Pierwiastki: \(-3,-2,2,\frac52\). Wyrażenie \(\le0\) na \([-3,-2]\) i \([2,\frac52]\); usuwamy \(\pm2\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in[-3,-2)\cup\left(2,\dfrac52\right]\).</p></div>
+
+=== 9
+<p>Wyznacz wszystkie \(m\), dla których równanie \(x^2-(m-4)x+m^2-7m+12=0\) ma dwa różne rozwiązania spełniające \(x_1^3+x_2^3\lt5x_1^2x_2+5x_1x_2^2\).</p>
+--- rozw
+<div class="rule"><p>\(s=x_1+x_2\), \(p=x_1x_2\): \(x_1^3+x_2^3=s^3-3ps\), \(x_1^2x_2+x_1x_2^2=ps\).</p></div>
+<h4>Krok 1. Wyróżnik</h4>
+\[\Delta=(m-4)^2-4(m-3)(m-4)=(m-4)(8-3m)\gt0\ \Rightarrow\ m\in\left(\tfrac83,4\right)\]
+<h4>Krok 2. Nierówność</h4>
+\[s^3-3ps\lt5ps\ \Leftrightarrow\ s(s^2-8p)\lt0\]
+<p>\(s=m-4\lt0\) w dziedzinie, więc musi być \(s^2-8p\gt0\).</p>
+<h4>Krok 3</h4>
+\[(m-4)^2-8(m-3)(m-4)=(m-4)(20-7m)\gt0\]
+<p>\(m-4\lt0\), więc \(20-7m\lt0\), \(m\gt\frac{20}{7}\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in\left(\dfrac{20}7,4\right)\).</p></div>
+
+=== 10
+<p>Ostrosłup prawidłowy czworokątny ma krawędź podstawy \(a\). Ściana boczna jest nachylona do podstawy pod kątem \(\alpha\), \(\cos\alpha=\frac{\sqrt{10}}{10}\). Przez krawędź \(BC\) poprowadzono płaszczyznę \(\pi\) prostopadłą do ściany \(SAD\). Narysuj przekrój, nazwij go i oblicz pole.</p>
+--- rozw
+<div class="rule"><p>Patrzymy na przekrój przez wierzchołek \(S\) i środki \(M\) (krawędzi \(AD\)) oraz \(N\) (krawędzi \(BC\)). Podobieństwo trójkątów.</p></div>
+<h4>Krok 1. Rysunek</h4>
+<p>Narysuj ostrosłup. Na ścianie \(SAD\) poprowadź odcinek \(PQ\parallel AD\) przez punkt \(E\) leżący na \(SM\) tak, że \(NE\perp SM\). Przekrój \(BCQP\) to <b>trapez równoramienny</b>.</p>
+<h4>Krok 2. Trójkąt SMN</h4>
+<p>\(\cos\alpha=\frac1{\sqrt{10}}\), więc \(\sin\alpha=\frac3{\sqrt{10}}\). Wysokość ściany: \(|SM|=\dfrac{a/2}{\cos\alpha}=\dfrac{a\sqrt{10}}{2}\), \(|MN|=a\).</p>
+<h4>Krok 3. Wysokość trapezu NE</h4>
+\[|NE|=|MN|\sin\alpha=\frac{3a}{\sqrt{10}},\qquad|ME|=|MN|\cos\alpha=\frac{a}{\sqrt{10}}\]
+<h4>Krok 4. Górna podstawa PQ</h4>
+\[|SE|=\frac{a\sqrt{10}}{2}-\frac a{\sqrt{10}}=\frac{4a}{\sqrt{10}},\qquad\frac{|PQ|}{|AD|}=\frac{|SE|}{|SM|}=\frac45\]
+<h4>Krok 5. Pole</h4>
+\[P=\frac{a+\frac45a}{2}\cdot\frac{3a}{\sqrt{10}}=\frac{27a^2}{10\sqrt{10}}=\frac{27\sqrt{10}}{100}a^2\]
+<div class="wynik"><p><b>Odpowiedź:</b> trapez równoramienny o polu \(\dfrac{27\sqrt{10}}{100}a^2\).</p></div>
+
+=== 11
+<p>Trapez \(ABCD\) o podstawach \(AB\gt CD\) i ramieniu \(|BC|=6\) jest wpisany w okrąg o promieniu \(5\). \(\dfrac{\sin\angle BAC}{\sin\angle ABC}=\dfrac58\). Oblicz pole i obwód.</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie sinusów:</b> \(\dfrac{a}{\sin\alpha}=2R\). Trapez wpisany w okrąg jest równoramienny.</p></div>
+<h4>Krok 1. Przekątna</h4>
+\[\frac{|BC|}{|AC|}=\frac{\sin\angle BAC}{\sin\angle ABC}=\frac58\ \Rightarrow\ |AC|=\frac{48}5\]
+<h4>Krok 2. Sinusy i cosinusy</h4>
+\[\sin B=\frac{|AC|}{10}=\frac{24}{25},\ \cos B=\frac7{25}\qquad\sin A_1=\frac{6}{10}=\frac35,\ \cos A_1=\frac45\]
+<p>(\(A_1=\angle BAC\); \(B\) jest ostry, bo leży przy dłuższej podstawie.)</p>
+<h4>Krok 3. Podstawa AB</h4>
+\[\sin C_1=\sin(A_1+B)=\frac35\cdot\frac7{25}+\frac45\cdot\frac{24}{25}=\frac{117}{125},\qquad|AB|=10\sin C_1=\frac{234}{25}\]
+<h4>Krok 4. CD i wysokość</h4>
+\[|CD|=|AB|-2\cdot6\cos B=\frac{234}{25}-\frac{84}{25}=6,\qquad h=6\sin B=\frac{144}{25}\]
+<h4>Krok 5</h4>
+\[P=\frac{\frac{234}{25}+6}{2}\cdot\frac{144}{25}=\frac{27648}{625},\qquad L=\frac{234}{25}+18=\frac{684}{25}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(P=\dfrac{27648}{625}\), \(L=\dfrac{684}{25}\).</p></div>
+
+=== 12
+<p>Prosta \(k: x+y-9=0\) przecina parabolę \(y=\frac14x^2-\frac32x+\frac14\) w punktach \(A\) (\(x_A\gt0\)) i \(B\) (\(x_B\lt0\)). Prosta \(l\parallel k\) jest styczna do paraboli w punkcie \(C\). Oblicz odległość \(C\) od \(k\) i pole trójkąta \(ABC\).</p>
+--- rozw
+<div class="rule"><p>Współczynnik kierunkowy stycznej to pochodna. Proste równoległe mają ten sam współczynnik.</p></div>
+<h4>Krok 1. Punkty A, B</h4>
+\[9-x=\tfrac14x^2-\tfrac32x+\tfrac14\ \Rightarrow\ x^2-2x-35=0\ \Rightarrow\ x=7,-5\]
+<p>\(A=(7,2)\), \(B=(-5,14)\), \(|AB|=12\sqrt2\).</p>
+<h4>Krok 2. Punkt C</h4>
+\[y'=\tfrac12x-\tfrac32=-1\ \Rightarrow\ x=1,\quad y=-1,\quad C=(1,-1)\]
+<h4>Krok 3. Odległość</h4>
+\[d=\frac{|1-1-9|}{\sqrt2}=\frac{9\sqrt2}{2}\]
+<h4>Krok 4. Pole</h4>
+\[P=\frac12\cdot12\sqrt2\cdot\frac{9\sqrt2}{2}=54\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(d=\dfrac{9\sqrt2}2\), \(P=54\).</p></div>

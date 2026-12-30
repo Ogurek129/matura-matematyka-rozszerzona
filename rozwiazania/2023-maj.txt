@@ -1,0 +1,177 @@
+=== 1
+<p>Masa substancji na początku to \(4\) g. Po każdej dobie ubywa \(19\%\) masy z końca poprzedniej doby. Wyznacz wzór \(m(t)\) po \(t\) pełnych dobach i oblicz, po ilu dobach masa po raz pierwszy będzie mniejsza od \(1{,}5\) g.</p>
+--- rozw
+<div class="rule"><p>Ubytek o \(19\%\) to pomnożenie przez \(1-0{,}19=0{,}81\). Po \(t\) dobach mnożymy przez \(0{,}81^t\).</p></div>
+<h4>Krok 1. Wzór</h4>
+\[m(t)=4\cdot(0{,}81)^t\]
+<h4>Krok 2. Nierówność</h4>
+\[4\cdot0{,}81^t\lt1{,}5\ \Leftrightarrow\ 0{,}81^t\lt0{,}375\]
+<h4>Krok 3. Sprawdzamy kolejne t</h4>
+<p>Funkcja \(0{,}81^t\) maleje. \(0{,}81^4\approx0{,}4305\) (za dużo), \(0{,}81^5\approx0{,}3487\) (już mniej).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m(t)=4\cdot0{,}81^t\); po \(5\) dobach.</p></div>
+
+=== 2
+<p>Tomek i Romek grają pięć partii szachów. Prawdopodobieństwo wygrania partii przez Tomka to \(\frac14\). Oblicz prawdopodobieństwo, że Tomek wygra co najmniej cztery partie.</p>
+--- rozw
+<div class="rule"><p><b>Schemat Bernoulliego:</b> \(P_n(k)=\binom nk p^k(1-p)^{n-k}\).</p></div>
+<h4>Krok 1</h4>
+<p>„Co najmniej cztery” to \(k=4\) lub \(k=5\).</p>
+<h4>Krok 2</h4>
+\[P=\binom54\left(\tfrac14\right)^4\cdot\tfrac34+\left(\tfrac14\right)^5=\frac{15}{1024}+\frac1{1024}=\frac{16}{1024}=\frac1{64}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac1{64}\).</p></div>
+
+=== 3
+<p>\(f(x)=\dfrac{3x^2-2x}{x^2+2x+8}\). Punkt \(P=(x_0,3)\) należy do wykresu. Oblicz \(x_0\) i wyznacz równanie stycznej w \(P\).</p>
+--- rozw
+<div class="rule"><p><b>Pochodna ilorazu:</b> \(\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\). <b>Styczna:</b> \(y=f'(x_0)(x-x_0)+f(x_0)\).</p></div>
+<h4>Krok 1. x₀</h4>
+<p>Mianownik jest zawsze dodatni (\(\Delta\lt0\)).</p>
+\[3x^2-2x=3x^2+6x+24\ \Rightarrow\ x_0=-3\]
+<h4>Krok 2. Pochodna w −3</h4>
+\[f'(x)=\frac{(6x-2)(x^2+2x+8)-(3x^2-2x)(2x+2)}{(x^2+2x+8)^2}\]
+\[f'(-3)=\frac{(-20)\cdot11-33\cdot(-4)}{121}=\frac{-88}{121}=-\frac8{11}\]
+<h4>Krok 3. Styczna</h4>
+\[y=-\frac8{11}(x+3)+3=-\frac8{11}x+\frac9{11}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x_0=-3\), \(y=-\dfrac8{11}x+\dfrac9{11}\).</p></div>
+
+=== 4
+<p>Liczby \(x,y\) spełniają równanie \(x+y=4\) i nierówność \(x^3-x^2y\le xy^2-y^3\). Wykaż, że \(x=2\) i \(y=2\).</p>
+--- rozw
+<div class="rule"><p>\(x^3+y^3=(x+y)(x^2-xy+y^2)\), \((x-y)^2\ge0\).</p></div>
+<h4>Krok 1. Na jedną stronę</h4>
+\[x^3+y^3-x^2y-xy^2\le0\]
+<h4>Krok 2. Rozkład</h4>
+\[(x+y)(x^2-xy+y^2)-xy(x+y)=(x+y)(x-y)^2\le0\]
+<h4>Krok 3. Wniosek</h4>
+<p>\(x+y=4\), więc \(4(x-y)^2\le0\). Kwadrat nie może być ujemny, więc \((x-y)^2=0\), czyli \(x=y\).</p>
+<div class="wynik"><p>Z \(x+y=4\) dostajemy \(x=y=2\). Co kończy dowód.</p></div>
+
+=== 5
+<p>W trójkącie prostokątnym \(ABC\): \(|\angle ABC|=90^\circ\), \(|\angle CAB|=60^\circ\). Punkty \(K\in AB\), \(L\in BC\) i \(|BK|=|BL|=1\). Odcinek \(KL\) przecina wysokość \(BD\) w punkcie \(N\), \(|AD|=2\). Wykaż, że \(|ND|=\sqrt3+1\).</p>
+<img src="data/img/2023-maj-5.png" alt="Trójkąt prostokątny z wysokością BD i odcinkiem KL">
+--- rozw
+<div class="rule"><p><b>Twierdzenie sinusów:</b> \(\dfrac{a}{\sin\alpha}=\dfrac{b}{\sin\beta}\). \(\sin105^\circ=\sin(60^\circ+45^\circ)=\dfrac{\sqrt6+\sqrt2}4\).</p></div>
+<h4>Krok 1. Długość BD</h4>
+<p>W trójkącie \(ABD\) (kąt prosty przy \(D\), \(60^\circ\) przy \(A\)): \(|BD|=|AD|\operatorname{tg}60^\circ=2\sqrt3\), a \(\angle ABD=30^\circ\).</p>
+<h4>Krok 2. Trójkąt BKN</h4>
+<p>\(|BK|=|BL|\) i kąt przy \(B\) jest prosty, więc \(\angle BKL=45^\circ\). W trójkącie \(BKN\): kąt przy \(B\) to \(30^\circ\), przy \(K\) to \(45^\circ\), przy \(N\) więc \(105^\circ\).</p>
+<h4>Krok 3. BN</h4>
+\[\frac{|BN|}{\sin45^\circ}=\frac{|BK|}{\sin105^\circ}\ \Rightarrow\ |BN|=\frac{\sqrt2/2}{(\sqrt6+\sqrt2)/4}=\frac{2}{\sqrt3+1}=\sqrt3-1\]
+<h4>Krok 4. ND</h4>
+<div class="wynik">\[|ND|=|BD|-|BN|=2\sqrt3-(\sqrt3-1)=\sqrt3+1\]<p>Co kończy dowód.</p></div>
+
+=== 6
+<p>Rozwiąż równanie \(4\sin(4x)\cos(6x)=2\sin(10x)+1\).</p>
+--- rozw
+<div class="rule"><p>\(2\sin\alpha\cos\beta=\sin(\alpha+\beta)+\sin(\alpha-\beta)\).</p></div>
+<h4>Krok 1. Lewa strona</h4>
+\[4\sin4x\cos6x=2(\sin10x+\sin(-2x))=2\sin10x-2\sin2x\]
+<h4>Krok 2. Upraszczamy</h4>
+\[-2\sin2x=1\ \Rightarrow\ \sin2x=-\frac12\]
+<h4>Krok 3</h4>
+\[2x=\frac{7\pi}6+2k\pi\quad\text{lub}\quad2x=\frac{11\pi}{6}+2k\pi\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=\dfrac{7\pi}{12}+k\pi\) lub \(x=\dfrac{11\pi}{12}+k\pi\), \(k\in\mathbb Z\).</p></div>
+
+=== 7
+<p>Sześcian \(ABCDEFGH\) ma krawędź \(6\). \(S\) to punkt przecięcia przekątnych \(AH\) i \(DE\) ściany \(ADHE\). Oblicz wysokość trójkąta \(SBH\) poprowadzoną z \(S\) na bok \(BH\).</p>
+<img src="data/img/2023-maj-7.png" alt="Sześcian z punktem S">
+--- rozw
+<div class="rule"><p>Wprowadzamy współrzędne w przestrzeni. Spodek wysokości \(T\) leży na \(BH\) i \(\overrightarrow{ST}\cdot\overrightarrow{BH}=0\).</p></div>
+<h4>Krok 1. Współrzędne</h4>
+<p>\(B=(6,0,0)\), \(H=(0,6,6)\), \(S=(0,3,3)\) (środek ściany).</p>
+<h4>Krok 2. Punkt na BH</h4>
+<p>\(\overrightarrow{BH}=6\cdot[-1,1,1]\), więc \(T=(6-t,\ t,\ t)\), a \(\overrightarrow{ST}=[6-t,\ t-3,\ t-3]\).</p>
+<h4>Krok 3. Prostopadłość</h4>
+\[-(6-t)+(t-3)+(t-3)=0\ \Rightarrow\ 3t=12\ \Rightarrow\ t=4\]
+<h4>Krok 4. Długość</h4>
+\[\overrightarrow{ST}=[2,1,1],\qquad|ST|=\sqrt{4+1+1}=\sqrt6\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\sqrt6\).</p></div>
+
+=== 8
+<p>Czworokąt \(ABCD\), \(|BC|=4\), \(|CD|=5\), jest opisany na okręgu. Przekątna \(AC\) tworzy z bokiem \(BC\) kąt \(60^\circ\), a z bokiem \(AB\) kąt ostry o sinusie \(\frac14\). Oblicz obwód.</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie sinusów.</b> W czworokącie opisanym na okręgu \(|AB|+|CD|=|BC|+|AD|\).</p></div>
+<h4>Krok 1. Trójkąt ABC</h4>
+<p>Kąt przy \(C\) to \(60^\circ\) (naprzeciw \(AB\)), sinus kąta przy \(A\) to \(\frac14\) (naprzeciw \(BC\)):</p>
+\[\frac{|AB|}{\sin60^\circ}=\frac{4}{1/4}\ \Rightarrow\ |AB|=16\cdot\frac{\sqrt3}{2}=8\sqrt3\]
+<h4>Krok 2. Obwód</h4>
+\[L=2(|AB|+|CD|)=2(8\sqrt3+5)\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(16\sqrt3+10\).</p></div>
+
+=== 9
+<p>Rozwiąż nierówność \(\sqrt{x^2+4x+4}\lt\dfrac{25}3-\sqrt{x^2-6x+9}\).</p>
+--- rozw
+<div class="rule"><p>\(\sqrt{a^2}=|a|\).</p></div>
+<h4>Krok 1</h4>
+\[|x+2|+|x-3|\lt\frac{25}{3}\]
+<h4>Krok 2. Trzy przedziały</h4>
+<p>\(x\lt-2\): \(-2x+1\lt\frac{25}3\Rightarrow x\gt-\frac{11}3\).</p>
+<p>\(-2\le x\le3\): lewa strona równa \(5\lt\frac{25}3\) – zawsze prawda.</p>
+<p>\(x\gt3\): \(2x-1\lt\frac{25}3\Rightarrow x\lt\frac{14}3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left(-\dfrac{11}3,\dfrac{14}{3}\right)\).</p></div>
+
+=== 10
+<p>\(K_1\) to kwadrat o boku \(a\). Każdy następny \(K_n\) ma wierzchołki na bokach \(K_{n-1}\), dzieląc je w stosunku \(1:3\). Obwody tworzą ciąg geometryczny. Oblicz sumę wszystkich obwodów.</p>
+<img src="data/img/2023-maj-10.png" alt="Kwadraty wpisane jeden w drugi">
+--- rozw
+<div class="rule"><p>Suma nieskończonego ciągu geometrycznego: \(S=\dfrac{b_1}{1-q}\), \(|q|\lt1\).</p></div>
+<h4>Krok 1. Bok K₂</h4>
+<p>Wierzchołki dzielą bok na części \(\frac a4\) i \(\frac{3a}4\). Z Pitagorasa:</p>
+\[a_2=\sqrt{\left(\tfrac a4\right)^2+\left(\tfrac{3a}4\right)^2}=\frac{a\sqrt{10}}{4}\]
+<h4>Krok 2. Iloraz</h4>
+\[q=\frac{\sqrt{10}}4\approx0{,}79\lt1\]
+<h4>Krok 3. Suma obwodów</h4>
+\[S=\frac{4a}{1-\frac{\sqrt{10}}4}=\frac{16a}{4-\sqrt{10}}=\frac{16a(4+\sqrt{10})}{16-10}=\frac{8a(4+\sqrt{10})}{3}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(S=\dfrac{8a(4+\sqrt{10})}{3}\).</p></div>
+
+=== 11
+<p>Wyznacz wszystkie \(m\ne2\), dla których równanie \(x^2+4x-\dfrac{m-3}{m-2}=0\) ma dwa różne rozwiązania spełniające \(x_1^3+x_2^3\gt-28\).</p>
+--- rozw
+<div class="rule"><p><b>Viète:</b> \(s=x_1+x_2\), \(p=x_1x_2\). \(x_1^3+x_2^3=s^3-3ps\). Nierówność z ułamkiem \(\frac{L}{M}\gt0\) zamieniamy na \(L\cdot M\gt0\).</p></div>
+<h4>Krok 1. Dwa pierwiastki</h4>
+\[\Delta=16+4\cdot\frac{m-3}{m-2}\gt0\ \Leftrightarrow\ \frac{5m-11}{m-2}\gt0\ \Rightarrow\ m\in(-\infty,2)\cup\left(\tfrac{11}5,\infty\right)\]
+<h4>Krok 2. Warunek</h4>
+<p>\(s=-4\), \(p=-\frac{m-3}{m-2}\).</p>
+\[x_1^3+x_2^3=-64+12p\gt-28\ \Rightarrow\ p\gt3\]
+\[-\frac{m-3}{m-2}\gt3\ \Leftrightarrow\ \frac{4m-9}{m-2}\lt0\ \Rightarrow\ m\in\left(2,\tfrac94\right)\]
+<h4>Krok 3. Część wspólna</h4>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in\left(\dfrac{11}5,\dfrac94\right)\).</p></div>
+
+=== 12.1
+<p>Wykaż, że dla \(x\gt0\) wyrażenie \(81^{\log_3x}+\dfrac{2\log_2\sqrt{27}\cdot\log_32}{3}\cdot x^2-6x\) można przekształcić do postaci \(x^4+x^2-6x\).</p>
+--- rozw
+<div class="rule"><p>\(a^{\log_ax}=x\), \((a^m)^n=a^{mn}\), \(\log_2 3\cdot\log_3 2=1\).</p></div>
+<h4>Krok 1</h4>
+\[81^{\log_3x}=3^{4\log_3x}=\left(3^{\log_3x}\right)^4=x^4\]
+<h4>Krok 2</h4>
+\[\log_2\sqrt{27}=\log_23^{3/2}=\frac32\log_23,\qquad\frac{2\cdot\frac32\log_23\cdot\log_32}{3}=\frac33=1\]
+<div class="wynik"><p>Wyrażenie jest równe \(x^4+x^2-6x\). Co kończy dowód.</p></div>
+
+=== 12.2
+<p>Oblicz najmniejszą wartość funkcji \(f(x)=x^4+x^2-6x\) dla \(x\gt0\).</p>
+--- rozw
+<div class="rule"><p>Minimum: pochodna zmienia znak z minusa na plus.</p></div>
+<h4>Krok 1. Pochodna</h4>
+\[f'(x)=4x^3+2x-6=2(2x^3+x-3)\]
+<h4>Krok 2. Rozkład</h4>
+<p>\(x=1\) zeruje \(2x^3+x-3\):</p>
+\[f'(x)=2(x-1)(2x^2+2x+3)\]
+<p>Trójmian \(2x^2+2x+3\) jest zawsze dodatni, więc dla \(x\lt1\) funkcja maleje, dla \(x\gt1\) rośnie.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(f_{\min}=f(1)=-4\).</p></div>
+
+=== 13
+<p>Prosta \(l: x-y-2=0\) przecina parabolę \(y=4x^2-7x+1\) w punktach \(A\) i \(B\). Odcinek \(AB\) jest średnicą okręgu. Punkt \(C\) leży na okręgu nad prostą \(l\), kąt \(BAC=\alpha\) jest ostry i \(\operatorname{tg}\alpha=\frac13\). Oblicz współrzędne \(C\).</p>
+<img src="data/img/2023-maj-13.png" alt="Parabola, prosta i okrąg o średnicy AB">
+--- rozw
+<div class="rule"><p>Kąt wpisany oparty na średnicy jest prosty. Obrót wektora \([u,v]\) o kąt \(\alpha\): \([u\cos\alpha-v\sin\alpha,\ u\sin\alpha+v\cos\alpha]\).</p></div>
+<h4>Krok 1. Punkty A i B</h4>
+\[4x^2-7x+1=x-2\ \Rightarrow\ 4x^2-8x+3=0\ \Rightarrow\ x=\tfrac12,\ \tfrac32\]
+<p>\(A=(\frac12,-\frac32)\), \(B=(\frac32,-\frac12)\), \(\overrightarrow{AB}=[1,1]\), \(|AB|=\sqrt2\).</p>
+<h4>Krok 2. Długość AC</h4>
+<p>\(\angle ACB=90^\circ\). \(\operatorname{tg}\alpha=\frac13\) daje \(\cos\alpha=\frac{3}{\sqrt{10}}\), \(\sin\alpha=\frac1{\sqrt{10}}\). \(|AC|=|AB|\cos\alpha\).</p>
+<h4>Krok 3. Wektor AC</h4>
+<p>\(\overrightarrow{AC}\) to \(\overrightarrow{AB}\) obrócony o \(\alpha\) (w stronę nad prostą) i pomnożony przez \(\cos\alpha\):</p>
+\[\overrightarrow{AC}=\cos\alpha\,[\cos\alpha-\sin\alpha,\ \sin\alpha+\cos\alpha]=\frac{3}{10}[2,4]=\left[\tfrac35,\tfrac65\right]\]
+<h4>Krok 4</h4>
+\[C=A+\overrightarrow{AC}=\left(\tfrac12+\tfrac35,\ -\tfrac32+\tfrac65\right)\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(C=\left(\dfrac{11}{10},-\dfrac3{10}\right)\).</p></div>

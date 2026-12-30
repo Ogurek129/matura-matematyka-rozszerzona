@@ -1,0 +1,176 @@
+=== 1
+<p>Dane są \(a=4^{\log_245}\) oraz \(b=\dfrac{\log_32023}{\log_92023}\). Oblicz \(a-b\).</p>
+--- rozw
+<div class="rule"><p>\(c^{\log_cx}=x\). \(\log_9x=\dfrac{\log_3x}{\log_39}=\dfrac{\log_3x}2\).</p></div>
+<h4>Krok 1</h4>
+\[a=\left(2^2\right)^{\log_245}=\left(2^{\log_245}\right)^2=45^2=2025\]
+<h4>Krok 2</h4>
+\[b=\frac{\log_32023}{\frac12\log_32023}=2\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(a-b=2023\).</p></div>
+
+=== 2
+<p>\(n\) osób, wśród nich Ania i dwaj znajomi, ustawia się w kolejkę. Wszystkich ustawień jest \(12\) razy więcej niż tych, w których ta trójka stoi obok siebie. Oblicz \(n\).</p>
+--- rozw
+<div class="rule"><p>\(n\) osób można ustawić na \(n!\) sposobów. Osoby, które mają stać razem, sklejamy w jeden „blok”.</p></div>
+<h4>Krok 1. Ustawienia z trójką razem</h4>
+<p>Blok i \(n-3\) osób to \(n-2\) elementów: \((n-2)!\). W bloku \(3!=6\) kolejności: razem \(6(n-2)!\).</p>
+<h4>Krok 2. Równanie</h4>
+\[n!=12\cdot6\cdot(n-2)!\ \Rightarrow\ n(n-1)=72\]
+\[n^2-n-72=0\ \Rightarrow\ n=9\ \ (n=-8\text{ odrzucamy})\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(n=9\).</p></div>
+
+=== 3
+<p>Prawdopodobieństwo awarii sieci rano w danym dniu to \(0{,}1\). Oblicz prawdopodobieństwo, że w ciągu \(7\) dni awaria wystąpi w co najwyżej dwóch dniach. Zaokrąglij do setnych.</p>
+--- rozw
+<div class="rule"><p><b>Schemat Bernoulliego:</b> \(P_n(k)=\binom nk p^k(1-p)^{n-k}\).</p></div>
+<h4>Krok 1</h4>
+\[P=0{,}9^7+\binom71\cdot0{,}1\cdot0{,}9^6+\binom72\cdot0{,}1^2\cdot0{,}9^5\]
+<h4>Krok 2. Wyłączamy 0,9⁵</h4>
+\[P=0{,}9^5\,(0{,}81+0{,}63+0{,}21)=0{,}59049\cdot1{,}65\approx0{,}9743\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(0{,}97\).</p></div>
+
+=== 4
+<p>\(f(x)=2x^3-4x^2+9x\), punkt \(P=(x_0,18)\) należy do wykresu. Oblicz \(x_0\) i wyznacz styczną w \(P\).</p>
+--- rozw
+<div class="rule"><p><b>Styczna:</b> \(y=f'(x_0)(x-x_0)+f(x_0)\).</p></div>
+<h4>Krok 1</h4>
+\[2x^3-4x^2+9x-18=2x^2(x-2)+9(x-2)=(x-2)(2x^2+9)=0\]
+<p>\(2x^2+9\gt0\), więc \(x_0=2\).</p>
+<h4>Krok 2</h4>
+\[f'(x)=6x^2-8x+9,\qquad f'(2)=17\]
+<h4>Krok 3</h4>
+\[y=17(x-2)+18=17x-16\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x_0=2\), \(y=17x-16\).</p></div>
+
+=== 5
+<p>Wykaż, że dla każdej dodatniej liczby \(a\) prawdziwa jest nierówność \(a^2+\dfrac{16}{a}\ge12\).</p>
+--- rozw
+<h4>Krok 1. Mnożymy przez a &gt; 0</h4>
+\[a^3-12a+16\ge0\]
+<h4>Krok 2. Rozkład</h4>
+<p>\(a=2\) jest pierwiastkiem. Dzieląc przez \((a-2)\) dostajemy \(a^2+2a-8=(a-2)(a+4)\), więc</p>
+\[a^3-12a+16=(a-2)^2(a+4)\]
+<h4>Krok 3. Znak</h4>
+<p>\((a-2)^2\ge0\) i \(a+4\gt0\), bo \(a\gt0\).</p>
+<div class="wynik"><p>Iloczyn jest nieujemny, więc nierówność jest prawdziwa. Co kończy dowód.</p></div>
+
+=== 6
+<p>Przez punkt \(A\) poprowadzono dwie styczne do okręgu w punktach \(P\) i \(Q\). Przez punkt \(B\) na odcinku \(AP\) poprowadzono styczną w punkcie \(D\), która przecięła odcinek \(AQ\) w \(C\). Wykaż, że jeśli \(|AQ|=5|BP|\) i \(|CD|=2|BD|\), to trójkąt \(ABC\) jest równoramienny.</p>
+<img src="data/img/2023-czerwiec-6.png" alt="Okrąg z trzema stycznymi tworzącymi trójkąt ABC">
+--- rozw
+<div class="rule"><p>Odcinki stycznych poprowadzonych z jednego punktu do okręgu są równe.</p></div>
+<h4>Krok 1. Oznaczenie</h4>
+<p>\(x=|BP|\). Z punktu \(B\): \(|BD|=|BP|=x\).</p>
+<h4>Krok 2</h4>
+<p>\(|CD|=2x\), a z punktu \(C\): \(|CQ|=|CD|=2x\).</p>
+<h4>Krok 3</h4>
+<p>\(|AQ|=5x\), a z punktu \(A\): \(|AP|=|AQ|=5x\).</p>
+<h4>Krok 4. Boki</h4>
+\[|AB|=|AP|-|BP|=4x,\quad|AC|=|AQ|-|CQ|=3x,\quad|BC|=|BD|+|DC|=3x\]
+<div class="wynik"><p>\(|AC|=|BC|\), więc trójkąt jest równoramienny. Co kończy dowód.</p></div>
+
+=== 7
+<p>Dany jest szereg geometryczny \(2x-\dfrac{6x}{x-1}+\dfrac{18x}{(x-1)^2}-\dfrac{54x}{(x-1)^3}+\ldots\) Wyznacz \(x\) (\(x\ne0,1\)), dla których suma istnieje i jest równa \(\dfrac{15}2\).</p>
+--- rozw
+<div class="rule"><p>Suma istnieje, gdy \(|q|\lt1\): \(S=\dfrac{a_1}{1-q}\).</p></div>
+<h4>Krok 1</h4>
+\[a_1=2x,\qquad q=\frac{-3}{x-1}\]
+<h4>Krok 2. Zbieżność</h4>
+\[\left|\frac{3}{x-1}\right|\lt1\ \Leftrightarrow\ |x-1|\gt3\ \Rightarrow\ x\lt-2\ \text{lub}\ x\gt4\]
+<h4>Krok 3. Suma</h4>
+\[S=\frac{2x}{1+\frac3{x-1}}=\frac{2x(x-1)}{x+2}=\frac{15}{2}\]
+\[4x^2-19x-30=0,\quad\Delta=841,\quad x=6\ \text{lub}\ x=-\tfrac54\]
+<p>\(x=-\frac54\) nie spełnia warunku zbieżności.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=6\).</p></div>
+
+=== 8
+<p>Rozwiąż równanie \(\sin(5x)+\cos x=0\) w zbiorze \(\left[-\frac\pi2,\frac\pi2\right]\).</p>
+--- rozw
+<div class="rule"><p>\(\cos x=\sin\left(\frac\pi2-x\right)\), \(-\sin t=\sin(-t)\). \(\sin\alpha=\sin\beta\) gdy \(\alpha=\beta+2k\pi\) lub \(\alpha=\pi-\beta+2k\pi\).</p></div>
+<h4>Krok 1</h4>
+\[\sin5x=-\sin\left(\tfrac\pi2-x\right)=\sin\left(x-\tfrac\pi2\right)\]
+<h4>Krok 2. Pierwsza rodzina</h4>
+\[5x=x-\tfrac\pi2+2k\pi\ \Rightarrow\ x=-\tfrac\pi8+\tfrac{k\pi}2\]
+<h4>Krok 3. Druga rodzina</h4>
+\[5x=\pi-x+\tfrac\pi2+2k\pi\ \Rightarrow\ x=\tfrac\pi4+\tfrac{k\pi}{3}\]
+<h4>Krok 4. W przedziale</h4>
+<p>Z pierwszej: \(-\frac\pi8,\ \frac{3\pi}8\). Z drugiej: \(-\frac{5\pi}{12},\ -\frac\pi{12},\ \frac\pi4\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{-\dfrac{5\pi}{12},-\dfrac\pi8,-\dfrac\pi{12},\dfrac\pi4,\dfrac{3\pi}8\right\}\).</p></div>
+
+=== 9
+<p>W okrąg \((x-1)^2+(y-2)^2=25\) wpisano trójkąt \(ABC\). Bok \(AB\) leży na prostej \(4x-3y+2=0\). Wysokość \(CD\) dzieli \(AB\) tak, że \(|AD|=4|DB|\). Oblicz pole trójkąta.</p>
+--- rozw
+<div class="rule"><p>Cięciwa przechodząca przez środek okręgu to średnica, a kąt wpisany oparty na średnicy jest prosty. W trójkącie prostokątnym wysokość na przeciwprostokątną: \(h^2=|AD|\cdot|DB|\).</p></div>
+<h4>Krok 1. Odległość środka od prostej</h4>
+\[d=\frac{|4\cdot1-3\cdot2+2|}{5}=0\]
+<p>Prosta przechodzi przez środek, więc \(AB\) to średnica: \(|AB|=10\).</p>
+<h4>Krok 2. Odcinki</h4>
+<p>\(|AD|=8\), \(|DB|=2\).</p>
+<h4>Krok 3. Wysokość</h4>
+\[h^2=8\cdot2=16\ \Rightarrow\ h=4\]
+<h4>Krok 4. Pole</h4>
+\[P=\tfrac12\cdot10\cdot4=20\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(P=20\).</p></div>
+
+=== 10
+<p>Wyznacz wszystkie \(m\), dla których równanie \(mx^2-(m+1)x-2m+3=0\) ma dwa różne rozwiązania, \(x_1,x_2\ne0\), oraz \(\dfrac1{x_1^2}+\dfrac1{x_2^2}\lt1\).</p>
+--- rozw
+<div class="rule"><p>\(\dfrac1{x_1^2}+\dfrac1{x_2^2}=\dfrac{x_1^2+x_2^2}{(x_1x_2)^2}=\dfrac{s^2-2p}{p^2}\).</p></div>
+<h4>Krok 1. Założenia</h4>
+<p>\(m\ne0\). \(\Delta=9m^2-10m+1=(9m-1)(m-1)\gt0\), więc \(m\lt\frac19\) lub \(m\gt1\). \(x_1x_2\ne0\), więc \(m\ne\frac32\).</p>
+<h4>Krok 2. Viète</h4>
+\[s=\frac{m+1}{m},\qquad p=\frac{3-2m}{m}\]
+\[s^2-2p=\frac{5m^2-4m+1}{m^2},\qquad p^2=\frac{(3-2m)^2}{m^2}\]
+<h4>Krok 3. Nierówność</h4>
+\[\frac{5m^2-4m+1}{(3-2m)^2}\lt1\ \Rightarrow\ 5m^2-4m+1\lt4m^2-12m+9\]
+\[m^2+8m-8\lt0\ \Rightarrow\ m\in(-4-2\sqrt6,\ -4+2\sqrt6)\]
+<h4>Krok 4. Część wspólna</h4>
+<p>\(-4+2\sqrt6\approx0{,}9\) leży między \(\frac19\) a \(1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(-4-2\sqrt6,\,0)\cup\left(0,\dfrac19\right)\).</p></div>
+
+=== 11
+<p>Ciąg \((a,b,c)\) jest geometryczny o wyrazach dodatnich, ciąg \((2a,2b,c+1)\) arytmetyczny i \(c-b=6\). Oblicz \(a,b,c\).</p>
+--- rozw
+<div class="rule"><p>Geometryczny: \(b^2=ac\). Arytmetyczny: środkowy to średnia sąsiednich.</p></div>
+<h4>Krok 1</h4>
+<p>\(c=b+6\). Z arytmetycznego: \(4b=2a+c+1=2a+b+7\), więc \(a=\dfrac{3b-7}2\).</p>
+<h4>Krok 2</h4>
+\[b^2=\frac{(3b-7)(b+6)}{2}\ \Rightarrow\ b^2+11b-42=0\]
+\[\Delta=289,\quad b=3\ \text{lub}\ b=-14\]
+<p>Wyrazy dodatnie: \(b=3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(a=1,\ b=3,\ c=9\).</p></div>
+
+=== 12
+<p>Czworokąt \(ABCD\) wpisany w okrąg o promieniu \(4\), kąty \(BAD\) i \(BCD\) proste. Przekątne przecinają się w \(E\), \(|BE|=3|DE|\), \(|BD|=2|AE|\). Oblicz długości boków.</p>
+<img src="data/img/2023-czerwiec-12.png" alt="Czworokąt wpisany w okrąg z przekątnymi">
+--- rozw
+<div class="rule"><p>Kąt wpisany prosty opiera się na średnicy. Przecinające się cięciwy: \(|AE|\cdot|EC|=|DE|\cdot|EB|\). Twierdzenie cosinusów.</p></div>
+<h4>Krok 1. Przekątna BD</h4>
+<p>\(BD\) to średnica: \(|BD|=8\). Stąd \(|DE|=2\), \(|BE|=6\), \(|AE|=4\).</p>
+<h4>Krok 2. EC</h4>
+\[4\cdot|EC|=2\cdot6\ \Rightarrow\ |EC|=3\]
+<h4>Krok 3. Kąt przy E</h4>
+<p>Niech \(O\) – środek okręgu. \(|OA|=4\), \(|OE|=2\), \(|AE|=4\):</p>
+\[\cos\angle AOD=\frac{16+4-16}{2\cdot4\cdot2}=\frac14\]
+<h4>Krok 4. AD i AB</h4>
+\[|AD|^2=16+16-32\cdot\tfrac14=24\ \Rightarrow\ |AD|=2\sqrt6\]
+\[|AB|^2=64-24=40\ \Rightarrow\ |AB|=2\sqrt{10}\]
+<h4>Krok 5. CD i BC</h4>
+<p>W \(ADE\): \(\cos\angle DEA=\dfrac{4+16-24}{16}=-\dfrac14\), więc \(\cos\angle DEC=\dfrac14\).</p>
+\[|CD|^2=4+9-2\cdot2\cdot3\cdot\tfrac14=10\qquad|BC|^2=64-10=54\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(|AB|=2\sqrt{10}\), \(|BC|=3\sqrt6\), \(|CD|=\sqrt{10}\), \(|DA|=2\sqrt6\).</p></div>
+
+=== 13
+<p>W graniastosłupach prawidłowych czworokątnych \(ABCDEFGH\) odcinek łączący środek \(O\) podstawy \(ABCD\) z wierzchołkiem podstawy \(EFGH\) ma długość \(d\). a) Wyznacz \(V(h)\) i dziedzinę. b) Wyznacz wysokość graniastosłupa o największej objętości.</p>
+<img src="data/img/2023-czerwiec-13.png" alt="Graniastosłup z odcinkiem OH">
+--- rozw
+<div class="rule"><p>Pitagoras. Maksimum: pochodna zmienia znak z plusa na minus.</p></div>
+<h4>Krok 1. Krawędź podstawy</h4>
+<p>Rzut \(H\) na podstawę to \(D\), a \(|OD|=\frac{a\sqrt2}{2}\):</p>
+\[h^2+\frac{a^2}2=d^2\ \Rightarrow\ a^2=2(d^2-h^2)\]
+<h4>Krok 2. Objętość</h4>
+\[V(h)=a^2h=2d^2h-2h^3,\qquad h\in(0,d)\]
+<h4>Krok 3. Pochodna</h4>
+\[V'(h)=2d^2-6h^2=0\ \Rightarrow\ h=\frac{d\sqrt3}{3}\]
+<p>Przed tym punktem pochodna dodatnia, za nim ujemna.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(V(h)=2d^2h-2h^3\), \(h\in(0,d)\); największa objętość dla \(h=\dfrac{d\sqrt3}3\).</p></div>
