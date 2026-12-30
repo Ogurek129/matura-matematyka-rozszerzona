@@ -1,0 +1,160 @@
+=== 1
+<p>Wartość \(\left((\sqrt3-1)^2-(\sqrt3+1)^2\right)^3\) to: A. \(512\), B. \(0\), C. \(-24\sqrt3\), D. \(-192\sqrt3\).</p>
+--- rozw
+<div class="rule"><p>\((a-b)^2-(a+b)^2=-4ab\).</p></div>
+<h4>Krok 1</h4>
+\[(-4\sqrt3)^3=-64\cdot3\sqrt3=-192\sqrt3\]
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 2
+<p>Granice \(\lim\dfrac{an^2+bn+4}{n+1}\) i \(\lim\dfrac{n+1}{an^2+bn+4}\) są równe. Stąd: A. \(a=0,b=0\), B. \(|a|=1,b=0\), C. \(|a|=1,|b|=1\), D. \(a=0,|b|=1\).</p>
+--- rozw
+<div class="rule"><p>Porównujemy stopnie licznika i mianownika.</p></div>
+<h4>Krok 1. a ≠ 0</h4>
+<p>Pierwsza granica nieskończona, druga \(0\) – nierówne. Więc \(a=0\).</p>
+<h4>Krok 2</h4>
+<p>Dla \(b\ne0\) granice to \(b\) i \(\frac1b\). \(b=\frac1b\Rightarrow|b|=1\). Dla \(b=0\) są różne.</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 3
+<p>Wektory \(\vec a=[m-2,m+2]\) i \(\vec b=[m^{1{,}5},2^{1{,}5}]\) mają równe długości gdy: A. \(m=0\) lub \(4\), B. \(m=0\) lub \(2\), C. \(m=2\), D. \(m=2\) lub \(4\).</p>
+--- rozw
+<div class="rule"><p>\(|[x,y]|^2=x^2+y^2\).</p></div>
+<h4>Krok 1</h4>
+\[(m-2)^2+(m+2)^2=m^3+8\ \Rightarrow\ 2m^2+8=m^3+8\ \Rightarrow\ m^2(m-2)=0\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 4
+<p>Który wzór ma funkcja z wykresu? A. \(2\sin2x\), B. \(2\pi\sin2x\), C. \(2\sin\frac x2\), D. \(2\pi\sin\frac x2\).</p>
+<img src="data/img/2021-czerwiec-4.png" alt="Sinusoida o amplitudzie 2 pi">
+--- rozw
+<div class="rule"><p>\(y=A\sin kx\) ma amplitudę \(A\) i okres \(\frac{2\pi}k\).</p></div>
+<h4>Krok 1</h4>
+<p>Amplituda \(2\pi\), okres \(4\pi\), więc \(k=\frac12\).</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 5
+<p>Wynik dzielenia \(5x^3-7x^2-4x-4\) przez \(x-2\) to \(ax^2+bx+c\). Podaj \(a,b,c\).</p>
+--- rozw
+<div class="rule"><p><b>Schemat Hornera</b> dla \(x=2\).</p></div>
+<h4>Krok 1</h4>
+\[5,\quad-7+10=3,\quad-4+6=2,\quad-4+4=0\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(5,3,2\).</p></div>
+
+=== 6
+<p>Niech \(\log_29=c\). Wykaż, że \(\log_354=\dfrac{3c+2}c\).</p>
+--- rozw
+<div class="rule"><p>\(\log(xy)=\log x+\log y\), \(\log_ab=\dfrac1{\log_ba}\).</p></div>
+<h4>Krok 1</h4>
+\[c=2\log_23\ \Rightarrow\ \log_32=\frac1{\log_23}=\frac2c\]
+<h4>Krok 2</h4>
+<div class="wynik">\[\log_354=\log_3(27\cdot2)=3+\frac2c=\frac{3c+2}c\]<p>Co kończy dowód.</p></div>
+
+=== 7
+<p>Na boku \(AB\) trójkąta \(ABC\) leżą \(D,E,F\): \(|AD|=|DE|=|EF|=2|FB|\). \(G\in AC\), \(H\in BC\), \(DG\parallel EC\), \(FH\parallel EC\). Wykaż, że jeśli pole \(FBH\) to \(S\), to pole \(ADG\) to \(3S\).</p>
+<img src="data/img/2021-czerwiec-7.png" alt="Trójkąt ABC z odcinkami równoległymi do CE">
+--- rozw
+<div class="rule"><p>Pola figur podobnych są w stosunku kwadratu skali.</p></div>
+<h4>Krok 1. Długości</h4>
+<p>\(|FB|=t\), \(|AD|=|DE|=|EF|=2t\), więc \(|AE|=4t\), \(|BE|=3t\).</p>
+<h4>Krok 2. Prawa strona</h4>
+<p>\(\triangle FBH\sim\triangle EBC\) w skali \(\frac13\), więc \(P_{EBC}=9S\).</p>
+<h4>Krok 3. Lewa strona</h4>
+<p>Trójkąty \(AEC\) i \(EBC\) mają wspólną wysokość: \(P_{AEC}=\frac43\cdot9S=12S\).</p>
+<h4>Krok 4</h4>
+<p>\(\triangle ADG\sim\triangle AEC\) w skali \(\frac12\).</p>
+<div class="wynik"><p>\(P_{ADG}=\frac14\cdot12S=3S\). Co kończy dowód.</p></div>
+
+=== 8
+<p>Rozwiąż \(2\cos^2x-\cos x=\sin2x-\sin x\) w przedziale \(\langle0,2\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\sin2x=2\sin x\cos x\).</p></div>
+<h4>Krok 1</h4>
+\[\cos x(2\cos x-1)=\sin x(2\cos x-1)\ \Rightarrow\ (2\cos x-1)(\cos x-\sin x)=0\]
+<h4>Krok 2</h4>
+<p>\(\cos x=\frac12\): \(x=\frac\pi3,\frac{5\pi}3\). \(\sin x=\cos x\): \(x=\frac\pi4,\frac{5\pi}4\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi4,\dfrac\pi3,\dfrac{5\pi}4,\dfrac{5\pi}3\right\}\).</p></div>
+
+=== 9
+<p>\(k:x-2y=0\), \(l:2x+y-1=0\). \(P\) leży na \(y=x+4\), odległość od \(k\) jest dwa razy większa niż od \(l\). Znajdź \(P\).</p>
+--- rozw
+<div class="rule"><p>\(d=\dfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(P=(t,t+4)\). Mianowniki obu odległości to \(\sqrt5\):</p>
+\[|t+8|=2|3t+3|\]
+<h4>Krok 2</h4>
+<p>\(t+8=6t+6\Rightarrow t=\frac25\). \(t+8=-6t-6\Rightarrow t=-2\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(P=\left(\dfrac25,\dfrac{22}5\right)\) lub \(P=(-2,2)\).</p></div>
+
+=== 10
+<p>Sześcian o krawędzi \(2\), \(S\) – środek \(DH\). Oblicz najmniejszy kąt trójkąta \(CFS\).</p>
+<img src="data/img/2021-czerwiec-10.png" alt="Sześcian z trójkątem CFS">
+--- rozw
+<div class="rule"><p>Najmniejszy kąt leży naprzeciw najkrótszego boku. <b>Twierdzenie cosinusów.</b></p></div>
+<h4>Krok 1. Boki</h4>
+\[|CF|=2\sqrt2,\quad|CS|=\sqrt{4+1}=\sqrt5,\quad|FS|=\sqrt{8+1}=3\]
+<h4>Krok 2. Kąt przy F</h4>
+\[\cos\angle F=\frac{8+9-5}{2\cdot2\sqrt2\cdot3}=\frac{\sqrt2}2\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(45^\circ\).</p></div>
+
+=== 11
+<p>W programie jest trzech sportowców i pewna liczba aktorów; siadają w rzędzie. Prawdopodobieństwo, że sportowcy siedzą obok siebie, to \(\frac1{15}\). Ilu jest aktorów?</p>
+--- rozw
+<div class="rule"><p>Osoby, które mają siedzieć razem, sklejamy w blok.</p></div>
+<h4>Krok 1</h4>
+<p>\(N\) – liczba osób. Sprzyjających: \((N-2)!\cdot3!\).</p>
+\[P=\frac{6(N-2)!}{N!}=\frac{6}{N(N-1)}=\frac1{15}\]
+<h4>Krok 2</h4>
+<p>\(N(N-1)=90\Rightarrow N=10\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(7\) aktorów.</p></div>
+
+=== 12
+<p>Wyznacz \(m\), dla których \((x-3)(x^2+(m-1)x-6m^2+2m)=0\) ma dokładnie dwa rozwiązania.</p>
+--- rozw
+<div class="rule"><p>Pierwiastki trójmianu z wyróżnikiem będącym kwadratem liczymy jawnie.</p></div>
+<h4>Krok 1</h4>
+\[\Delta=25m^2-10m+1=(5m-1)^2,\qquad x=2m\ \text{lub}\ x=1-3m\]
+<h4>Krok 2. Dokładnie dwie różne liczby wśród 3, 2m, 1−3m</h4>
+<p>\(2m=1-3m\Rightarrow m=\frac15\) (pierwiastki \(\frac25,3\)).</p>
+<p>\(2m=3\Rightarrow m=\frac32\). \(1-3m=3\Rightarrow m=-\frac23\). Wszystkie trzy równe być nie mogą.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in\left\{-\dfrac23,\dfrac15,\dfrac32\right\}\).</p></div>
+
+=== 13
+<p>\(f(x)=\dfrac{x^3+k}{x}\). Oblicz \(k\), dla którego prosta \(y=-x\) jest styczna do wykresu.</p>
+--- rozw
+<div class="rule"><p>Styczność: w punkcie \(x_0\) równe wartości i \(f'(x_0)\) równe współczynnikowi prostej.</p></div>
+<h4>Krok 1. Warunki</h4>
+<p>\(f(x)=x^2+\frac kx\).</p>
+\[x^2+\frac kx=-x,\qquad2x-\frac k{x^2}=-1\]
+<h4>Krok 2</h4>
+<p>\(k=-x^3-x^2\) oraz \(k=2x^3+x^2\), więc \(x^2(3x+2)=0\), \(x=-\frac23\).</p>
+<h4>Krok 3</h4>
+\[k=-\left(-\tfrac{8}{27}\right)-\tfrac49=-\tfrac4{27}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(k=-\dfrac4{27}\).</p></div>
+
+=== 14
+<p>Czworokąt \(ABCD\) jest opisany na okręgu, \(|AD|=2|AB|\), \(|BD|=6\), \(\cos\angle ADB=\frac78\), \(\angle BCD=90^\circ\), \(|AB|\gt\sqrt{15}\). Oblicz \(|BC|\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie cosinusów.</b> W czworokącie opisanym na okręgu \(AB+CD=BC+AD\).</p></div>
+<h4>Krok 1. Trójkąt ABD</h4>
+<p>\(a=|AB|\): \(a^2=4a^2+36-2\cdot2a\cdot6\cdot\frac78\), czyli \(a^2-7a+12=0\), \(a\in\{3,4\}\).</p>
+<p>\(a\gt\sqrt{15}\), więc \(a=4\), \(|AD|=8\).</p>
+<h4>Krok 2. Opisanie na okręgu</h4>
+<p>\(4+CD=BC+8\Rightarrow CD=BC+4\).</p>
+<h4>Krok 3. Pitagoras</h4>
+\[x^2+(x+4)^2=36\ \Rightarrow\ x^2+4x-10=0\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(|BC|=\sqrt{14}-2\).</p></div>
+
+=== 15
+<p>Trójkąty prostokątne o przeciwprostokątnej \(AB\) i obwodzie \(4\), \(x=|AC|\). a) Wykaż, że \(P(x)=\dfrac{x(4-2x)}{4-x}\). b) Dziedzina. c) Boki i pole trójkąta o największym polu.</p>
+--- rozw
+<div class="rule"><p>Pitagoras. Maksimum: pochodna zmienia znak z plusa na minus.</p></div>
+<h4>Krok 1. a)</h4>
+<p>\(y=|BC|\), \(|AB|=4-x-y\):</p>
+\[(4-x-y)^2=x^2+y^2\ \Rightarrow\ y=\frac{4(2-x)}{4-x},\qquad P=\frac{xy}2=\frac{x(4-2x)}{4-x}\]
+<h4>Krok 2. b)</h4>
+<p>\(x\gt0\) i \(y\gt0\): \(x\in(0,2)\).</p>
+<h4>Krok 3. c)</h4>
+\[P'(x)=\frac{2(x^2-8x+8)}{(4-x)^2}=0\ \Rightarrow\ x=4-2\sqrt2\]
+<p>Przed tym punktem \(P'\gt0\), po nim \(P'\lt0\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> przyprostokątne \(4-2\sqrt2\) i \(4-2\sqrt2\), przeciwprostokątna \(4\sqrt2-4\), \(P=12-8\sqrt2\).</p></div>

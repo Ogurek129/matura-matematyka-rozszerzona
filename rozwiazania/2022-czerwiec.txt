@@ -1,0 +1,179 @@
+=== 1
+<p>\(\log_52=a\), \(\log_53=b\). Wtedy \(\log_{18}40\) to: A. \(\frac{3a+1}{a+b}\), B. \(\frac{2a+1}{a+b}\), C. \(\frac{2a+1}{a+2b}\), D. \(\frac{3a+1}{2b+a}\).</p>
+--- rozw
+<div class="rule"><p><b>Zamiana podstawy:</b> \(\log_ab=\dfrac{\log_cb}{\log_ca}\). \(\log(xy)=\log x+\log y\).</p></div>
+<h4>Krok 1. Przejście na podstawę 5</h4>
+\[\log_{18}40=\frac{\log_540}{\log_518}\]
+<h4>Krok 2. Rozkład liczb</h4>
+\[40=2^3\cdot5\Rightarrow\log_540=3a+1,\qquad18=2\cdot3^2\Rightarrow\log_518=a+2b\]
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 2
+<p>\(\displaystyle\lim_{x\to-3}\frac{0{,}5x^2+3{,}5x+6}{-x^2+2x+15}\) to: A. \(-\frac18\), B. \(\frac1{16}\), C. \(-\frac1{16}\), D. \(\frac74\).</p>
+--- rozw
+<div class="rule"><p>Gdy podstawienie daje \(\frac00\), rozkładamy na czynniki i skracamy.</p></div>
+<h4>Krok 1. Rozkład</h4>
+\[0{,}5(x+3)(x+4),\qquad-(x+3)(x-5)\]
+<h4>Krok 2. Skracamy i podstawiamy</h4>
+\[\frac{0{,}5(x+4)}{-(x-5)}\to\frac{0{,}5}{8}=\frac1{16}\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 3
+<p>Suma wektorów \(\vec a=[2+2m,\ \frac23n+1]\) i \(\vec b=[n+1,\ m+2]\) to \([0,0]\). Wtedy: A. \(m=1,n=3\), B. \(m=-9,n=-21\), C. \(m=3,n=-9\), D. \(m=-1,n=0\).</p>
+--- rozw
+<div class="rule"><p>Wektory dodajemy po współrzędnych.</p></div>
+<h4>Krok 1. Układ</h4>
+\[2m+n+3=0,\qquad\tfrac23n+m+3=0\]
+<h4>Krok 2</h4>
+<p>\(n=-2m-3\). Po podstawieniu: \(-\frac43m-2+m+3=0\), więc \(m=3\), \(n=-9\).</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 4
+<p>Pole trójkąta ostrokątnego o bokach \(5\) i \(8\) jest równe \(12\). Długość trzeciego boku to: A. \(5\), B. \(8\), C. \(\sqrt{41}\), D. \(\sqrt{143}\).</p>
+--- rozw
+<div class="rule"><p>\(P=\frac12ab\sin\gamma\). <b>Twierdzenie cosinusów:</b> \(c^2=a^2+b^2-2ab\cos\gamma\).</p></div>
+<h4>Krok 1. Sinus i cosinus kąta między bokami</h4>
+\[12=\tfrac12\cdot5\cdot8\sin\gamma\Rightarrow\sin\gamma=\tfrac35,\qquad\cos\gamma=\pm\tfrac45\]
+<h4>Krok 2. Kąt ostry</h4>
+\[c^2=25+64-80\cdot\tfrac45=25\Rightarrow c=5\]
+<h4>Uwaga o błędzie w zadaniu</h4>
+<p>Trójkąt \(5,5,8\) jest w rzeczywistości <b>rozwartokątny</b> (\(5^2+5^2\lt8^2\)). Słowo „ostrokątnego” w treści jest więc niespójne z danymi. Klucz CKE uznaje odpowiedź A, bo kąt między bokami \(5\) i \(8\) jest ostry.</p>
+<div class="wynik"><p><b>Odpowiedź: A</b> (według klucza CKE).</p></div>
+
+=== 5
+<p>W firmie jest \(150\) kobiet i \(240\) mężczyzn. W wieku przedemerytalnym jest \(21\) kobiet i \(43\) mężczyzn. Oblicz prawdopodobieństwo, że losowy pracownik jest w wieku przedemerytalnym, pod warunkiem że jest mężczyzną. Podaj trzy cyfry po przecinku.</p>
+--- rozw
+<div class="rule"><p><b>Prawdopodobieństwo warunkowe:</b> \(P(A\mid B)=\dfrac{|A\cap B|}{|B|}\) przy równo prawdopodobnych wynikach.</p></div>
+<h4>Krok 1</h4>
+\[P=\frac{43}{240}=0{,}17916\ldots\]
+<div class="wynik"><p><b>Odpowiedź:</b> cyfry \(1,7,9\).</p></div>
+
+=== 6
+<p>Wykaż, że dla \(x\ne y\) zachodzi \(x^4+y^4\gt xy(x^2+y^2)\).</p>
+--- rozw
+<div class="rule"><p>\(x^3-y^3=(x-y)(x^2+xy+y^2)\).</p></div>
+<h4>Krok 1. Na jedną stronę i grupowanie</h4>
+\[x^4-x^3y-xy^3+y^4=x^3(x-y)-y^3(x-y)=(x-y)(x^3-y^3)\]
+<h4>Krok 2. Rozkład</h4>
+\[(x-y)^2(x^2+xy+y^2)\]
+<h4>Krok 3. Znak</h4>
+<p>\((x-y)^2\gt0\), bo \(x\ne y\). \(x^2+xy+y^2=\left(x+\frac y2\right)^2+\frac34y^2\gt0\), bo \(x,y\) nie są oba zerami.</p>
+<div class="wynik"><p>Różnica jest dodatnia. Co kończy dowód.</p></div>
+
+=== 7
+<p>Ile jest liczb pięciocyfrowych, w których zapisie są dokładnie dwie cyfry nieparzyste?</p>
+--- rozw
+<div class="rule"><p><b>Reguła mnożenia i dodawania.</b> Pierwsza cyfra nie może być zerem.</p></div>
+<h4>Krok 1. Pierwsza cyfra nieparzysta</h4>
+<p>\(5\) wyborów; drugie miejsce nieparzyste: \(\binom41\); jego cyfra \(5\); trzy parzyste \(5^3\): \(5\cdot4\cdot5\cdot125=12500\).</p>
+<h4>Krok 2. Pierwsza cyfra parzysta (2, 4, 6, 8)</h4>
+<p>\(4\cdot\binom42\cdot5^2\cdot5^2=15000\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(27500\).</p></div>
+
+=== 8
+<p>Rozwiąż nierówność \(\dfrac{3x+1}{2x+1}\le\dfrac{3x+4}{2x+3}\).</p>
+--- rozw
+<div class="rule"><p>Nie mnożymy przez mianownik o nieznanym znaku; przenosimy na jedną stronę.</p></div>
+<h4>Krok 1. Dziedzina</h4>
+<p>\(x\ne-\frac12\), \(x\ne-\frac32\).</p>
+<h4>Krok 2. Wspólny mianownik</h4>
+\[\frac{(6x^2+11x+3)-(6x^2+11x+4)}{(2x+1)(2x+3)}=\frac{-1}{(2x+1)(2x+3)}\le0\]
+<h4>Krok 3</h4>
+<p>Licznik ujemny, więc potrzeba \((2x+1)(2x+3)\gt0\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left(-\infty,-\dfrac32\right)\cup\left(-\dfrac12,\infty\right)\).</p></div>
+
+=== 9
+<p>W trapezie \(ABCD\) o podstawach \(AB\), \(CD\) przez punkt \(O\) przecięcia przekątnych poprowadzono proste równoległe do \(BC\) i \(AD\). Przecinają \(AB\) odpowiednio w \(B'\) i \(A'\). Wykaż, że \(|AA'|=|BB'|\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie Talesa.</b> W trapezie trójkąty \(AOB\) i \(COD\) są podobne.</p></div>
+<h4>Krok 1. Proporcja przekątnych</h4>
+\[\frac{|AO|}{|AC|}=\frac{|BO|}{|BD|}=k\]
+<p>bo obie przekątne dzielą się w tym samym stosunku \(|AB|:|CD|\).</p>
+<h4>Krok 2. Tales w trójkątach ABC i ABD</h4>
+<p>\(OB'\parallel BC\Rightarrow|AB'|=k|AB|\). \(OA'\parallel AD\Rightarrow|BA'|=k|AB|\).</p>
+<h4>Krok 3</h4>
+\[|AA'|=|AB|-|BA'|=(1-k)|AB|,\qquad|BB'|=|AB|-|AB'|=(1-k)|AB|\]
+<div class="wynik"><p>\(|AA'|=|BB'|\). Co kończy dowód.</p></div>
+
+=== 10
+<p>Ciąg geometryczny \((a_n)\) ma iloraz \(q\) równy pierwszemu wyrazowi, \(|q|\lt1\). \(S_N\) to suma wyrazów o numerach nieparzystych, \(S_P\) parzystych, \(\dfrac{S_N}{S_P}=S_N-S_P\). Oblicz \(q\).</p>
+--- rozw
+<div class="rule"><p>Suma nieskończonego ciągu geometrycznego: \(S=\dfrac{b_1}{1-r}\), \(|r|\lt1\).</p></div>
+<h4>Krok 1</h4>
+<p>\(a_n=q^n\), \(q\ne0\). Oba podciągi mają iloraz \(q^2\):</p>
+\[S_N=\frac{q}{1-q^2},\qquad S_P=\frac{q^2}{1-q^2}\]
+<h4>Krok 2. Równanie</h4>
+\[\frac1q=\frac{q(1-q)}{1-q^2}=\frac{q}{1+q}\ \Rightarrow\ q^2-q-1=0\]
+<h4>Krok 3</h4>
+\[q=\frac{1\pm\sqrt5}2\]
+<p>Warunek \(|q|\lt1\) spełnia tylko pierwiastek ujemny.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(q=\dfrac{1-\sqrt5}2\).</p></div>
+
+=== 11
+<p>Rozwiąż równanie \(\cos3x+\sqrt3\sin3x+1=0\) w przedziale \(\langle0,\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\cos t+\sqrt3\sin t=2\cos\left(t-\frac\pi3\right)\).</p></div>
+<h4>Krok 1</h4>
+\[\cos\left(3x-\tfrac\pi3\right)=-\tfrac12\]
+<h4>Krok 2</h4>
+\[3x-\tfrac\pi3=\pm\tfrac{2\pi}3+2k\pi\ \Rightarrow\ x=\tfrac\pi3+\tfrac{2k\pi}3\ \text{lub}\ x=-\tfrac\pi9+\tfrac{2k\pi}3\]
+<h4>Krok 3. W przedziale</h4>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi3,\dfrac{5\pi}9,\pi\right\}\).</p></div>
+
+=== 12
+<p>Podstawą graniastosłupa prostego jest trapez równoramienny wpisany w okrąg o promieniu \(R\). Dłuższa podstawa \(AB\) jest średnicą, krótsza \(CD\) odpowiada kątowi środkowemu \(2\alpha\). Przekątna ściany bocznej zawierającej ramię trapezu tworzy z podstawą kąt \(\alpha\). Wyznacz objętość.</p>
+<img src="data/img/2022-czerwiec-12.png" alt="Graniastosłup o podstawie trapezowej w okręgu">
+--- rozw
+<div class="rule"><p>Cięciwa oparta na kącie środkowym \(\varphi\): \(2R\sin\frac\varphi2\). \(V=P_p\cdot H\).</p></div>
+<h4>Krok 1. Trapez</h4>
+<p>\(|CD|=2R\sin\alpha\), wysokość trapezu to odległość \(O\) od \(CD\): \(R\cos\alpha\).</p>
+\[P_p=\frac{2R+2R\sin\alpha}{2}\cdot R\cos\alpha=R^2(1+\sin\alpha)\cos\alpha\]
+<h4>Krok 2. Ramię</h4>
+<p>Kąt środkowy na ramieniu: \(\frac{180^\circ-2\alpha}{2}=90^\circ-\alpha\), więc \(|BC|=2R\sin\left(45^\circ-\frac\alpha2\right)\).</p>
+<h4>Krok 3. Wysokość graniastosłupa</h4>
+\[H=|BC|\operatorname{tg}\alpha\]
+<h4>Krok 4. Objętość</h4>
+<div class="wynik">\[V=2R^3\sin\alpha\,(1+\sin\alpha)\sin\left(45^\circ-\frac\alpha2\right)\]</div>
+
+=== 13
+<p>Wyznacz \(m\), dla których \((x-4)[x^2+(m-3)x+m^2-m-6]=0\) ma trzy różne rozwiązania spełniające \(x_1x_2x_3\gt x_1^2+x_2^2+x_3^2-5m-51\).</p>
+--- rozw
+<div class="rule"><p>Viète dla trójmianu: \(s=3-m\), \(p=m^2-m-6\), \(x_1^2+x_2^2=s^2-2p\).</p></div>
+<h4>Krok 1. Dwa pierwiastki trójmianu</h4>
+\[\Delta=-3m^2-2m+33\gt0\ \Rightarrow\ m\in\left(-\tfrac{11}3,3\right)\]
+<h4>Krok 2. Żaden nie jest równy 4</h4>
+\[16+4(m-3)+m^2-m-6=m^2+3m-2\ne0\ \Rightarrow\ m\ne\tfrac{-3\pm\sqrt{17}}2\]
+<h4>Krok 3. Nierówność</h4>
+\[4p\gt16+s^2-2p-5m-51\ \Leftrightarrow\ 6p\gt s^2-5m-35\]
+\[5m^2+5m-10\gt0\ \Leftrightarrow\ (m+2)(m-1)\gt0\]
+<h4>Krok 4. Część wspólna</h4>
+<p>\(\frac{-3-\sqrt{17}}2\approx-3{,}56\) leży w zbiorze, więc trzeba go usunąć.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in\left(-\dfrac{11}3,-2\right)\cup(1,3)\) bez \(m=\dfrac{-3-\sqrt{17}}{2}\).</p></div>
+
+=== 14
+<p>\(o_1:(x-6)^2+(y-4)^2=98\), \(o_2\) ma promień \(2\sqrt5\). Środki leżą po różnych stronach prostej \(k:y=-3x-6\), a punkty wspólne okręgów leżą na \(k\). Wyznacz równanie \(o_2\).</p>
+--- rozw
+<div class="rule"><p>Środki dwóch przecinających się okręgów leżą na symetralnej wspólnej cięciwy. Pitagoras: \(r^2=d^2+\left(\frac c2\right)^2\).</p></div>
+<h4>Krok 1. Wspólne punkty</h4>
+\[(x-6)^2+(-3x-10)^2=98\ \Rightarrow\ 5x^2+24x+19=0\ \Rightarrow\ x=-1,\ -\tfrac{19}5\]
+<p>\(P=(-1,-3)\), \(Q=(-\frac{19}5,\frac{27}5)\).</p>
+<h4>Krok 2. Cięciwa</h4>
+<p>Środek cięciwy \(M=(-\frac{12}5,\frac65)\), \(\left(\frac{|PQ|}2\right)^2=\frac{98}{5}\).</p>
+<h4>Krok 3. Odległość środka o₂ od k</h4>
+\[d^2=20-\frac{98}5=\frac25\]
+<h4>Krok 4. Środek na symetralnej</h4>
+<p>Kierunek prostopadły do \(k\) to \([3,1]\). \(S_2=M+t[3,1]\), \(10t^2=\frac25\), \(t=\pm\frac15\). Środek \(o_1=(6,4)\) leży po stronie \(t\gt0\), więc \(t=-\frac15\): \(S_2=(-3,1)\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \((x+3)^2+(y-1)^2=20\).</p></div>
+
+=== 15
+<p>Trójkąty równoramienne ostrokątne \(ABC\) (\(|AC|=|BC|\)) wpisane w okrąg o promieniu \(1\). \(x\) – odległość środka od \(AB\). a) Wykaż, że \(P(x)=(x+1)\sqrt{1-x^2}\). b) Dziedzina. c) Największe pole.</p>
+--- rozw
+<div class="rule"><p>W trójkącie ostrokątnym środek okręgu opisanego leży wewnątrz. Maksimum: pochodna zmienia znak z plusa na minus.</p></div>
+<h4>Krok 1. a)</h4>
+<p>Wysokość na \(AB\): \(1+x\). Połowa podstawy: \(\sqrt{1-x^2}\). Pole to ich iloczyn:</p>
+\[P(x)=(x+1)\sqrt{1-x^2}\]
+<h4>Krok 2. b)</h4>
+<p>Środek wewnątrz trójkąta: \(x\in(0,1)\).</p>
+<h4>Krok 3. c)</h4>
+<p>\(P^2=(1+x)^3(1-x)\), pochodna \((1+x)^2(2-4x)\): dodatnia przed \(\frac12\), ujemna po.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=\frac12\), \(P_{\max}=\dfrac{3\sqrt3}4\).</p></div>

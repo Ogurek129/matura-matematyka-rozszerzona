@@ -1,0 +1,160 @@
+=== 1
+<p>Różnica \(\cos^2165^\circ-\sin^2165^\circ\) to: A. \(-1\), B. \(-\frac{\sqrt3}2\), C. \(-\frac12\), D. \(\frac{\sqrt3}2\).</p>
+--- rozw
+<div class="rule"><p>\(\cos^2x-\sin^2x=\cos2x\). \(\cos(360^\circ-x)=\cos x\).</p></div>
+<h4>Krok 1</h4>
+\[\cos330^\circ=\cos30^\circ=\frac{\sqrt3}2\]
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 2
+<p>Który wzór ma funkcja z wykresu? A. \(\frac{\cos x+1}{|\cos x|+1}\), B. \(\frac{\sin x+1}{|\sin x|+1}\), C. \(\frac{|\cos x|-2}{\cos x-2}\), D. \(\frac{|\sin x|-2}{\sin x-2}\).</p>
+<img src="data/img/2021-maj-2.png" alt="Wykres funkcji okresowej">
+--- rozw
+<div class="rule"><p>Sprawdzamy wartości w charakterystycznych punktach wykresu.</p></div>
+<h4>Krok 1. Co widać</h4>
+<p>\(f=1\) na \(\left[-\frac\pi2,\frac\pi2\right]\) (tam \(\cos x\ge0\)), a w \(x=\pi\) wartość jest dodatnia, mniej więcej \(\frac13\).</p>
+<h4>Krok 2</h4>
+<p>A w \(\pi\): \(\frac{0}{2}=0\) – nie pasuje. C w \(\pi\): \(\frac{1-2}{-1-2}=\frac13\), a dla \(\cos x\ge0\): \(\frac{\cos x-2}{\cos x-2}=1\).</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 3
+<p>\(W(x)=x^4+81\) jest podzielny przez: A. \(x-3\), B. \(x^2+9\), C. \(x^2-3\sqrt2x+9\), D. \(x^2+3\sqrt2x-9\).</p>
+--- rozw
+<div class="rule"><p>Uzupełnianie do kwadratu i \(a^2-b^2=(a-b)(a+b)\).</p></div>
+<h4>Krok 1</h4>
+\[x^4+81=(x^2+9)^2-18x^2=(x^2-3\sqrt2x+9)(x^2+3\sqrt2x+9)\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 4
+<p>Liczba pierwiastków równania \(3x+|x-4|=0\): A. \(0\), B. \(1\), C. \(2\), D. \(3\).</p>
+--- rozw
+<div class="rule"><p>Moduł otwieramy osobno w przedziałach.</p></div>
+<h4>Krok 1</h4>
+<p>\(x\ge4\): \(4x-4=0\), \(x=1\) poza przedziałem. \(x\lt4\): \(2x+4=0\), \(x=-2\) pasuje.</p>
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 5
+<p>Oblicz \(\displaystyle\lim_{n\to\infty}\frac{(3n+2)^2-(1-2n)^2}{(2n-1)^2}\). Podaj cyfrę jedności i dwie po przecinku.</p>
+--- rozw
+<div class="rule"><p>Przy równych stopniach granica to iloraz współczynników przy najwyższej potędze.</p></div>
+<h4>Krok 1</h4>
+\[\frac{5n^2+16n+3}{4n^2-4n+1}\to\frac54=1{,}25\]
+<div class="wynik"><p><b>Odpowiedź:</b> cyfry \(1,2,5\).</p></div>
+
+=== 6
+<p>Niech \(\log_218=c\). Wykaż, że \(\log_34=\dfrac4{c-1}\).</p>
+--- rozw
+<div class="rule"><p>\(\log(xy)=\log x+\log y\), \(\log_ab=\dfrac1{\log_ba}\).</p></div>
+<h4>Krok 1</h4>
+\[c=\log_2(2\cdot9)=1+2\log_23\ \Rightarrow\ \log_23=\frac{c-1}2\]
+<h4>Krok 2</h4>
+<div class="wynik">\[\log_34=2\log_32=\frac{2}{\log_23}=\frac{4}{c-1}\]<p>Co kończy dowód.</p></div>
+
+=== 7
+<p>Rozwiąż nierówność \(\dfrac{2x-1}{1-x}\le\dfrac{2+2x}{5x}\).</p>
+--- rozw
+<div class="rule"><p>Przenosimy na jedną stronę; znak ilorazu taki sam jak znak iloczynu.</p></div>
+<h4>Krok 1. Dziedzina</h4>
+<p>\(x\ne0\), \(x\ne1\).</p>
+<h4>Krok 2</h4>
+\[\frac{5x(2x-1)-(2+2x)(1-x)}{5x(1-x)}=\frac{12x^2-5x-2}{5x(1-x)}\le0\]
+<h4>Krok 3. Siatka znaków</h4>
+<p>Pierwiastki licznika: \(-\frac14,\ \frac23\). Zera mianownika: \(0,1\). Wyrażenie jest niedodatnie na trzech przedziałach.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left(-\infty,-\dfrac14\right]\cup\left(0,\dfrac23\right]\cup(1,\infty)\).</p></div>
+
+=== 8
+<p>W trójkącie równobocznym \(ABC\) na \(AB\) i \(AC\) wybrano \(D\) i \(E\): \(|BD|=|AE|=\frac13|AB|\). \(CD\) i \(BE\) przecinają się w \(P\). Wykaż, że pole \(DBP\) jest \(21\) razy mniejsze od pola \(ABC\).</p>
+<img src="data/img/2021-maj-8.png" alt="Trójkąt równoboczny z odcinkami CD i BE">
+--- rozw
+<div class="rule"><p><b>Twierdzenie Menelaosa.</b> Trójkąty o wspólnej wysokości mają pola w stosunku podstaw.</p></div>
+<h4>Krok 1. Menelaos w trójkącie ADC z prostą E–P–B</h4>
+\[\frac{|AE|}{|EC|}\cdot\frac{|CP|}{|PD|}\cdot\frac{|DB|}{|BA|}=1\ \Rightarrow\ \frac12\cdot\frac{|CP|}{|PD|}\cdot\frac13=1\ \Rightarrow\ \frac{|CP|}{|PD|}=6\]
+<h4>Krok 2. Pola</h4>
+<p>\(|PD|=\frac17|CD|\), więc \(P_{DBP}=\frac17P_{DBC}\). A \(P_{DBC}=\frac13P_{ABC}\).</p>
+<div class="wynik"><p>\(P_{DBP}=\frac1{21}P_{ABC}\). Co kończy dowód.</p></div>
+
+=== 9
+<p>Losujemy liczbę czterocyfrową. Oblicz prawdopodobieństwo, że jest podzielna przez \(15\), jeśli wiadomo, że jest podzielna przez \(18\).</p>
+--- rozw
+<div class="rule"><p>Podzielna przez \(15\) i \(18\) to podzielna przez \(\operatorname{NWW}=90\).</p></div>
+<h4>Krok 1. Wielokrotności 18</h4>
+\[\left\lfloor\tfrac{9999}{18}\right\rfloor-\left\lfloor\tfrac{999}{18}\right\rfloor=555-55=500\]
+<h4>Krok 2. Wielokrotności 90</h4>
+\[111-11=100\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{100}{500}=\dfrac15\).</p></div>
+
+=== 10
+<p>Prosta przez \(A=(8,-6)\) i \(B=(5,15)\) jest styczna do okręgu o środku \((0,0)\). Oblicz promień i punkt styczności.</p>
+--- rozw
+<div class="rule"><p>Promień to odległość środka od stycznej; punkt styczności to rzut środka na prostą.</p></div>
+<h4>Krok 1. Prosta AB</h4>
+\[a=\frac{15+6}{5-8}=-7,\qquad7x+y-50=0\]
+<h4>Krok 2. Promień</h4>
+\[r=\frac{50}{\sqrt{50}}=5\sqrt2\]
+<h4>Krok 3. Punkt styczności</h4>
+<p>Prosta prostopadła przez \(O\): \(y=\frac17x\). Wtedy \(7x+\frac x7=50\), \(x=7\), \(y=1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(r=5\sqrt2\), punkt \((7,1)\).</p></div>
+
+=== 11
+<p>Wyznacz \(m\), dla których \(4x^2-2(m+1)x+m\) ma dwa różne pierwiastki, \(x_1,x_2\ne0\) i \(x_1+x_2\le\dfrac1{x_1}+\dfrac1{x_2}\).</p>
+--- rozw
+<div class="rule"><p>Viète: \(x_1+x_2=\frac{m+1}2\), \(x_1x_2=\frac m4\). \(\frac1{x_1}+\frac1{x_2}=\frac{x_1+x_2}{x_1x_2}\).</p></div>
+<h4>Krok 1. Założenia</h4>
+<p>\(\Delta=4(m-1)^2\gt0\Rightarrow m\ne1\). Iloczyn \(\ne0\Rightarrow m\ne0\).</p>
+<h4>Krok 2. Nierówność</h4>
+\[\frac{m+1}{2}\le\frac{2(m+1)}{m}\ \Leftrightarrow\ \frac{(m+1)(m-4)}{2m}\le0\]
+<h4>Krok 3</h4>
+<p>Siatka znaków: \(m\le-1\) lub \(0\lt m\le4\). Usuwamy \(m=1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(-\infty,-1]\cup(0,1)\cup(1,4]\).</p></div>
+
+=== 12
+<p>Rozwiąż \(\cos2x=\dfrac{\sqrt2}2(\cos x-\sin x)\) w przedziale \(\langle0,\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\cos2x=(\cos x-\sin x)(\cos x+\sin x)\), \(\sin x+\cos x=\sqrt2\sin\left(x+\frac\pi4\right)\).</p></div>
+<h4>Krok 1</h4>
+\[(\cos x-\sin x)\left(\cos x+\sin x-\tfrac{\sqrt2}2\right)=0\]
+<h4>Krok 2. Przypadki</h4>
+<p>\(\cos x=\sin x\Rightarrow x=\frac\pi4\).</p>
+<p>\(\sin\left(x+\frac\pi4\right)=\frac12\Rightarrow x+\frac\pi4=\frac{5\pi}6\Rightarrow x=\frac{7\pi}{12}\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi4,\dfrac{7\pi}{12}\right\}\).</p></div>
+
+=== 13
+<p>W trójkącie prostokątnym promień okręgu wpisanego jest \(5\) razy krótszy od przeciwprostokątnej. Oblicz sinus większego kąta ostrego.</p>
+--- rozw
+<div class="rule"><p>W trójkącie prostokątnym \(r=\dfrac{a+b-c}{2}\).</p></div>
+<h4>Krok 1</h4>
+\[\frac c5=\frac{a+b-c}2\ \Rightarrow\ a+b=\frac75c\]
+<h4>Krok 2</h4>
+<p>\(a=c\sin\alpha\), \(b=c\cos\alpha\): \(\sin\alpha+\cos\alpha=\frac75\).</p>
+<h4>Krok 3</h4>
+<p>Z jedynką trygonometryczną: \(\sin\alpha\cos\alpha=\frac{12}{25}\), więc \(\sin\alpha\in\{\frac35,\frac45\}\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac45\).</p></div>
+
+=== 14
+<p>\(y=x^2\), \(A=(0,2)\), \(B=(1,3)\), \(C\) na paraboli, \(m\) – jego pierwsza współrzędna. a) Pole \(P(m)\). b) Dla jakich \(m\) trójkąt jest ostrokątny?</p>
+<img src="data/img/2021-maj-14.png" alt="Parabola y = x kwadrat oraz punkty A i B">
+--- rozw
+<div class="rule"><p>Pole: \(\frac12|u_xv_y-u_yv_x|\). Kąt jest ostry, gdy iloczyn skalarny ramion jest dodatni.</p></div>
+<h4>Krok 1. a)</h4>
+<p>\(\overrightarrow{AB}=[1,1]\), \(\overrightarrow{AC}=[m,m^2-2]\):</p>
+\[P(m)=\tfrac12\left|m^2-m-2\right|,\qquad m\ne-1,\ 2\]
+<h4>Krok 2. Kąt A</h4>
+\[m+m^2-2\gt0\ \Rightarrow\ m\lt-2\ \text{lub}\ m\gt1\]
+<h4>Krok 3. Kąt B</h4>
+\[-m^2-m+4\gt0\ \Rightarrow\ m\in\left(\tfrac{-1-\sqrt{17}}2,\tfrac{-1+\sqrt{17}}2\right)\]
+<h4>Krok 4. Kąt C</h4>
+<p>Iloczyn to \(m^4-4m^2-m+6=\left(m^2-\frac94\right)^2+\frac12(m-1)^2+\frac7{16}\gt0\): zawsze ostry.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in\left(\dfrac{-1-\sqrt{17}}2,-2\right)\cup\left(1,\dfrac{-1+\sqrt{17}}2\right)\).</p></div>
+
+=== 15
+<p>Zbiornik otwarty od góry, dno kwadratowe, objętość \(144\ \mathrm{m}^3\), żaden wymiar nie większy niż \(9\) m. Dno kosztuje \(100\) zł/m², ściany \(75\) zł/m². Znajdź wymiary o najmniejszym koszcie.</p>
+--- rozw
+<div class="rule"><p>Minimum: pochodna zmienia znak z minusa na plus.</p></div>
+<h4>Krok 1. Zmienne</h4>
+<p>\(a\) – bok dna, \(h=\frac{144}{a^2}\). Z \(a\le9\) i \(h\le9\): \(a\in[4,9]\).</p>
+<h4>Krok 2. Koszt</h4>
+\[K(a)=100a^2+75\cdot4ah=100a^2+\frac{43200}{a}\]
+<h4>Krok 3. Pochodna</h4>
+\[K'(a)=200a-\frac{43200}{a^2}=0\ \Rightarrow\ a^3=216\ \Rightarrow\ a=6\]
+<p>Przed \(6\) ujemna, po \(6\) dodatnia.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> dno \(6\times6\) m, wysokość \(4\) m (koszt \(10800\) zł).</p></div>
