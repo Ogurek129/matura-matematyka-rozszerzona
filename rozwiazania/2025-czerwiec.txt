@@ -1,0 +1,212 @@
+=== 1
+<p>Prawdopodobieństwo uszkodzenia pralki podczas transportu jest równe \(0{,}02\). Oblicz prawdopodobieństwo, że spośród \(10\) wysłanych pralek co najwyżej jedna ulegnie uszkodzeniu. Wynik zaokrąglij do części tysięcznych.</p>
+--- rozw
+<div class="rule"><p><b>Schemat Bernoulliego:</b> prawdopodobieństwo dokładnie \(k\) sukcesów w \(n\) niezależnych próbach:</p>
+\[P_n(k)=\binom nk p^k(1-p)^{n-k}\]</div>
+<h4>Krok 1. Dane</h4>
+<p>„Sukces” to uszkodzenie: \(p=0{,}02\), \(n=10\). „Co najwyżej jedna” to \(k=0\) lub \(k=1\).</p>
+<h4>Krok 2. Liczymy</h4>
+\[P=0{,}98^{10}+10\cdot0{,}02\cdot0{,}98^9=0{,}98^9(0{,}98+0{,}2)=0{,}98^9\cdot1{,}18\]
+\[0{,}98^9\approx0{,}83375,\qquad P\approx0{,}98382\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(P(A)\approx0{,}984\).</p></div>
+
+=== 2
+<p>Wykaż, że jeżeli \(a=\log_2 14\) oraz \(b=\log_{\sqrt2}27\), to \(\log_7 54=\dfrac{b+2}{2a-2}\).</p>
+--- rozw
+<p><b>Plan:</b> wszystko zapisujemy logarytmami o podstawie \(2\).</p>
+<div class="rule"><p><b>Zmiana podstawy:</b> \(\log_x y=\dfrac{\log_c y}{\log_c x}\).</p>
+<p>\(\log_c(xy)=\log_cx+\log_cy\), \(\log_c x^r=r\log_cx\).</p></div>
+<h4>Krok 1. Z liczby a</h4>
+\[a=\log_2(2\cdot7)=1+\log_27\ \Rightarrow\ \log_27=a-1\]
+<h4>Krok 2. Z liczby b</h4>
+\[b=\frac{\log_227}{\log_2\sqrt2}=\frac{3\log_23}{1/2}=6\log_23\ \Rightarrow\ \log_23=\frac b6\]
+<h4>Krok 3. Szukany logarytm</h4>
+\[\log_754=\frac{\log_254}{\log_27}=\frac{\log_2(2\cdot3^3)}{a-1}=\frac{1+3\cdot\frac b6}{a-1}=\frac{1+\frac b2}{a-1}\]
+<p>Mnożymy licznik i mianownik przez \(2\):</p>
+<div class="wynik">\[\log_754=\frac{b+2}{2a-2}\]<p>Co kończy dowód.</p></div>
+
+=== 3
+<p>Rozważamy wszystkie liczby naturalne sześciocyfrowe, w których iloczyn cyfr jest liczbą parzystą mniejszą od \(5\). Oblicz, ile jest takich liczb.</p>
+--- rozw
+<p><b>Plan:</b> iloczyn może być równy \(0\), \(2\) albo \(4\). Liczymy każdy przypadek osobno i dodajemy.</p>
+<div class="rule"><p><b>Reguła dodawania:</b> liczby przypadków rozłącznych sumujemy. \(0\) też jest liczbą parzystą.</p></div>
+<h4>Krok 1. Iloczyn równy 0 (jest jakieś zero)</h4>
+<p>Wszystkich liczb sześciocyfrowych jest \(9\cdot10^5=900\,000\). Bez żadnego zera: \(9^6=531\,441\). Z co najmniej jednym zerem:</p>
+\[900\,000-531\,441=368\,559\]
+<h4>Krok 2. Iloczyn równy 2</h4>
+<p>Jedna dwójka i pięć jedynek: \(6\) liczb.</p>
+<h4>Krok 3. Iloczyn równy 4</h4>
+<p>Jedna czwórka i pięć jedynek: \(6\). Dwie dwójki i cztery jedynki: \(\binom62=15\).</p>
+<h4>Krok 4. Suma</h4>
+\[368\,559+6+6+15=368\,586\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(368\,586\).</p></div>
+
+=== 4
+<p>Dany jest prostokąt \(ABCD\), w którym \(|AB|=2|AD|\). Na bokach \(AB,BC,CD,DA\) obrano punkty \(K,L,M,N\). Czworokąt \(KLMN\) jest trapezem prostokątnym (kąty proste przy \(L\) i \(M\)), a jego wysokość \(LM\) jest równoległa do przekątnej \(BD\). Wykaż, że stosunek pola trójkąta \(MDN\) do pola trójkąta \(KBL\) jest równy \(16\).</p>
+<img src="data/img/2025-czerwiec-4.png" alt="Prostokąt ABCD z trapezem KLMN">
+--- rozw
+<p><b>Plan:</b> wszystkie trzy trójkąty w rogach są podobne do połówki prostokąta. Wyrażamy boki przez jedną długość \(x\).</p>
+<div class="rule"><p><b>Podobieństwo:</b> trójkąty o takich samych kątach mają proporcjonalne boki.</p></div>
+<h4>Krok 1. Oznaczenia</h4>
+<p>\(|AD|=a\), \(|AB|=2a\), \(x=|DM|\).</p>
+<h4>Krok 2. Trójkąt MCL</h4>
+<p>\(LM\parallel BD\), więc trójkąt \(MCL\) jest podobny do \(DCB\): \(|MC|:|CL|=2:1\).</p>
+\[|MC|=2a-x,\quad|CL|=\frac{2a-x}{2}=a-\frac x2,\quad|LB|=a-|CL|=\frac x2\]
+<h4>Krok 3. Trójkąt NDM</h4>
+<p>\(\angle NML=90^\circ\), więc \(\angle DMN+\angle CML=90^\circ\). Stąd \(\angle DMN=\angle CLM\) i trójkąt \(NDM\) jest podobny do \(MCL\), przy czym \(DM\) odpowiada \(CL\), a \(DN\) odpowiada \(CM\):</p>
+\[|DN|=2|DM|=2x\]
+<h4>Krok 4. Trójkąt LBK</h4>
+<p>Tak samo \(\angle MLK=90^\circ\), więc \(LBK\) jest podobny do \(MCL\), a \(BK\) odpowiada \(CL\), \(BL\) odpowiada \(CM\):</p>
+\[|BK|=\frac{|BL|}{2}=\frac x4\]
+<h4>Krok 5. Pola</h4>
+\[P_{MDN}=\frac12\cdot x\cdot2x=x^2\qquad P_{KBL}=\frac12\cdot\frac x4\cdot\frac x2=\frac{x^2}{16}\]
+<div class="wynik"><p>Stosunek \(P_{MDN}:P_{KBL}=16\). Co kończy dowód.</p></div>
+
+=== 5
+<p>Wyznacz wszystkie wartości parametru \(m\), dla których równanie \(x^2+2mx+2m-1=0\) ma dwa różne rozwiązania \(x_1,x_2\) spełniające warunek \(m(x_1^2+x_2^2)=3m\cdot x_1x_2+2\).</p>
+--- rozw
+<div class="rule"><p><b>Viète:</b> \(x_1+x_2=-\frac ba\), \(x_1x_2=\frac ca\). \(x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2\).</p></div>
+<h4>Krok 1. Dwa różne pierwiastki</h4>
+\[\Delta=4m^2-4(2m-1)=4(m-1)^2\gt0\ \Rightarrow\ m\ne1\]
+<h4>Krok 2. Viète</h4>
+\[x_1+x_2=-2m,\quad x_1x_2=2m-1,\quad x_1^2+x_2^2=4m^2-4m+2\]
+<h4>Krok 3. Równanie</h4>
+\[m(4m^2-4m+2)=3m(2m-1)+2\]
+\[4m^3-10m^2+5m-2=0\]
+<h4>Krok 4. Rozkład</h4>
+<p>\(m=2\) jest pierwiastkiem: \(32-40+10-2=0\). Dzieląc przez \((m-2)\):</p>
+\[(m-2)(4m^2-2m+1)=0\]
+<p>Drugi czynnik ma \(\Delta=4-16\lt0\), więc nie ma pierwiastków.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m=2\).</p></div>
+
+=== 6
+<p>Rozwiąż równanie \(\cos(2x)+2\cos^2(3x)+\cos(4x)=0\) w przedziale \([0,\pi]\).</p>
+--- rozw
+<div class="rule"><p>\(2\cos^2\alpha=1+\cos2\alpha\).</p>
+<p><b>Suma cosinusów:</b> \(\cos\alpha+\cos\beta=2\cos\dfrac{\alpha+\beta}2\cos\dfrac{\alpha-\beta}2\).</p></div>
+<h4>Krok 1. Usuwamy kwadrat</h4>
+\[\cos2x+1+\cos6x+\cos4x=0\]
+<h4>Krok 2. Grupujemy</h4>
+<p>\(\cos2x+\cos6x=2\cos4x\cos2x\) oraz \(1+\cos4x=2\cos^22x\):</p>
+\[2\cos4x\cos2x+2\cos^22x=0\ \Rightarrow\ 2\cos2x(\cos4x+\cos2x)=0\]
+<h4>Krok 3. Jeszcze raz suma cosinusów</h4>
+\[4\cos2x\cdot\cos3x\cdot\cos x=0\]
+<h4>Krok 4. Trzy przypadki w \([0,\pi]\)</h4>
+<ul><li>\(\cos2x=0\): \(x=\frac\pi4,\ \frac{3\pi}4\)</li>
+<li>\(\cos3x=0\): \(x=\frac\pi6,\ \frac\pi2,\ \frac{5\pi}6\)</li>
+<li>\(\cos x=0\): \(x=\frac\pi2\)</li></ul>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi6,\dfrac\pi4,\dfrac\pi2,\dfrac{3\pi}4,\dfrac{5\pi}6\right\}\).</p></div>
+
+=== 7
+<p>Na czworokącie \(ABCD\) o bokach \(|AB|=3\), \(|BC|=3\), \(|CD|=5\), \(|DA|=8\) opisano okrąg. Oblicz promień tego okręgu.</p>
+--- rozw
+<p><b>Plan:</b> liczymy przekątną \(BD\) z dwóch trójkątów, potem promień z twierdzenia sinusów.</p>
+<div class="rule"><p>W czworokącie wpisanym \(\angle A+\angle C=180^\circ\), więc \(\cos C=-\cos A\).</p>
+<p><b>Twierdzenie sinusów:</b> \(\dfrac{a}{\sin\alpha}=2R\).</p></div>
+<h4>Krok 1. Trójkąt ABD</h4>
+\[BD^2=9+64-48\cos A\]
+<h4>Krok 2. Trójkąt BCD</h4>
+\[BD^2=9+25-30\cos C=34+30\cos A\]
+<h4>Krok 3. Porównujemy</h4>
+\[73-48\cos A=34+30\cos A\ \Rightarrow\ \cos A=\frac12,\ A=60^\circ\]
+\[BD^2=73-24=49\ \Rightarrow\ BD=7\]
+<h4>Krok 4. Promień</h4>
+\[R=\frac{BD}{2\sin60^\circ}=\frac{7}{\sqrt3}=\frac{7\sqrt3}{3}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(R=\dfrac{7\sqrt3}{3}\).</p></div>
+
+=== 8
+<p>Wielomian \(f(x)=x^3+ax^2+bx+c\) ma miejsce zerowe \(-2\). Styczna do wykresu \(f\) w punkcie \(A\) o pierwszej współrzędnej \(-2\) przecina ten wykres w punkcie \(P=(1,9)\). Wyznacz wzór wielomianu \(f\).</p>
+--- rozw
+<p><b>Plan:</b> różnica wielomianu i stycznej ma w punkcie styczności pierwiastek podwójny.</p>
+<div class="rule"><p>Jeśli \(y=g(x)\) jest styczna do wykresu w \(x_0\), to \(f(x)-g(x)\) dzieli się przez \((x-x_0)^2\).</p></div>
+<h4>Krok 1. Styczna</h4>
+<p>\(f(-2)=0\), więc styczna to \(y=k(x+2)\), gdzie \(k=f'(-2)\).</p>
+<h4>Krok 2. Różnica</h4>
+<p>\(f(x)-k(x+2)\) to wielomian trzeciego stopnia ze współczynnikiem \(1\) i pierwiastkiem podwójnym \(-2\). Trzecim pierwiastkiem jest pierwsza współrzędna drugiego punktu wspólnego, czyli \(1\):</p>
+\[f(x)=(x+2)^2(x-1)+k(x+2)\]
+<h4>Krok 3. Punkt P</h4>
+<p>\(P\) leży na stycznej: \(9=k\cdot(1+2)\), więc \(k=3\).</p>
+<h4>Krok 4. Wymnażamy</h4>
+\[f(x)=(x^2+4x+4)(x-1)+3x+6=x^3+3x^2+3x+2\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(f(x)=x^3+3x^2+3x+2\).</p></div>
+
+=== 9
+<p>Ciąg \((a_n)\) jest arytmetyczny i rosnący, \(a_6=15\) oraz \(a_{15}=a_3\cdot(a_8-6)\). Ciąg \((b_n)\) jest geometryczny, \(b_1=a_{11}\), \(b_2=a_6\). Oblicz sumę wszystkich wyrazów ciągu \((b_n)\).</p>
+--- rozw
+<div class="rule"><p>W ciągu arytmetycznym \(a_n=a_m+(n-m)r\). Rosnący: \(r\gt0\).</p>
+<p>Suma nieskończonego ciągu geometrycznego: \(S=\dfrac{b_1}{1-q}\), gdy \(|q|\lt1\).</p></div>
+<h4>Krok 1. Wszystko przez a₆ i r</h4>
+\[a_3=15-3r,\quad a_8=15+2r,\quad a_{15}=15+9r\]
+<h4>Krok 2. Równanie</h4>
+\[15+9r=(15-3r)(9+2r)=135+3r-6r^2\]
+\[6r^2+6r-120=0\ \Rightarrow\ r^2+r-20=0\ \Rightarrow\ r=4\ \text{lub}\ r=-5\]
+<p>Ciąg jest rosnący, więc \(r=4\).</p>
+<h4>Krok 3. Ciąg b</h4>
+\[b_1=a_{11}=15+5\cdot4=35,\quad b_2=15,\quad q=\frac{15}{35}=\frac37\]
+<h4>Krok 4. Suma</h4>
+\[S=\frac{35}{1-\frac37}=35\cdot\frac74=\frac{245}{4}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(S=\dfrac{245}{4}\).</p></div>
+
+=== 10
+<p>Dany jest ostrosłup prawidłowy trójkątny \(ABCD\) o podstawie \(ABC\). Płaszczyzna zawierająca krawędź \(AB\) i prostopadła do krawędzi \(CD\) przecina ją w punkcie \(E\), przy czym \(\dfrac{|CE|}{|DE|}=\dfrac3{11}\). Oblicz stosunek pola powierzchni całkowitej ostrosłupa do pola podstawy.</p>
+--- rozw
+<p><b>Plan:</b> \(AE\) jest wysokością w ścianie bocznej \(ACD\). Stąd związek między krawędzią podstawy i boczną.</p>
+<div class="rule"><p><b>Twierdzenie Pitagorasa.</b> Pole trójkąta równobocznego: \(\dfrac{a^2\sqrt3}{4}\).</p></div>
+<h4>Krok 1. Oznaczenia</h4>
+<p>\(|CE|=3k\), \(|DE|=11k\), więc krawędź boczna \(b=14k\). Krawędź podstawy \(a\).</p>
+<h4>Krok 2. AE na dwa sposoby</h4>
+<p>Płaszczyzna \(ABE\) jest prostopadła do \(CD\), więc \(AE\perp CD\).</p>
+\[|AE|^2=a^2-(3k)^2=(14k)^2-(11k)^2=75k^2\ \Rightarrow\ a^2=84k^2,\ a=2\sqrt{21}\,k\]
+<h4>Krok 3. Wysokość ściany bocznej (z D na AB)</h4>
+\[h_b=\sqrt{b^2-\left(\tfrac a2\right)^2}=\sqrt{196k^2-21k^2}=5\sqrt7\,k\]
+<h4>Krok 4. Pola</h4>
+\[P_b=3\cdot\frac12\cdot a\cdot h_b=3\sqrt{21}\cdot5\sqrt7\,k^2=105\sqrt3\,k^2\qquad P_p=\frac{84k^2\sqrt3}{4}=21\sqrt3\,k^2\]
+<h4>Krok 5. Stosunek</h4>
+\[\frac{P_c}{P_p}=\frac{105\sqrt3+21\sqrt3}{21\sqrt3}=\frac{126}{21}=6\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(6\).</p></div>
+
+=== 11
+<p>Dany jest równoległobok \(ABCD\) o wierzchołkach \(A=(-8,-1)\), \(D=(-13,9)\) i środku symetrii \(M=\left(-\frac92,1\right)\). Okrąg \(O\) przechodzi przez początek układu i jest styczny do prostych zawierających boki \(AB\) i \(BC\). Druga współrzędna środka okręgu jest ujemna. Wyznacz równanie tego okręgu.</p>
+--- rozw
+<div class="rule"><p>Środek symetrii jest środkiem obu przekątnych: \(C=2M-A\), \(B=2M-D\).</p>
+<p><b>Odległość punktu od prostej</b> \(Ax+By+C=0\): \(d=\dfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}\). Dla okręgu stycznego \(d=r\).</p></div>
+<h4>Krok 1. Wierzchołki B i C</h4>
+\[C=(-9+8,\ 2+1)=(-1,3)\qquad B=(-9+13,\ 2-9)=(4,-7)\]
+<h4>Krok 2. Proste</h4>
+\[AB:\ x+2y+10=0\qquad BC:\ 2x+y-1=0\]
+<h4>Krok 3. Równe odległości od środka S=(p,q)</h4>
+\[|p+2q+10|=|2p+q-1|\]
+<p>Czyli \(q=p-11\) (równość) albo \(q=-p-3\) (liczby przeciwne).</p>
+<h4>Krok 4. Okrąg przechodzi przez (0,0)</h4>
+<p>\(r^2=p^2+q^2\), więc \((p+2q+10)^2=5(p^2+q^2)\).</p>
+<p>Dla \(q=p-11\): \(p^2-38p+461=0\), \(\Delta\lt0\) – brak rozwiązań.</p>
+<p>Dla \(q=-p-3\): \((4-p)^2=5(2p^2+6p+9)\), czyli \(9p^2+38p+29=0\). Stąd \(p=-1\) (wtedy \(q=-2\)) lub \(p=-\frac{29}{9}\) (wtedy \(q=\frac29\gt0\) – odrzucamy).</p>
+<h4>Krok 5. Równanie</h4>
+<p>\(S=(-1,-2)\), \(r^2=1+4=5\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \((x+1)^2+(y+2)^2=5\).</p></div>
+
+=== 12.1
+<p>Rozważamy graniastosłupy prawidłowe trójkątne o polu powierzchni całkowitej \(24\sqrt3\). Wykaż, że objętość w zależności od krawędzi podstawy \(a\) określa wzór \(V(a)=6a-\frac18a^3\).</p>
+--- rozw
+<div class="rule"><p>Graniastosłup: dwie podstawy (trójkąty równoboczne) i trzy prostokąty \(a\times H\). \(V=P_p\cdot H\).</p></div>
+<h4>Krok 1. Pole całkowite</h4>
+\[2\cdot\frac{a^2\sqrt3}{4}+3aH=24\sqrt3\]
+<h4>Krok 2. Wysokość</h4>
+\[3aH=24\sqrt3-\frac{a^2\sqrt3}{2}=\frac{\sqrt3(48-a^2)}{2}\ \Rightarrow\ H=\frac{\sqrt3(48-a^2)}{6a}\]
+<p>\(H\gt0\) daje \(a\lt\sqrt{48}=4\sqrt3\).</p>
+<h4>Krok 3. Objętość</h4>
+\[V=\frac{a^2\sqrt3}{4}\cdot\frac{\sqrt3(48-a^2)}{6a}=\frac{3a(48-a^2)}{24}=\frac{a(48-a^2)}{8}\]
+<div class="wynik">\[V(a)=6a-\frac18a^3\]<p>Co kończy dowód.</p></div>
+
+=== 12.2
+<p>Objętość graniastosłupa wyraża się wzorem \(V(a)=6a-\frac18a^3\) dla \(a\in(0,4\sqrt3)\). Wyznacz krawędź podstawy graniastosłupa o największej objętości i oblicz tę objętość.</p>
+--- rozw
+<div class="rule"><p>Maksimum jest tam, gdzie pochodna zmienia znak z plusa na minus. \((x^n)'=nx^{n-1}\).</p></div>
+<h4>Krok 1. Pochodna</h4>
+\[V'(a)=6-\frac38a^2\]
+<h4>Krok 2. Miejsce zerowe</h4>
+\[\frac38a^2=6\ \Rightarrow\ a^2=16\ \Rightarrow\ a=4\]
+<p>Dla \(a\lt4\) pochodna jest dodatnia, dla \(a\gt4\) ujemna, więc w \(a=4\) jest największa wartość.</p>
+<h4>Krok 3. Wartość</h4>
+\[V(4)=24-8=16\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(a=4\), \(V_{\max}=16\).</p></div>
