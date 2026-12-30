@@ -1,0 +1,199 @@
+=== 1
+<p>Filiżanka kawy ma na początku \(80\,^\circ\)C, a w pokoju jest stale \(20\,^\circ\)C. Temperatura kawy: \(T(t)=(T_p-T_z)\cdot k^{-t}+T_z\) dla \(t\ge0\) (minuty), gdzie \(T_p\) to temperatura początkowa, \(T_z\) temperatura otoczenia, \(k\) stała. Po \(10\) minutach kawa ma \(65\,^\circ\)C. Oblicz temperaturę po następnych pięciu minutach, w zaokrągleniu do jedności.</p>
+--- rozw
+<p><b>Plan:</b> z danych po \(10\) minutach wyznaczamy \(k^{-10}\), potem liczymy \(T(15)\).</p>
+<div class="rule"><p><b>Potęgi:</b> \(k^{-15}=\left(k^{-10}\right)^{3/2}\), bo \((x^m)^n=x^{mn}\).</p></div>
+<h4>Krok 1. Wzór z danymi</h4>
+\[T(t)=60k^{-t}+20\]
+<h4>Krok 2. Po 10 minutach</h4>
+\[60k^{-10}+20=65\ \Rightarrow\ k^{-10}=\frac{45}{60}=\frac34\]
+<h4>Krok 3. Po 15 minutach</h4>
+\[k^{-15}=\left(\frac34\right)^{1{,}5}=\frac34\cdot\sqrt{\frac34}=\frac{3\sqrt3}{8}\approx0{,}6495\]
+\[T(15)=60\cdot0{,}6495+20\approx58{,}97\]
+<div class="wynik"><p><b>Odpowiedź:</b> około \(59\,^\circ\)C.</p></div>
+
+=== 2
+<p>Oblicz granicę \(\displaystyle\lim_{x\to2^-}\frac{x^3-8}{(x-2)^2}\).</p>
+--- rozw
+<div class="rule"><p><b>Różnica sześcianów:</b> \(x^3-y^3=(x-y)(x^2+xy+y^2)\).</p></div>
+<h4>Krok 1. Skracamy</h4>
+\[\frac{(x-2)(x^2+2x+4)}{(x-2)^2}=\frac{x^2+2x+4}{x-2}\]
+<h4>Krok 2. Zachowanie licznika i mianownika</h4>
+<p>Gdy \(x\to2\), licznik dąży do \(12\). Mianownik dąży do \(0\), a ponieważ \(x\lt2\), jest ujemny. Liczba bliska \(12\) podzielona przez bardzo małą liczbę ujemną to bardzo duża liczba ujemna.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> granica jest równa \(-\infty\).</p></div>
+
+=== 3
+<p>Prawdopodobieństwo, że opakowanie śmietany zawiera mniej niż \(36\%\) tłuszczu, wynosi \(0{,}01\). Kontrolujemy \(10\) losowych opakowań. Oblicz prawdopodobieństwo, że będzie wśród nich co najwyżej jedno takie opakowanie. Zaokrąglij do części tysięcznych.</p>
+--- rozw
+<div class="rule"><p><b>Schemat Bernoulliego:</b> \(P_n(k)=\binom nk p^k(1-p)^{n-k}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(n=10\), \(p=0{,}01\). „Co najwyżej jedno” to \(k=0\) lub \(k=1\).</p>
+<h4>Krok 2</h4>
+\[P=0{,}99^{10}+10\cdot0{,}01\cdot0{,}99^9=0{,}99^9(0{,}99+0{,}1)=0{,}99^9\cdot1{,}09\]
+\[\approx0{,}91352\cdot1{,}09\approx0{,}99573\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(0{,}996\).</p></div>
+
+=== 4
+<p>Funkcja \(f(x)=\dfrac{x^3-3x+2}{x}\), \(x\ne0\). Punkt \(P\) o pierwszej współrzędnej \(2\) należy do wykresu. Prosta \(y=ax+b\) jest styczna do wykresu w punkcie \(P\). Oblicz \(a\) i \(b\).</p>
+--- rozw
+<div class="rule"><p><b>Styczna</b> w punkcie \(x_0\): \(y=f'(x_0)(x-x_0)+f(x_0)\).</p>
+<p>\((x^n)'=nx^{n-1}\), \(\left(\frac1x\right)'=-\frac1{x^2}\).</p></div>
+<h4>Krok 1. Upraszczamy</h4>
+\[f(x)=x^2-3+\frac2x\]
+<h4>Krok 2. Punkt</h4>
+\[f(2)=4-3+1=2\]
+<h4>Krok 3. Pochodna</h4>
+\[f'(x)=2x-\frac2{x^2},\qquad f'(2)=4-\frac12=\frac72\]
+<h4>Krok 4. Styczna</h4>
+\[y=\frac72(x-2)+2=\frac72x-5\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(a=\dfrac72\), \(b=-5\).</p></div>
+
+=== 5
+<p>Wykaż, że jeżeli \(\log_54=a\) oraz \(\log_43=b\), to \(\log_{12}80=\dfrac{2a+1}{a(1+b)}\).</p>
+--- rozw
+<div class="rule"><p><b>Zmiana podstawy:</b> \(\log_xy=\dfrac{\log_cy}{\log_cx}\), w szczególności \(\log_xy=\dfrac1{\log_yx}\).</p></div>
+<h4>Krok 1. Przechodzimy na podstawę 4</h4>
+\[\log_{12}80=\frac{\log_480}{\log_412}\]
+<h4>Krok 2. Licznik</h4>
+\[\log_480=\log_4(16\cdot5)=2+\log_45=2+\frac1a\]
+<h4>Krok 3. Mianownik</h4>
+\[\log_412=\log_4(4\cdot3)=1+b\]
+<h4>Krok 4. Iloraz</h4>
+<div class="wynik">\[\log_{12}80=\frac{2+\frac1a}{1+b}=\frac{2a+1}{a(1+b)}\]<p>Co kończy dowód.</p></div>
+
+=== 6
+<p>Rozważamy wszystkie liczby naturalne, w których zapisie żadna cyfra się nie powtarza oraz dokładnie trzy cyfry są nieparzyste i dokładnie dwie parzyste. Oblicz, ile jest takich liczb.</p>
+--- rozw
+<p><b>Plan:</b> liczby są pięciocyfrowe. Liczymy wszystkie układy, a potem odejmujemy te z zerem na początku.</p>
+<div class="rule"><p>Wybór bez kolejności: \(\binom nk\). Ustawienie \(n\) różnych elementów: \(n!\). Zero nie może być pierwszą cyfrą.</p></div>
+<h4>Krok 1. Wszystkie układy</h4>
+<p>Cyfry nieparzyste: \(1,3,5,7,9\); parzyste: \(0,2,4,6,8\).</p>
+\[\binom53\cdot\binom52\cdot5!=10\cdot10\cdot120=12\,000\]
+<h4>Krok 2. Układy z zerem na początku</h4>
+<p>Zero jest jedną z parzystych. Drugą wybieramy z \(4\), nieparzyste na \(10\) sposobów, a pozostałe \(4\) cyfry ustawiamy na \(4!\):</p>
+\[4\cdot10\cdot24=960\]
+<h4>Krok 3. Odejmujemy</h4>
+\[12\,000-960=11\,040\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(11\,040\).</p></div>
+
+=== 7
+<p>Ciąg \((x,y,z)\) jest geometryczny i rosnący, a suma jego wyrazów to \(105\). Liczby \(x,y,z\) są odpowiednio pierwszym, drugim i szóstym wyrazem ciągu arytmetycznego. Oblicz \(x,y,z\).</p>
+--- rozw
+<div class="rule"><p>Ciąg geometryczny: \(y=xq\), \(z=xq^2\). Arytmetyczny: \(a_n=a_1+(n-1)r\).</p></div>
+<h4>Krok 1. Warunek arytmetyczny</h4>
+<p>\(y=x+r\), \(z=x+5r\), więc \(z-x=5(y-x)\).</p>
+<h4>Krok 2. Podstawiamy</h4>
+\[x(q^2-1)=5x(q-1)\]
+<p>\(x\ne0\) i \(q\ne1\) (ciąg rosnący), więc dzielimy przez \(x(q-1)\): \(q+1=5\), \(q=4\).</p>
+<h4>Krok 3. Suma</h4>
+\[x(1+4+16)=105\ \Rightarrow\ x=5\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=5,\ y=20,\ z=80\).</p></div>
+
+=== 8
+<p>W trójkącie \(ABC\), który nie jest równoramienny, \(|\angle ABC|=2|\angle BAC|\). Wykaż, że \(|AC|^2=|BC|^2+|AB|\cdot|BC|\).</p>
+--- rozw
+<p><b>Plan:</b> rysujemy dwusieczną kąta \(B\). Powstaje trójkąt równoramienny i trójkąt podobny do danego.</p>
+<div class="rule"><p><b>Cecha podobieństwa kąt–kąt:</b> dwa równe kąty wystarczą do podobieństwa.</p></div>
+<h4>Krok 1. Dwusieczna</h4>
+<p>Niech \(\angle BAC=\alpha\), \(\angle ABC=2\alpha\), a \(BD\) to dwusieczna kąta \(B\), \(D\in AC\). Wtedy \(\angle ABD=\angle DBC=\alpha\).</p>
+<h4>Krok 2. Trójkąt ABD</h4>
+<p>Ma dwa kąty równe \(\alpha\) (przy \(A\) i \(B\)), więc \(|AD|=|BD|\).</p>
+<h4>Krok 3. Podobieństwo</h4>
+<p>Trójkąt \(BDC\) ma kąt \(\alpha\) przy \(B\) i wspólny kąt \(C\) z trójkątem \(ABC\), więc \(BDC\sim ABC\):</p>
+\[\frac{|BC|}{|AC|}=\frac{|CD|}{|BC|}=\frac{|BD|}{|AB|}\]
+<h4>Krok 4. Dwa odcinki na AC</h4>
+\[|CD|=\frac{|BC|^2}{|AC|}\qquad |AD|=|BD|=\frac{|AB|\cdot|BC|}{|AC|}\]
+<h4>Krok 5. Suma</h4>
+\[|AC|=|AD|+|CD|=\frac{|AB|\cdot|BC|+|BC|^2}{|AC|}\]
+<div class="wynik"><p>Po pomnożeniu przez \(|AC|\): \(|AC|^2=|BC|^2+|AB|\cdot|BC|\). Co kończy dowód.</p></div>
+
+=== 9
+<p>Kwadrat \(ABCD\) ma bok \(a\). Punkt \(E\) jest środkiem boku \(CD\). Przekątna \(BD\) dzieli trójkąt \(ACE\) na figury \(AGF\) i \(CEFG\). Oblicz ich pola.</p>
+<img src="data/img/2024-maj-9.png" alt="Kwadrat z przekątnymi i odcinkiem AE">
+--- rozw
+<div class="rule"><p>Wprowadzamy współrzędne. Pole trójkąta: \(\frac12\cdot\) podstawa \(\cdot\) wysokość.</p></div>
+<h4>Krok 1. Współrzędne</h4>
+<p>\(A=(0,0)\), \(B=(a,0)\), \(C=(a,a)\), \(D=(0,a)\), \(E=(\frac a2,a)\).</p>
+<h4>Krok 2. Punkty G i F</h4>
+<p>\(G\) to środek kwadratu: \((\frac a2,\frac a2)\). \(F\) to przecięcie \(AE\) (\(y=2x\)) z \(BD\) (\(y=a-x\)): \(F=(\frac a3,\frac{2a}3)\).</p>
+<h4>Krok 3. Pole AGF</h4>
+<p>Podstawa \(FG\) leży na przekątnej \(BD\), a wysokość z \(A\) to połowa przekątnej \(AC\) (przekątne są prostopadłe):</p>
+\[|FG|=\sqrt{\left(\tfrac a6\right)^2+\left(\tfrac a6\right)^2}=\frac{a\sqrt2}{6},\qquad |AG|=\frac{a\sqrt2}{2}\]
+\[P_{AGF}=\frac12\cdot\frac{a\sqrt2}{6}\cdot\frac{a\sqrt2}{2}=\frac{a^2}{12}\]
+<h4>Krok 4. Pole CEFG</h4>
+<p>Cały trójkąt \(ACE\) ma podstawę \(CE=\frac a2\) i wysokość \(a\): \(P_{ACE}=\frac{a^2}{4}\).</p>
+\[P_{CEFG}=\frac{a^2}4-\frac{a^2}{12}=\frac{a^2}6\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(P_{AGF}=\dfrac{a^2}{12}\), \(P_{CEFG}=\dfrac{a^2}{6}\).</p></div>
+
+=== 10
+<p>Rozwiąż równanie \(\sin(4x)-\sin(2x)=4\cos^2x-3\) w zbiorze \([0,2\pi]\).</p>
+--- rozw
+<div class="rule"><p>\(\sin4x=2\sin2x\cos2x\) oraz \(\cos^2x=\dfrac{1+\cos2x}{2}\).</p></div>
+<h4>Krok 1. Lewa strona</h4>
+\[\sin4x-\sin2x=\sin2x\,(2\cos2x-1)\]
+<h4>Krok 2. Prawa strona</h4>
+\[4\cos^2x-3=2(1+\cos2x)-3=2\cos2x-1\]
+<h4>Krok 3. Iloczyn</h4>
+\[(2\cos2x-1)(\sin2x-1)=0\]
+<h4>Krok 4. Pierwszy czynnik</h4>
+<p>\(\cos2x=\frac12\), więc \(2x=\pm\frac\pi3+2k\pi\), \(x=\pm\frac\pi6+k\pi\). W \([0,2\pi]\): \(\frac\pi6,\frac{5\pi}6,\frac{7\pi}6,\frac{11\pi}6\).</p>
+<h4>Krok 5. Drugi czynnik</h4>
+<p>\(\sin2x=1\), więc \(x=\frac\pi4+k\pi\). W przedziale: \(\frac\pi4,\frac{5\pi}4\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi6,\dfrac\pi4,\dfrac{5\pi}6,\dfrac{7\pi}6,\dfrac{5\pi}4,\dfrac{11\pi}6\right\}\).</p></div>
+
+=== 11
+<p>Środek \(S\) okręgu o promieniu \(\sqrt5\) leży na prostej \(y=x+1\). Przez punkt \(A=(1,2)\), którego odległość od \(S\) jest większa od \(\sqrt5\), poprowadzono dwie styczne do okręgu w punktach \(B\) i \(C\). Pole czworokąta \(ABSC\) jest równe \(15\). Oblicz współrzędne \(S\).</p>
+--- rozw
+<div class="rule"><p>Styczna jest prostopadła do promienia w punkcie styczności. Odcinki stycznych z jednego punktu są równe.</p></div>
+<h4>Krok 1. Pole czworokąta</h4>
+<p>\(ABSC\) to dwa przystające trójkąty prostokątne \(ABS\) i \(ACS\):</p>
+\[15=2\cdot\frac12\cdot|AB|\cdot\sqrt5\ \Rightarrow\ |AB|=3\sqrt5\]
+<h4>Krok 2. Odległość AS</h4>
+\[|AS|^2=|AB|^2+r^2=45+5=50\]
+<h4>Krok 3. Punkt na prostej</h4>
+<p>\(S=(t,t+1)\):</p>
+\[(t-1)^2+(t+1-2)^2=50\ \Rightarrow\ (t-1)^2=25\ \Rightarrow\ t=6\ \text{lub}\ t=-4\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(S=(6,7)\) lub \(S=(-4,-3)\).</p></div>
+
+=== 12
+<p>Wyznacz wszystkie wartości \(m\), dla których równanie \(x^2-(3m+1)x+2m^2+m+1=0\) ma dwa różne rozwiązania \(x_1,x_2\) spełniające \(x_1^3+x_2^3+3x_1x_2(x_1+x_2-3)\le3m-7\).</p>
+--- rozw
+<div class="rule"><p><b>Viète:</b> \(s=x_1+x_2=-\frac ba\), \(p=x_1x_2=\frac ca\).</p>
+<p>\(x_1^3+x_2^3=s^3-3ps\).</p></div>
+<h4>Krok 1. Dwa pierwiastki</h4>
+\[\Delta=(3m+1)^2-4(2m^2+m+1)=m^2+2m-3=(m+3)(m-1)\gt0\]
+\[m\in(-\infty,-3)\cup(1,\infty)\]
+<h4>Krok 2. Lewa strona nierówności</h4>
+\[s^3-3ps+3p(s-3)=s^3-9p\]
+<h4>Krok 3. Wstawiamy s = 3m+1, p = 2m²+m+1</h4>
+\[27m^3+27m^2+9m+1-18m^2-9m-9\le3m-7\]
+\[27m^3+9m^2-3m-1\le0\]
+<h4>Krok 4. Rozkład</h4>
+\[9m^2(3m+1)-(3m+1)=(3m+1)(9m^2-1)=(3m+1)^2(3m-1)\le0\]
+<p>\((3m+1)^2\ge0\), więc nierówność zachodzi dla \(m\le\frac13\).</p>
+<h4>Krok 5. Część wspólna</h4>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(-\infty,-3)\).</p></div>
+
+=== 13.1
+<p>Rozważamy graniastosłupy prawidłowe trójkątne o objętości \(3456\) i krawędzi podstawy nie większej niż \(8\sqrt3\). Wykaż, że pole całkowite w zależności od krawędzi podstawy \(a\) to \(P(a)=\dfrac{a^2\sqrt3}{2}+\dfrac{13824\sqrt3}{a}\).</p>
+--- rozw
+<div class="rule"><p>\(V=P_p\cdot H\), pole trójkąta równobocznego \(\dfrac{a^2\sqrt3}{4}\).</p></div>
+<h4>Krok 1. Wysokość z objętości</h4>
+\[\frac{a^2\sqrt3}{4}\cdot H=3456\ \Rightarrow\ H=\frac{13824}{a^2\sqrt3}\]
+<h4>Krok 2. Pole całkowite</h4>
+\[P=2\cdot\frac{a^2\sqrt3}{4}+3aH=\frac{a^2\sqrt3}{2}+\frac{41472}{a\sqrt3}\]
+<p>\(\frac{41472}{\sqrt3}=\frac{41472\sqrt3}{3}=13824\sqrt3\).</p>
+<div class="wynik">\[P(a)=\frac{a^2\sqrt3}{2}+\frac{13824\sqrt3}{a}\]<p>Co kończy dowód.</p></div>
+
+=== 13.2
+<p>\(P(a)=\dfrac{a^2\sqrt3}{2}+\dfrac{13824\sqrt3}{a}\) dla \(a\in(0,8\sqrt3]\). Wyznacz krawędź podstawy graniastosłupa o najmniejszym polu całkowitym i to pole.</p>
+--- rozw
+<div class="rule"><p>Gdy pochodna jest ujemna w całym przedziale, funkcja maleje i najmniejszą wartość ma na prawym końcu.</p></div>
+<h4>Krok 1. Pochodna</h4>
+\[P'(a)=a\sqrt3-\frac{13824\sqrt3}{a^2}=\frac{\sqrt3(a^3-13824)}{a^2}\]
+<h4>Krok 2. Znak w dziedzinie</h4>
+<p>\(a^3=13824\) daje \(a=24\), ale \(8\sqrt3\approx13{,}86\lt24\). W całym przedziale \(a^3\lt13824\), więc \(P'(a)\lt0\): funkcja <b>maleje</b>.</p>
+<p><b>Uwaga:</b> nie wolno tu brać \(a=24\), bo nie należy do dziedziny.</p>
+<h4>Krok 3. Wartość na końcu</h4>
+\[P(8\sqrt3)=\frac{192\sqrt3}{2}+\frac{13824\sqrt3}{8\sqrt3}=96\sqrt3+1728\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(a=8\sqrt3\), \(P_{\min}=1728+96\sqrt3\).</p></div>

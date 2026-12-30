@@ -1,0 +1,178 @@
+=== 1
+<p>Ładunek w kondensatorze: \(Q(t)=Q_0\cdot\beta^{-t}\). W chwili \(t=4\) s wynosił \(2\) mC, a w \(t=6\) s \(18\) mC. Oblicz ładunek w chwili \(t=5\) s.</p>
+--- rozw
+<div class="rule"><p>\(\dfrac{x^m}{x^n}=x^{m-n}\).</p></div>
+<h4>Krok 1. Dzielimy równania</h4>
+\[\frac{Q_0\beta^{-6}}{Q_0\beta^{-4}}=\frac{18}{2}\ \Rightarrow\ \beta^{-2}=9\ \Rightarrow\ \beta^{-1}=3\]
+<p>(\(\beta\gt0\).)</p>
+<h4>Krok 2. Chwila t = 5</h4>
+<p>Z \(t=4\) do \(t=5\) ładunek mnoży się przez \(\beta^{-1}=3\):</p>
+\[Q(5)=2\cdot3=6\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(6\) mC.</p></div>
+
+=== 2
+<p>Okrąg jest styczny do boków \(AC\) i \(BC\) trójkąta \(ABC\) oraz przecina bok \(AB\) w punktach \(M\) i \(N\), przy czym \(0\lt|AM|\lt|AN|\lt|AB|\). Wykaż, że jeśli \(|AM|=|BN|\), to trójkąt \(ABC\) jest równoramienny.</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie o stycznej i siecznej:</b> jeśli z punktu \(A\) prowadzimy styczną (punkt styczności \(P\)) i sieczną przecinającą okrąg w \(M,N\), to \(|AP|^2=|AM|\cdot|AN|\).</p></div>
+<h4>Krok 1. Oznaczenia</h4>
+<p>\(P\) i \(Q\) to punkty styczności na \(AC\) i \(BC\).</p>
+<h4>Krok 2. Punkty A i B</h4>
+\[|AP|^2=|AM|\cdot|AN|\qquad|BQ|^2=|BN|\cdot|BM|\]
+<h4>Krok 3. Równość</h4>
+<p>\(|AN|=|AM|+|MN|\) i \(|BM|=|BN|+|MN|\). Skoro \(|AM|=|BN|\), to \(|AN|=|BM|\). Zatem \(|AP|^2=|BQ|^2\), czyli \(|AP|=|BQ|\).</p>
+<h4>Krok 4. Styczne z C</h4>
+<p>\(|CP|=|CQ|\), więc</p>
+<div class="wynik">\[|AC|=|AP|+|PC|=|BQ|+|QC|=|BC|\]<p>Trójkąt jest równoramienny. Co kończy dowód.</p></div>
+
+=== 3
+<p>Iloczyn średnicy podstawy i wysokości walca jest równy \(12\sqrt3\), a pole powierzchni całkowitej \(12\pi(\sqrt3+1)\). Oblicz objętość walca.</p>
+--- rozw
+<div class="rule"><p>Walec: \(P_c=2\pi r^2+2\pi rh\), \(V=\pi r^2h\).</p></div>
+<h4>Krok 1</h4>
+\[2r\cdot h=12\sqrt3\ \Rightarrow\ rh=6\sqrt3\]
+<h4>Krok 2. Pole</h4>
+\[2\pi r^2+2\pi\cdot6\sqrt3=12\sqrt3\pi+12\pi\ \Rightarrow\ r^2=6,\ r=\sqrt6\]
+<h4>Krok 3. Wysokość i objętość</h4>
+\[h=\frac{6\sqrt3}{\sqrt6}=3\sqrt2\qquad V=\pi\cdot6\cdot3\sqrt2=18\sqrt2\,\pi\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(V=18\sqrt2\,\pi\).</p></div>
+
+=== 4
+<p>Wykaż, że \(\dfrac1{\log_235+1}+\dfrac1{\log_7140-\log_72}+\dfrac1{\log_57+\log_52+1}=1\).</p>
+--- rozw
+<div class="rule"><p>\(1=\log_cc\), \(\log_cx+\log_cy=\log_c(xy)\), \(\log_cx-\log_cy=\log_c\frac xy\), \(\dfrac1{\log_xy}=\log_yx\).</p></div>
+<h4>Krok 1. Każdy mianownik to logarytm liczby 70</h4>
+\[\log_235+1=\log_235+\log_22=\log_270\]
+\[\log_7140-\log_72=\log_770\]
+\[\log_57+\log_52+1=\log_5(7\cdot2\cdot5)=\log_570\]
+<h4>Krok 2. Odwracamy i dodajemy</h4>
+<div class="wynik">\[\log_{70}2+\log_{70}7+\log_{70}5=\log_{70}70=1\]<p>Co kończy dowód.</p></div>
+
+=== 5
+<p>\(35\%\) osób ma wyższe wykształcenie. Niemieckim dobrze włada \(70\%\) osób z wyższym i \(40\%\) bez wyższego. Oblicz prawdopodobieństwo, że wylosowana osoba ma wyższe wykształcenie, jeśli dobrze włada niemieckim. Zaokrąglij do setnych.</p>
+--- rozw
+<div class="rule"><p><b>Wzór Bayesa:</b> \(P(W\mid N)=\dfrac{P(W)\cdot P(N\mid W)}{P(N)}\), a \(P(N)\) liczymy z prawdopodobieństwa całkowitego.</p></div>
+<h4>Krok 1. P(N)</h4>
+\[P(N)=0{,}35\cdot0{,}7+0{,}65\cdot0{,}4=0{,}245+0{,}26=0{,}505\]
+<h4>Krok 2</h4>
+\[P(W\mid N)=\frac{0{,}245}{0{,}505}\approx0{,}4851\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(0{,}49\).</p></div>
+
+=== 6
+<p>Rozwiąż równanie \(|4x-8|+|x-2|=|2-x|+|x+2|+4\).</p>
+--- rozw
+<div class="rule"><p>\(|2-x|=|x-2|\), \(|4x-8|=4|x-2|\).</p></div>
+<h4>Krok 1. Upraszczamy</h4>
+<p>\(|x-2|\) i \(|2-x|\) się redukują:</p>
+\[4|x-2|=|x+2|+4\]
+<h4>Krok 2. Przedziały</h4>
+<p>\(x\lt-2\): \(8-4x=-x-2+4\Rightarrow x=2\) – nie należy do przedziału.</p>
+<p>\(-2\le x\lt2\): \(8-4x=x+6\Rightarrow x=\frac25\) – należy.</p>
+<p>\(x\ge2\): \(4x-8=x+6\Rightarrow x=\frac{14}3\) – należy.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=\dfrac25\) lub \(x=\dfrac{14}{3}\).</p></div>
+
+=== 7
+<p>Dany jest okrąg \((x+1)^2+(y-3)^2=50\) i punkty \(A=(6,4)\), \(B=(-6,8)\). Punkt \(C\) leży na okręgu i \(|AC|=|BC|\). Oblicz współrzędne \(C\).</p>
+--- rozw
+<div class="rule"><p>Punkty równo odległe od \(A\) i \(B\) leżą na symetralnej odcinka \(AB\): prostej przez jego środek, prostopadłej do niego.</p></div>
+<h4>Krok 1. Symetralna</h4>
+<p>Środek \(AB\): \((0,6)\). Wektor \(AB=[-12,4]\). Symetralna: \(-12x+4(y-6)=0\), czyli \(y=3x+6\).</p>
+<h4>Krok 2. Przecięcie z okręgiem</h4>
+\[(x+1)^2+(3x+3)^2=50\ \Rightarrow\ 10(x+1)^2=50\ \Rightarrow\ x=-1\pm\sqrt5\]
+<h4>Krok 3. Drugie współrzędne</h4>
+<p>\(y=3x+6=3\pm3\sqrt5\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(C=(\sqrt5-1,\ 3+3\sqrt5)\) lub \(C=(-\sqrt5-1,\ 3-3\sqrt5)\).</p></div>
+
+=== 8
+<p>Oblicz \(\displaystyle\lim_{n\to\infty}\frac{1+3+5+\ldots+(2n+1)}{\binom n2}\).</p>
+--- rozw
+<div class="rule"><p>Suma ciągu arytmetycznego: \(\dfrac{(\text{pierwszy}+\text{ostatni})\cdot\text{liczba wyrazów}}{2}\). \(\binom n2=\dfrac{n(n-1)}2\).</p></div>
+<h4>Krok 1. Licznik</h4>
+<p>Wyrazów jest \(n+1\):</p>
+\[\frac{(1+2n+1)(n+1)}{2}=(n+1)^2\]
+<h4>Krok 2. Granica</h4>
+\[\lim_{n\to\infty}\frac{2(n+1)^2}{n(n-1)}=\lim_{n\to\infty}\frac{2\left(1+\frac1n\right)^2}{1-\frac1n}=2\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(2\).</p></div>
+
+=== 9
+<p>Rozwiąż równanie \(\sin^4x=\sin x\cos x-\cos^4x\) w zbiorze \([-\pi,2\pi]\).</p>
+--- rozw
+<div class="rule"><p>\(\sin^4x+\cos^4x=(\sin^2x+\cos^2x)^2-2\sin^2x\cos^2x\). \(\sin2x=2\sin x\cos x\).</p></div>
+<h4>Krok 1</h4>
+\[1-2\sin^2x\cos^2x=\sin x\cos x\]
+<h4>Krok 2. Podstawienie u = sin 2x</h4>
+\[1-\frac{u^2}{2}=\frac u2\ \Rightarrow\ u^2+u-2=0\ \Rightarrow\ u=1\ \text{lub}\ u=-2\]
+<p>\(u\in[-1,1]\), więc \(\sin2x=1\).</p>
+<h4>Krok 3</h4>
+\[2x=\frac\pi2+2k\pi\ \Rightarrow\ x=\frac\pi4+k\pi\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{-\dfrac{3\pi}4,\ \dfrac\pi4,\ \dfrac{5\pi}4\right\}\).</p></div>
+
+=== 10
+<p>Malejący ciąg arytmetyczny \((a_n)\) spełnia \(a_3+a_5=10\), a ciąg \((2a_1+4,\ a_4-1,\ -\frac18a_7)\) jest geometryczny. Oblicz wyrazy tego ciągu geometrycznego.</p>
+--- rozw
+<div class="rule"><p>Arytmetyczny: \(a_3+a_5=2a_4\). Geometryczny \((x,y,z)\): \(y^2=xz\).</p></div>
+<h4>Krok 1</h4>
+<p>\(a_4=5\), więc \(a_1=5-3r\), \(a_7=5+3r\).</p>
+<h4>Krok 2. Równanie</h4>
+\[4^2=(14-6r)\cdot\left(-\frac{5+3r}{8}\right)\]
+\[128=18r^2-12r-70\ \Rightarrow\ 3r^2-2r-33=0\]
+\[\Delta=400,\quad r=\frac{11}{3}\ \text{lub}\ r=-3\]
+<p>Ciąg maleje: \(r=-3\).</p>
+<h4>Krok 3. Wyrazy</h4>
+<p>\(a_1=14\), \(a_7=-4\):</p>
+\[2a_1+4=32,\quad a_4-1=4,\quad-\frac18a_7=\frac12\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\left(32,\ 4,\ \dfrac12\right)\).</p></div>
+
+=== 11
+<p>\(f(x)=x^2-3x-m^2+m+3\). Wyznacz wszystkie \(m\), dla których \(f\) ma dwa różne miejsca zerowe spełniające \(|x_1^2-x_2^2|\le12\).</p>
+--- rozw
+<div class="rule"><p>\(x_1^2-x_2^2=(x_1-x_2)(x_1+x_2)\). Przy \(a=1\): \(|x_1-x_2|=\sqrt\Delta\), \(x_1+x_2=-b\).</p></div>
+<h4>Krok 1. Wyróżnik</h4>
+\[\Delta=9-4(-m^2+m+3)=4m^2-4m-3=(2m+1)(2m-3)\gt0\]
+\[m\in\left(-\infty,-\tfrac12\right)\cup\left(\tfrac32,\infty\right)\]
+<h4>Krok 2. Warunek</h4>
+\[\sqrt\Delta\cdot3\le12\ \Rightarrow\ \Delta\le16\ \Rightarrow\ 4m^2-4m-19\le0\]
+\[m\in\left[\tfrac12-\sqrt5,\ \tfrac12+\sqrt5\right]\]
+<h4>Krok 3. Część wspólna</h4>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in\left[\dfrac12-\sqrt5,\,-\dfrac12\right)\cup\left(\dfrac32,\ \dfrac12+\sqrt5\right]\).</p></div>
+
+=== 12
+<p>W ostrokątnym trójkącie \(ABC\) kąt \(BAC\) jest dwa razy większy od kąta \(ABC=\alpha\). \(D\) to środek \(AB\), \(\beta=|\angle ADC|\). Oblicz \(\dfrac{\operatorname{tg}\beta}{\sin2\alpha}\).</p>
+<img src="data/img/probna-2024-grudzien-12.png" alt="Trójkąt ABC ze środkową CD">
+--- rozw
+<div class="rule"><p>\(\operatorname{ctg}x=\dfrac{\cos x}{\sin x}\), \(\sin(x-y)=\sin x\cos y-\cos x\sin y\).</p></div>
+<h4>Krok 1. Wysokość</h4>
+<p>Niech \(CH=h\) to wysokość na \(AB\) (trójkąt ostrokątny, więc \(H\in AB\)).</p>
+\[|AH|=h\operatorname{ctg}2\alpha,\qquad|HB|=h\operatorname{ctg}\alpha\]
+<h4>Krok 2. Odcinek HD</h4>
+\[|HD|=\frac{|AB|}{2}-|AH|=\frac{h(\operatorname{ctg}\alpha-\operatorname{ctg}2\alpha)}{2}\gt0\]
+<h4>Krok 3. Różnica cotangensów</h4>
+\[\operatorname{ctg}\alpha-\operatorname{ctg}2\alpha=\frac{\sin2\alpha\cos\alpha-\cos2\alpha\sin\alpha}{\sin\alpha\sin2\alpha}=\frac{\sin\alpha}{\sin\alpha\sin2\alpha}=\frac1{\sin2\alpha}\]
+<h4>Krok 4. Tangens β</h4>
+\[\operatorname{tg}\beta=\frac{|CH|}{|HD|}=\frac{h}{\frac{h}{2\sin2\alpha}}=2\sin2\alpha\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{\operatorname{tg}\beta}{\sin2\alpha}=2\).</p></div>
+
+=== 13.1
+<p>\(f(x)=\dfrac{12x-84}{x-8}\), \(x\lt8\). Czworokąt \(OBCD\): \(O=(0,0)\), \(B\) i \(D\) to punkty przecięcia wykresu z osiami \(Ox\) i \(Oy\), \(C\) leży na wykresie i ma obie współrzędne dodatnie. Wykaż, że pole w zależności od \(x\) punktu \(C\) to \(P(x)=\dfrac{21}4\cdot\dfrac{x^2-56}{x-8}\).</p>
+<img src="data/img/probna-2024-grudzien-13.png" alt="Wykres funkcji i czworokąt OBCD">
+--- rozw
+<p><b>Plan:</b> przekątna \(OC\) dzieli czworokąt na dwa trójkąty.</p>
+<h4>Krok 1. Punkty B i D</h4>
+<p>\(f(x)=0\) dla \(x=7\): \(B=(7,0)\). \(f(0)=\frac{21}{2}\): \(D=(0,\frac{21}2)\).</p>
+<h4>Krok 2. Dwa trójkąty</h4>
+<p>\(C=(x,y)\), \(x\in(0,7)\).</p>
+\[P=P_{OBC}+P_{OCD}=\frac12\cdot7\cdot y+\frac12\cdot\frac{21}{2}\cdot x=\frac{7y}{2}+\frac{21x}{4}\]
+<h4>Krok 3. Podstawiamy y</h4>
+\[P=\frac{42x-294}{x-8}+\frac{21x}{4}=\frac{4(42x-294)+21x(x-8)}{4(x-8)}=\frac{21x^2-1176}{4(x-8)}\]
+<div class="wynik">\[P(x)=\frac{21}{4}\cdot\frac{x^2-56}{x-8}\]<p>Co kończy dowód.</p></div>
+
+=== 13.2
+<p>\(P(x)=\dfrac{21}4\cdot\dfrac{x^2-56}{x-8}\) dla \(x\in(0,7)\). Oblicz współrzędne \(C\), dla których pole \(OBCD\) jest największe.</p>
+--- rozw
+<div class="rule"><p><b>Pochodna ilorazu.</b> Maksimum: pochodna zmienia znak z plusa na minus.</p></div>
+<h4>Krok 1. Pochodna</h4>
+\[P'(x)=\frac{21}{4}\cdot\frac{2x(x-8)-(x^2-56)}{(x-8)^2}=\frac{21}{4}\cdot\frac{x^2-16x+56}{(x-8)^2}\]
+<h4>Krok 2. Miejsca zerowe</h4>
+<p>\(x^2-16x+56=0\): \(x=8\pm2\sqrt2\). W \((0,7)\) leży tylko \(x=8-2\sqrt2\approx5{,}17\). Przed nim pochodna dodatnia, za nim ujemna.</p>
+<h4>Krok 3. Druga współrzędna</h4>
+\[y=\frac{12(8-2\sqrt2)-84}{-2\sqrt2}=\frac{12-24\sqrt2}{-2\sqrt2}=12-3\sqrt2\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(C=(8-2\sqrt2,\ 12-3\sqrt2)\).</p></div>
