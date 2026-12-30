@@ -1,0 +1,180 @@
+=== 1
+<p>Suma rozwiązań równania \(\big||x-4|-2\big|=3\): A. \(8\), B. \(9\), C. \(12\), D. \(16\).</p>
+--- rozw
+<div class="rule"><p>\(|u|=c\ (c\gt0)\iff u=c\ \text{lub}\ u=-c\).</p></div>
+<h4>Krok 1</h4>
+<p>\(|x-4|=5\) lub \(|x-4|=-1\) (niemożliwe).</p>
+<h4>Krok 2</h4>
+<p>\(x=9\) lub \(x=-1\), suma \(8\).</p>
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 2
+<p>\(a_1=4\), \(a_{n+1}=\dfrac{2a_n}{\sqrt2}\), \(b_n=a_n+a_{n+2}\). Wzór \(b_n\): A. \((\sqrt2)^{n+3}\), B. \(2^{n+4}\), C. \(3\cdot2^{\frac{n+3}2}\), D. \(4\cdot(\sqrt2)^{2n}\).</p>
+--- rozw
+<div class="rule"><p>Ciąg geometryczny: \(a_n=a_1q^{n-1}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(q=\frac2{\sqrt2}=\sqrt2\), więc \(a_{n+2}=2a_n\) i \(b_n=3a_n\).</p>
+<h4>Krok 2</h4>
+\[b_n=3\cdot4\cdot2^{\frac{n-1}2}=3\cdot2^{\frac{n+3}2}\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 3
+<p>Jedyny pierwiastek rzeczywisty \(w(x)=2x^3+(c-5)x^2+cx-5\) (\(c\) całkowite) jest liczbą pierwszą. \(c\) to: A. \(19\), B. \(4\), C. \(-1\), D. \(-4\).</p>
+--- rozw
+<div class="rule"><p>Całkowity pierwiastek wielomianu o całkowitych współczynnikach dzieli wyraz wolny.</p></div>
+<h4>Krok 1</h4>
+<p>Pierwiastek dzieli \(-5\) i jest pierwszy: \(x=5\).</p>
+<h4>Krok 2</h4>
+\[w(5)=120+30c=0\ \Rightarrow\ c=-4\]
+<h4>Krok 3. Sprawdzenie</h4>
+<p>\(w(x)=(x-5)(2x^2+x+1)\), trójmian ma \(\Delta\lt0\).</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 4
+<p>\(\log_x\sqrt y=\frac13\), \(\log_y\sqrt[3]z=\frac14\). \(\log_z\sqrt[4]x\) to: A. \(18\), B. \(1\), C. \(\frac12\), D. \(\frac15\).</p>
+--- rozw
+<div class="rule"><p>\(\log_ab\cdot\log_bc=\log_ac\), \(\log_ab^k=k\log_ab\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\log_xy=\frac23\), \(\log_yz=\frac34\).</p>
+<h4>Krok 2</h4>
+<p>\(\log_xz=\frac23\cdot\frac34=\frac12\), więc \(\log_zx=2\).</p>
+<h4>Krok 3</h4>
+<p>\(\log_z\sqrt[4]x=\frac14\cdot2=\frac12\).</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 5
+<p>Ile funkcji można określić na zbiorze \(\{-2,-1,3,4\}\) o wartościach w \(\{5,\ldots,10\}\)? A. \(2880\), B. \(1296\), C. \(360\), D. \(24\).</p>
+--- rozw
+<div class="rule"><p>Każdemu z \(k\) argumentów przypisujemy jedną z \(n\) wartości: \(n^k\).</p></div>
+<h4>Krok 1</h4>
+\[6^4=1296\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 6
+<p>Wyznacz \(k\), dla którego \(\displaystyle\lim_{n\to\infty}\frac{kn!-(n-2)!}{(k-2)n!+k(n-1)!}=9\).</p>
+--- rozw
+<div class="rule"><p>\(n!=n\cdot(n-1)!=n(n-1)\cdot(n-2)!\). Dzielimy przez największy składnik.</p></div>
+<h4>Krok 1. Dzielimy przez n!</h4>
+\[\frac{k-\frac1{n(n-1)}}{(k-2)+\frac kn}\to\frac k{k-2}\]
+<h4>Krok 2</h4>
+\[k=9(k-2)\ \Rightarrow\ k=\frac94=2{,}25\]
+<div class="wynik"><p><b>Odpowiedź:</b> cyfry \(2,2,5\).</p></div>
+
+=== 7
+<p>Ciąg na przemian czarnych i białych kwadratów o wspólnym wierzchołku. Pierwszy (czarny) ma bok \(3\sqrt{13}\), każdy następny \(\frac23\) poprzedniego. Oblicz pole czarnego obszaru.</p>
+<img src="data/img/probna-nowa-era-2016-7.png" alt="Kwadraty czarne i białe">
+--- rozw
+<div class="rule"><p>\(S=\dfrac{a_1}{1-q}\) dla \(|q|\lt1\). Pola kwadratów tworzą ciąg o ilorazie \(\frac49\).</p></div>
+<h4>Krok 1</h4>
+<p>Czarne pole to \(P_1-P_2+P_3-P_4+\ldots\) – szereg o ilorazie \(-\frac49\).</p>
+<h4>Krok 2</h4>
+\[S=\frac{117}{1+\frac49}=117\cdot\frac9{13}=81\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(81\).</p></div>
+
+=== 8
+<p>\(ABC\) – prostokątny z przeciwprostokątną \(AB\), \(D\in BC\), \(\angle DAB=2\angle CAD\), \(|BD|=a\), \(\angle CAD=\alpha\). Wykaż, że \(|AD|=\dfrac{a(1-4\sin^2\alpha)}{2\sin\alpha}\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie sinusów.</b> \(\cos3\alpha=\cos\alpha(1-4\sin^2\alpha)\), \(\sin2\alpha=2\sin\alpha\cos\alpha\).</p></div>
+<h4>Krok 1. Kąty</h4>
+<p>\(\angle CAB=3\alpha\), więc \(\angle B=90^\circ-3\alpha\).</p>
+<h4>Krok 2. Trójkąt ABD</h4>
+\[\frac{|AD|}{\sin(90^\circ-3\alpha)}=\frac a{\sin2\alpha}\ \Rightarrow\ |AD|=\frac{a\cos3\alpha}{\sin2\alpha}\]
+<h4>Krok 3</h4>
+\[|AD|=\frac{a\cos\alpha(1-4\sin^2\alpha)}{2\sin\alpha\cos\alpha}=\frac{a(1-4\sin^2\alpha)}{2\sin\alpha}\]
+<div class="wynik"><p>Co kończy dowód.</p></div>
+
+=== 9
+<p>Wykaż, że \(f(x)=3x^{10}-5x^6+3\) nie ma pierwiastków rzeczywistych.</p>
+--- rozw
+<div class="rule"><p>Jeśli najmniejsza wartość funkcji jest dodatnia, to funkcja nie ma miejsc zerowych.</p></div>
+<h4>Krok 1. t = x², t ≥ 0</h4>
+\[g(t)=3t^5-5t^3+3,\qquad g'(t)=15t^2(t-1)(t+1)\]
+<h4>Krok 2</h4>
+<p>Dla \(t\in(0,1)\) funkcja maleje, dla \(t\gt1\) rośnie. Minimum \(g(1)=1\gt0\).</p>
+<div class="wynik"><p>Zatem \(f(x)\gt0\). Co kończy dowód.</p></div>
+
+=== 10
+<p>Rozwiąż \(\sin x\cos3x+\operatorname{tg}x\cos^2x=0\).</p>
+--- rozw
+<div class="rule"><p>Dziedzina: \(\cos x\ne0\). \(\cos a+\cos b=2\cos\dfrac{a+b}2\cos\dfrac{a-b}2\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\operatorname{tg}x\cos^2x=\sin x\cos x\), więc \(\sin x(\cos3x+\cos x)=0\).</p>
+<h4>Krok 2</h4>
+\[2\sin x\cos2x\cos x=0\]
+<p>\(\cos x\ne0\), więc \(\sin x=0\) lub \(\cos2x=0\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=k\pi\) lub \(x=\dfrac\pi4+\dfrac{k\pi}2\), \(k\in\mathbb Z\).</p></div>
+
+=== 11
+<p>\(f(x)=\dfrac{x+3}{1-x}\). Wyznacz styczne tworzące z osią \(Ox\) kąt \(45^\circ\).</p>
+--- rozw
+<div class="rule"><p>\(f'(x_0)=\operatorname{tg}45^\circ=1\).</p></div>
+<h4>Krok 1</h4>
+\[f'(x)=\frac{(1-x)+(x+3)}{(1-x)^2}=\frac4{(1-x)^2}\]
+<h4>Krok 2</h4>
+<p>\((1-x)^2=4\): \(x=-1\) (\(f=1\)) lub \(x=3\) (\(f=-3\)).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(y=x+2\) i \(y=x-6\).</p></div>
+
+=== 12
+<p>Losujemy jednocześnie dwie liczby z \(\{1,\ldots,n\}\). Dla jakich \(n\) prawdopodobieństwo, że różnią się co najmniej o \(3\), to \(\dfrac7{12}\)?</p>
+--- rozw
+<div class="rule"><p>Par o różnicy \(d\) jest \(n-d\). Wszystkich par \(\binom n2\).</p></div>
+<h4>Krok 1. Pary sprzyjające</h4>
+\[(n-3)+(n-4)+\ldots+1=\frac{(n-3)(n-2)}2\]
+<h4>Krok 2. Równanie</h4>
+\[\frac{(n-2)(n-3)}{n(n-1)}=\frac7{12}\ \Rightarrow\ 5n^2-53n+72=0\]
+<h4>Krok 3</h4>
+<p>\(n=9\) lub \(n=1{,}6\) (nie jest naturalne).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(n=9\).</p></div>
+
+=== 13
+<p>W trapez równoramienny wpisano okrąg o środku \(S\). Odległość \(S\) od końców dłuższej podstawy to \(10\), cosinus kąta ostrego \(\frac35\). Oblicz pole.</p>
+--- rozw
+<div class="rule"><p>Środek okręgu wpisanego leży na dwusiecznych kątów. \(\cos^2\frac\theta2=\dfrac{1+\cos\theta}2\).</p></div>
+<h4>Krok 1. Połowa kąta</h4>
+<p>\(\cos\frac\theta2=\frac2{\sqrt5}\), \(\sin\frac\theta2=\frac1{\sqrt5}\).</p>
+<h4>Krok 2. Promień i podstawy</h4>
+<p>\(r=10\sin\frac\theta2=2\sqrt5\), połowa \(AB\): \(10\cos\frac\theta2=4\sqrt5\).</p>
+<p>Przy górnej podstawie połowa kąta to \(90^\circ-\frac\theta2\), więc połowa \(CD\): \(r\operatorname{tg}\frac\theta2=\sqrt5\).</p>
+<h4>Krok 3. Pole</h4>
+\[P=\frac{8\sqrt5+2\sqrt5}2\cdot4\sqrt5=100\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(100\).</p></div>
+
+=== 14
+<p>\(A'B'\) to obraz odcinka \(A=(2,6)\), \(B=(-4,4)\) w jednokładności o środku \(O=(0,3)\) i skali \(k\). \(A'\) leży na prostej \(x+2y+10=0\). Wyznacz okrąg o średnicy \(A'B'\).</p>
+--- rozw
+<div class="rule"><p>Jednokładność: \(\vec{OA'}=k\cdot\vec{OA}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(A'=(2k,\ 3+3k)\). Wstawiamy do prostej: \(8k+16=0\), \(k=-2\).</p>
+<h4>Krok 2</h4>
+<p>\(A'=(-4,-3)\), \(B'=(8,1)\).</p>
+<h4>Krok 3</h4>
+<p>Środek \((2,-1)\), \(r^2=36+4=40\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \((x-2)^2+(y+1)^2=40\).</p></div>
+
+=== 15
+<p>Prosta \(y=(a-3)x+a+4\) przecina parabolę \(y=\frac12x^2-2ax+a+8\) w punktach o odciętych \(x_1,x_2\). Dla jakich \(a\) zachodzi \(x_1^3+x_2^3\le9x_1x_2\)?</p>
+--- rozw
+<div class="rule"><p><b>Wzory Viète'a.</b> \(x_1^3+x_2^3=s^3-3ps\).</p></div>
+<h4>Krok 1. Równanie</h4>
+\[x^2-6(a-1)x+8=0\]
+<h4>Krok 2. Dwa punkty</h4>
+<p>\(s=6(a-1)\), \(p=8\), \(\Delta=s^2-32\gt0\), więc \(|s|\gt4\sqrt2\).</p>
+<h4>Krok 3. Nierówność</h4>
+\[s^3-24s-72\le0\iff(s-6)(s^2+6s+12)\le0\]
+<p>Drugi czynnik jest dodatni, więc \(s\le6\).</p>
+<h4>Krok 4</h4>
+<p>\(a=\frac s6+1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(a\in\left(-\infty,\ 1-\dfrac{2\sqrt2}3\right)\cup\left(1+\dfrac{2\sqrt2}3,\ 2\right\rangle\).</p></div>
+
+=== 16
+<p>Ostrosłup o podstawie równobocznej \(ABC\), \(|AB|=12\), wysokość \(SD=16\). Na jakiej wysokości przeciąć go płaszczyzną równoległą do podstawy, żeby graniastosłup pod przekrojem miał największą objętość?</p>
+<img src="data/img/probna-nowa-era-2016-16.png" alt="Ostrosłup z wpisanym graniastosłupem">
+--- rozw
+<div class="rule"><p>Przekrój równoległy do podstawy jest podobny do podstawy w skali \(\dfrac{H-h}H\).</p></div>
+<h4>Krok 1</h4>
+<p>Bok przekroju: \(12\cdot\frac{16-h}{16}=\frac34(16-h)\).</p>
+<h4>Krok 2</h4>
+\[V(h)=\frac{\sqrt3}4\cdot\frac9{16}(16-h)^2h,\quad h\in(0,16)\]
+<h4>Krok 3</h4>
+<p>Pochodna \(\big((16-h)^2h\big)'=(16-h)(16-3h)\) zmienia znak z plusa na minus w \(h=\frac{16}3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(h=\dfrac{16}3\).</p></div>
