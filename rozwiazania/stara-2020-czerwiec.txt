@@ -1,0 +1,136 @@
+=== 1
+<p>Rozwiąż nierówność \(\left(\dfrac1x-1\right)^{-1}\le1\).</p>
+--- rozw
+<div class="rule"><p>\(a^{-1}=\frac1a\) dla \(a\ne0\). Nierówność z ułamkiem sprowadzamy do „ułamek \(\le0\)” i badamy znak iloczynu; nie mnożymy przez wyrażenie o nieznanym znaku.</p></div>
+<h4>Krok 1. Dziedzina</h4>
+<p>\(x\ne0\) oraz \(\frac1x-1\ne0\), czyli \(x\ne1\).</p>
+<h4>Krok 2. Uproszczenie</h4>
+\[\left(\frac{1-x}x\right)^{-1}=\frac x{1-x}\le1\iff\frac{2x-1}{1-x}\le0\iff(2x-1)(1-x)\le0\]
+<h4>Krok 3</h4>
+<p>\(x\le\frac12\) lub \(x\gt1\), bez \(x=0\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in(-\infty,0)\cup\left(0,\frac12\right\rangle\cup(1,\infty)\).</p></div>
+
+=== 2
+<p>Dla jakich \(a\) równanie \(|x-5|=(a-1)^2-4\) ma dwa różne rozwiązania dodatnie?</p>
+--- rozw
+<div class="rule"><p>\(|x-5|=c\) ma dla \(c\gt0\) rozwiązania \(5+c\) i \(5-c\).</p></div>
+<h4>Krok 1</h4>
+<p>Oba dodatnie i różne: \(0\lt c\lt5\), gdzie \(c=(a-1)^2-4\).</p>
+<h4>Krok 2</h4>
+\[4\lt(a-1)^2\lt9\iff2\lt|a-1|\lt3\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(a\in(-2,-1)\cup(3,4)\).</p></div>
+
+=== 3
+<p>Liczby dodatnie spełniają \(a^2+2a=4b^2+4b\). Wykaż, że \(a=2b\).</p>
+--- rozw
+<div class="rule"><p>Dopełnienie do kwadratu. Jeśli liczby dodatnie mają równe kwadraty, to są równe.</p></div>
+<h4>Krok 1. Dodajemy 1</h4>
+\[a^2+2a+1=4b^2+4b+1\iff(a+1)^2=(2b+1)^2\]
+<h4>Krok 2</h4>
+<p>\(a+1\) i \(2b+1\) są dodatnie, więc \(a+1=2b+1\).</p>
+<div class="wynik"><p>\(a=2b\). Co kończy dowód.</p></div>
+
+=== 4
+<p>\(|AC|=|BC|=6\), \(D\) – środek \(AB\). Okrąg o środku \(D\) jest styczny do \(AC\) w \(M\). Odcinek \(KL\) (\(K\in AC\), \(L\in BC\), \(|KC|=|LC|=2\)) jest styczny do okręgu. Wykaż, że \(\dfrac{|AM|}{|MC|}=\dfrac45\).</p>
+<img src="data/img/stara-2020-czerwiec-4.png" alt="Trójkąt równoramienny z półokręgiem">
+--- rozw
+<div class="rule"><p>Promień poprowadzony do punktu styczności jest prostopadły do stycznej. Twierdzenie Talesa.</p></div>
+<h4>Krok 1. Oznaczenia</h4>
+<p>\(c=|AD|\), \(\alpha\) – kąt przy \(A\), \(h=|CD|=6\sin\alpha\), \(r=|DM|=c\sin\alpha\).</p>
+<h4>Krok 2. Styczna KL</h4>
+<p>\(KL\parallel AB\) i odcina \(\frac26=\frac13\) wysokości od wierzchołka \(C\), więc jej odległość od \(D\) to \(\frac23h\). Jest to promień:</p>
+\[c\sin\alpha=\tfrac23\cdot6\sin\alpha\ \Rightarrow\ c=4\]
+<h4>Krok 3</h4>
+<p>\(\cos\alpha=\frac c6=\frac23\), \(|AM|=c\cos\alpha=\frac83\), \(|MC|=6-\frac83=\frac{10}3\).</p>
+<div class="wynik"><p>\(\frac{|AM|}{|MC|}=\frac45\). Co kończy dowód.</p></div>
+
+=== 5
+<p>Ciąg geometryczny \((a_1,a_2,a_3)\) ma sumę \(\frac{21}4\). Liczby \(a_1,a_2,a_3\) są odpowiednio czwartym, drugim i pierwszym wyrazem rosnącego ciągu arytmetycznego. Oblicz \(a_1\).</p>
+--- rozw
+<div class="rule"><p>\(b_n=b_1+(n-1)r\). W ciągu geometrycznym \(a_2^2=a_1a_3\).</p></div>
+<h4>Krok 1</h4>
+<p>\(a_3=b_1\), \(a_2=a_3+r\), \(a_1=a_3+3r\), gdzie \(r\gt0\).</p>
+<h4>Krok 2</h4>
+\[(a_3+r)^2=(a_3+3r)a_3\ \Rightarrow\ r^2=a_3r\ \Rightarrow\ a_3=r\]
+<h4>Krok 3</h4>
+<p>\(a_3=r\), \(a_2=2r\), \(a_1=4r\), więc \(7r=\frac{21}4\), \(r=\frac34\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(a_1=3\).</p></div>
+
+=== 6
+<p>Rozwiąż \(3\cos2x+10\cos^2x=24\sin x-3\) dla \(x\in\langle0,2\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\cos2x=1-2\sin^2x\), \(\cos^2x=1-\sin^2x\).</p></div>
+<h4>Krok 1. t = sin x</h4>
+\[3-6t^2+10-10t^2=24t-3\iff2t^2+3t-2=0\]
+<h4>Krok 2</h4>
+<p>\(t=\frac12\) lub \(t=-2\) (odpada).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi6,\dfrac{5\pi}6\right\}\).</p></div>
+
+=== 7
+<p>\(x^2-(3m+2)x+2m^2+7m-15=0\). Dla jakich \(m\) istnieją różne rozwiązania spełniające \(2x_1^2+5x_1x_2+2x_2^2=2\)?</p>
+--- rozw
+<div class="rule"><p>Wzory Viète'a: \(x_1^2+x_2^2=s^2-2p\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\Delta=(m-8)^2\gt0\), więc \(m\ne8\).</p>
+<h4>Krok 2</h4>
+<p>\(2(s^2-2p)+5p=2s^2+p=2\).</p>
+\[2(3m+2)^2+2m^2+7m-15=2\iff20m^2+31m-9=0\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(m=-\dfrac95\) lub \(m=\dfrac14\).</p></div>
+
+=== 8
+<p>\(|AC|=|BC|=10\), \(\angle ABC=30^\circ\). Punkt \(P\) na \(BC\): \(\dfrac{|BP|}{|PC|}=\dfrac23\). Oblicz \(\sin\alpha\), gdzie \(\alpha=\angle PAB\).</p>
+<img src="data/img/stara-2020-czerwiec-8.png" alt="Trójkąt równoramienny z punktem P">
+--- rozw
+<div class="rule"><p>Twierdzenie cosinusów i twierdzenie sinusów.</p></div>
+<h4>Krok 1</h4>
+<p>\(|AB|=2\cdot10\cos30^\circ=10\sqrt3\), \(|BP|=\frac25\cdot10=4\).</p>
+<h4>Krok 2</h4>
+\[|AP|^2=300+16-2\cdot10\sqrt3\cdot4\cdot\frac{\sqrt3}2=196,\quad|AP|=14\]
+<h4>Krok 3</h4>
+\[\frac{4}{\sin\alpha}=\frac{14}{\sin30^\circ}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\sin\alpha=\dfrac17\).</p></div>
+
+=== 9
+<p>Prosta \(x+y-10=0\) przecina okrąg \(x^2+y^2-8x-6y+8=0\) w \(K,L\). \(S\) – środek \(KL\). Wyznacz obraz okręgu w jednokładności o środku \(S\) i skali \(-3\).</p>
+--- rozw
+<div class="rule"><p>Środek cięciwy to rzut środka okręgu na prostą. Jednokładność: \(\vec{SO'}=k\vec{SO}\), \(r'=|k|r\).</p></div>
+<h4>Krok 1</h4>
+<p>\(O=(4,3)\), \(r^2=17\).</p>
+<h4>Krok 2. Rzut na prostą</h4>
+<p>\(S=(4+t,3+t)\) z \(7+2t=10\), więc \(S=(5{,}5;\,4{,}5)\).</p>
+<h4>Krok 3</h4>
+<p>\(O'=S-3(O-S)=(10,9)\), \(r'^2=9\cdot17=153\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \((x-10)^2+(y-9)^2=153\).</p></div>
+
+=== 10
+<p>Kwadrat o boku \(2\), \(P\in BC\), \(Q\in CD\), \(|PC|=|QD|=x\). Dla jakiego \(x\) pole \(APQ\) jest najmniejsze?</p>
+<img src="data/img/stara-2020-czerwiec-10.png" alt="Kwadrat z trójkątem APQ">
+--- rozw
+<div class="rule"><p>Od pola kwadratu odejmujemy trójkąty narożne. Funkcja kwadratowa z \(a\gt0\) ma minimum w wierzchołku.</p></div>
+<h4>Krok 1</h4>
+\[P(x)=4-\frac{2(2-x)}2-\frac{x(2-x)}2-\frac{2x}2=\frac{x^2-2x+4}2\]
+<h4>Krok 2</h4>
+<p>Wierzchołek: \(x=1\in(0,2)\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=1\), pole \(\dfrac32\).</p></div>
+
+=== 11
+<p>Ile jest liczb siedmiocyfrowych z dokładnie trzema jedynkami i dokładnie dwiema dwójkami?</p>
+--- rozw
+<div class="rule"><p>Przypadki według pierwszej cyfry (nie może być zerem). Reguła mnożenia.</p></div>
+<h4>Krok 1. Pierwsza to 1</h4>
+<p>\(\binom62\binom42\cdot8^2=5760\).</p>
+<h4>Krok 2. Pierwsza to 2</h4>
+<p>\(\binom63\binom31\cdot8^2=3840\).</p>
+<h4>Krok 3. Pierwsza z {3,…,9}</h4>
+<p>\(7\cdot\binom63\binom32\cdot8=3360\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(5760+3840+3360=12960\).</p></div>
+
+=== 12
+<p>Podstawa ostrosłupa: trapez \(AB\parallel CD\), \(|AD|=10\), \(|BC|=16\), \(\angle ABC=30^\circ\). Każda ściana boczna tworzy z podstawą kąt \(\alpha\), \(\operatorname{tg}\alpha=\frac92\). Oblicz objętość.</p>
+--- rozw
+<div class="rule"><p>Równe nachylenie ścian: spodek wysokości to środek okręgu wpisanego w podstawę. W czworokąt opisany na okręgu: \(a+c=b+d\).</p></div>
+<h4>Krok 1. Trapez</h4>
+<p>\(|AB|+|CD|=26\). Wysokość \(h=16\sin30^\circ=8\), promień \(r=4\).</p>
+<h4>Krok 2. Pole i wysokość</h4>
+<p>\(P=\frac{26}2\cdot8=104\), \(H=r\operatorname{tg}\alpha=18\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(V=\frac13\cdot104\cdot18=624\).</p></div>

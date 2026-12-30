@@ -1,0 +1,115 @@
+=== 1
+<p>Wykaż, że dla dodatnich \(x,y\ne1\): \(\log_x(xy)\cdot\log_y\left(\dfrac yx\right)=\log_y(xy)\cdot\log_x\left(\dfrac yx\right)\).</p>
+--- rozw
+<div class="rule"><p>\(\log_yx=\dfrac1{\log_xy}\).</p></div>
+<h4>Krok 1. t = log_x y ≠ 0</h4>
+\[L=(1+t)\left(1-\frac1t\right),\qquad P=\left(\frac1t+1\right)(t-1)\]
+<h4>Krok 2</h4>
+<p>Obie strony równe \(\dfrac{(t+1)(t-1)}t\).</p>
+<div class="wynik"><p>Co kończy dowód.</p></div>
+
+=== 2
+<p>\(W(x)=x^3-3mx^2+(3m^2-1)x-9m^2+20m+4\). Wykres po przesunięciu o \([-3,0]\) przechodzi przez \((0,0)\). Wyznacz pierwiastki.</p>
+--- rozw
+<div class="rule"><p>Po przesunięciu o \([-3,0]\) dostajemy \(y=W(x+3)\).</p></div>
+<h4>Krok 1</h4>
+<p>\(W(3)=28-7m=0\), \(m=4\).</p>
+<h4>Krok 2</h4>
+\[W(x)=x^3-12x^2+47x-60=(x-3)(x-4)(x-5)\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(3,4,5\).</p></div>
+
+=== 3
+<p>\((m^2-m)x^2-x+1=0\). Dla jakich \(m\) są dwa różne rozwiązania z \(\dfrac1{x_1+x_2}\le\dfrac m3\le\dfrac1{x_1}+\dfrac1{x_2}\)?</p>
+--- rozw
+<div class="rule"><p>Wzory Viète'a: \(\dfrac1{x_1}+\dfrac1{x_2}=\dfrac{x_1+x_2}{x_1x_2}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(m\ne0,1\), \(\Delta=1-4(m^2-m)\gt0\): \(m\in\left(\frac{1-\sqrt2}2,\frac{1+\sqrt2}2\right)\).</p>
+<h4>Krok 2</h4>
+<p>\(\frac1{x_1+x_2}=m^2-m\), \(\frac1{x_1}+\frac1{x_2}=1\).</p>
+<h4>Krok 3</h4>
+<p>\(m^2-m\le\frac m3\): \(m\in\langle0,\frac43\rangle\). \(\frac m3\le1\): \(m\le3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(0,1)\cup\left(1,\dfrac{1+\sqrt2}2\right)\).</p></div>
+
+=== 4
+<p>Trzy liczby tworzą ciąg arytmetyczny. Po dodaniu \(5,3,4\) powstaje rosnący ciąg geometryczny, w którym trzeci wyraz jest \(4\) razy większy od pierwszego. Znajdź liczby.</p>
+--- rozw
+<div class="rule"><p>W ciągu geometrycznym \(g_3=g_1q^2\).</p></div>
+<h4>Krok 1</h4>
+<p>\(q^2=4\); rosnący: \(q=2\), \(g\gt0\). Liczby: \(g-5,\ 2g-3,\ 4g-4\).</p>
+<h4>Krok 2. Arytmetyczny</h4>
+\[2(2g-3)=(g-5)+(4g-4)\ \Rightarrow\ g=3\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(-2,\ 3,\ 8\).</p></div>
+
+=== 5
+<p>Rozwiąż \(\sin^22x-4\sin^2x+1=0\) w \(\langle0,2\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\sin2x=2\sin x\cos x\), \(\cos^2x=1-\sin^2x\).</p></div>
+<h4>Krok 1. s = sin x</h4>
+\[4s^2(1-s^2)-4s^2+1=0\iff s^4=\frac14\iff s^2=\frac12\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi4,\dfrac{3\pi}4,\dfrac{5\pi}4,\dfrac{7\pi}4\right\}\).</p></div>
+
+=== 6
+<p>Rozwiąż \(|2x-6|+|x+7|\ge17\).</p>
+--- rozw
+<div class="rule"><p>Moduły zdejmujemy w przedziałach.</p></div>
+<h4>Krok 1. x &lt; −7</h4>
+<p>\(-3x-1\ge17\), \(x\le-6\): wszystkie \(x\lt-7\).</p>
+<h4>Krok 2. −7 ≤ x &lt; 3</h4>
+<p>\(13-x\ge17\), \(x\le-4\).</p>
+<h4>Krok 3. x ≥ 3</h4>
+<p>\(3x+1\ge17\), \(x\ge\frac{16}3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in(-\infty,-4\rangle\cup\left\langle\dfrac{16}3,\infty\right)\).</p></div>
+
+=== 7
+<p>W trapez \(ABCD\) można wpisać okrąg, a \(AB,BC,CD,AD\) tworzą ciąg geometryczny. Uzasadnij, że to romb.</p>
+--- rozw
+<div class="rule"><p>W czworokącie opisanym na okręgu sumy przeciwległych boków są równe.</p></div>
+<h4>Krok 1</h4>
+<p>Boki \(a,aq,aq^2,aq^3\): \(a+aq^2=aq+aq^3\).</p>
+<h4>Krok 2</h4>
+\[a(1+q^2)(1-q)=0\ \Rightarrow\ q=1\]
+<div class="wynik"><p>Wszystkie boki są równe. Co kończy dowód.</p></div>
+
+=== 8
+<p>\(ABC\) równoboczny, \(D\in AB\), \(|AD|:|DB|=2:3\). Oblicz \(\operatorname{tg}\angle ACD\).</p>
+--- rozw
+<div class="rule"><p>Twierdzenie cosinusów i sinusów.</p></div>
+<h4>Krok 1. Bok 5, AD = 2</h4>
+<p>\(|CD|^2=4+25-10=19\).</p>
+<h4>Krok 2</h4>
+<p>\(\sin\angle ACD=\frac{2\sin60^\circ}{\sqrt{19}}=\frac{\sqrt3}{\sqrt{19}}\), \(\cos\angle ACD=\frac{25+19-4}{10\sqrt{19}}=\frac4{\sqrt{19}}\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{\sqrt3}4\).</p></div>
+
+=== 9
+<p>Wyznacz styczne do okręgu \(x^2+y^2+4x-6y-3=0\) prostopadłe do \(x+2y-6=0\).</p>
+--- rozw
+<div class="rule"><p>Proste prostopadłe: \(a_1a_2=-1\). Styczna: odległość od środka równa \(r\).</p></div>
+<h4>Krok 1</h4>
+<p>\(S=(-2,3)\), \(r=4\). Szukane: \(2x-y+c=0\).</p>
+<h4>Krok 2</h4>
+\[\frac{|c-7|}{\sqrt5}=4\ \Rightarrow\ c=7\pm4\sqrt5\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(y=2x+7+4\sqrt5\) i \(y=2x+7-4\sqrt5\).</p></div>
+
+=== 10
+<p>Ostrosłup prawidłowy czworokątny o krawędzi podstawy \(a\), ściany boczne nachylone pod kątem \(2\alpha\). Płaszczyzna przez krawędź podstawy połowi ten kąt. Oblicz pole przekroju.</p>
+--- rozw
+<div class="rule"><p>Przekrój to trapez równoramienny. Twierdzenie sinusów w przekroju prostopadłym do krawędzi \(AB\).</p></div>
+<h4>Krok 1</h4>
+<p>\(M,N\) – środki \(AB,CD\), \(K\in SN\) z \(\angle KMN=\alpha\). W \(MNK\) kąty \(\alpha,2\alpha,180^\circ-3\alpha\):</p>
+\[|MK|=\frac{a\sin2\alpha}{\sin3\alpha},\qquad|NK|=\frac{a\sin\alpha}{\sin3\alpha}\]
+<h4>Krok 2. Górna podstawa</h4>
+<p>\(|SN|=\frac a{2\cos2\alpha}\), \(|EF|=a\left(1-\frac{|NK|}{|SN|}\right)=\frac{a\sin\alpha}{\sin3\alpha}\) (bo \(2\sin\alpha\cos2\alpha=\sin3\alpha-\sin\alpha\)).</p>
+<h4>Krok 3. Pole</h4>
+\[P=\frac{a+|EF|}2\cdot|MK|=\frac{a^2\sin2\alpha(\sin3\alpha+\sin\alpha)}{2\sin^23\alpha}\]
+<p>oraz \(\sin3\alpha+\sin\alpha=2\sin2\alpha\cos\alpha\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(P=\dfrac{a^2\sin^22\alpha\cos\alpha}{\sin^23\alpha}\).</p></div>
+
+=== 11
+<p>Sześć kostek różnych kolorów. Prawdopodobieństwo: dokładnie dwie jedynki, dokładnie trzy szóstki i suma parzysta?</p>
+--- rozw
+<div class="rule"><p>Model klasyczny, wybór miejsc.</p></div>
+<h4>Krok 1</h4>
+<p>Szósta kostka: \(k\in\{2,3,4,5\}\), suma \(20+k\) parzysta, więc \(k\in\{2,4\}\).</p>
+<h4>Krok 2</h4>
+\[|A|=\binom62\binom43\cdot2=120\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(P=\dfrac{120}{6^6}=\dfrac5{1944}\).</p></div>
