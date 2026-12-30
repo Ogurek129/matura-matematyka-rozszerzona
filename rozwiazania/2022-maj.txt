@@ -1,0 +1,218 @@
+=== 1
+<p>Liczba \(\log_3\sqrt{27}-\log_{27}\sqrt3\) jest równa: A. \(\frac43\), B. \(\frac12\), C. \(\frac{11}{12}\), D. \(3\).</p>
+--- rozw
+<div class="rule"><p><b>Logarytm potęgi:</b> \(\log_a b^r=r\log_a b\). <b>Zamiana podstawy:</b> \(\log_{a^k}b^m=\frac mk\log_a b\).</p></div>
+<h4>Krok 1. Pierwszy logarytm</h4>
+\[\log_3\sqrt{27}=\log_3 3^{3/2}=\frac32\]
+<h4>Krok 2. Drugi logarytm</h4>
+\[\log_{27}\sqrt3=\log_{3^3}3^{1/2}=\frac{1/2}{3}=\frac16\]
+<h4>Krok 3. Różnica</h4>
+\[\frac32-\frac16=\frac96-\frac16=\frac86=\frac43\]
+<div class="wynik"><p><b>Odpowiedź: A.</b> \(\frac43\).</p></div>
+
+=== 2
+<p>Funkcja \(f\) jest określona wzorem \(f(x)=\dfrac{x^3-8}{x-2}\) dla każdej liczby rzeczywistej \(x\ne2\). Wartość pochodnej tej funkcji dla argumentu \(x=\frac12\) jest równa: A. \(\frac34\), B. \(\frac94\), C. \(3\), D. \(\frac{54}8\).</p>
+--- rozw
+<div class="rule"><p><b>Wzór skróconego mnożenia:</b> \(x^3-8=(x-2)(x^2+2x+4)\). Pochodna wielomianu: \((x^n)'=nx^{n-1}\).</p></div>
+<h4>Krok 1. Uproszczenie</h4>
+<p>Dla \(x\ne2\) można skrócić ułamek: \(f(x)=x^2+2x+4\).</p>
+<h4>Krok 2. Pochodna</h4>
+\[f'(x)=2x+2\]
+<h4>Krok 3. Wartość w \(\frac12\)</h4>
+\[f'\left(\tfrac12\right)=2\cdot\tfrac12+2=3\]
+<div class="wynik"><p><b>Odpowiedź: C.</b> \(3\).</p></div>
+
+=== 3
+<p>Jeżeli \(\cos\beta=-\frac13\) i \(\beta\in\left(\pi,\frac32\pi\right)\), to wartość wyrażenia \(\sin\left(\beta-\frac13\pi\right)\) jest równa: A. \(\dfrac{-2\sqrt2+\sqrt3}{6}\), B. \(\dfrac{2\sqrt6+1}{6}\), C. \(\dfrac{2\sqrt2+\sqrt3}{6}\), D. \(\dfrac{1-2\sqrt6}{6}\).</p>
+--- rozw
+<div class="rule"><p><b>Jedynka trygonometryczna:</b> \(\sin^2\beta+\cos^2\beta=1\). <b>Wzór na różnicę:</b> \(\sin(\alpha-\gamma)=\sin\alpha\cos\gamma-\cos\alpha\sin\gamma\).</p></div>
+<h4>Krok 1. Znak sinusa</h4>
+<p>Dla \(\beta\in(\pi,\frac32\pi)\) (trzecia ćwiartka) sinus jest ujemny:</p>
+\[\sin\beta=-\sqrt{1-\tfrac19}=-\frac{2\sqrt2}{3}\]
+<h4>Krok 2. Wzór na różnicę</h4>
+\[\sin\left(\beta-\tfrac\pi3\right)=\sin\beta\cdot\tfrac12-\cos\beta\cdot\tfrac{\sqrt3}2\]
+<h4>Krok 3. Podstawienie</h4>
+\[=-\frac{2\sqrt2}{3}\cdot\frac12+\frac13\cdot\frac{\sqrt3}2=-\frac{\sqrt2}3+\frac{\sqrt3}6=\frac{-2\sqrt2+\sqrt3}6\]
+<div class="wynik"><p><b>Odpowiedź: A.</b> \(\dfrac{-2\sqrt2+\sqrt3}{6}\).</p></div>
+
+=== 4
+<p>Dane są dwie urny z kulami. W każdej z urn jest siedem kul. W pierwszej urnie są jedna kula biała i sześć kul czarnych, w drugiej urnie są cztery kule białe i trzy kule czarne. Rzucamy jeden raz symetryczną monetą. Jeżeli wypadnie reszka, to losujemy jedną kulę z pierwszej urny, w przeciwnym przypadku – jedną kulę z drugiej urny. Prawdopodobieństwo zdarzenia polegającego na tym, że wylosujemy kulę białą w tym doświadczeniu, jest równe: A. \(\frac5{14}\), B. \(\frac9{14}\), C. \(\frac57\), D. \(\frac67\).</p>
+--- rozw
+<div class="rule"><p><b>Prawdopodobieństwo całkowite:</b> \(P(B)=P(R)\cdot P(B\mid R)+P(O)\cdot P(B\mid O)\), gdzie \(R\) to reszka, \(O\) to orzeł.</p></div>
+<h4>Krok 1. Dane</h4>
+\[P(R)=P(O)=\tfrac12,\qquad P(B\mid R)=\tfrac17,\qquad P(B\mid O)=\tfrac47\]
+<h4>Krok 2. Suma</h4>
+\[P(B)=\tfrac12\cdot\tfrac17+\tfrac12\cdot\tfrac47=\tfrac12\cdot\tfrac57=\tfrac5{14}\]
+<div class="wynik"><p><b>Odpowiedź: A.</b> \(\frac5{14}\).</p></div>
+
+=== 5
+<p>Ciąg \((a_n)\) jest określony dla każdej liczby naturalnej \(n\ge1\) wzorem \(a_n=\dfrac{(7p-1)n^3+5pn-3}{(p+1)n^3+n^2+p}\), gdzie \(p\) jest liczbą rzeczywistą dodatnią. Oblicz wartość \(p\), dla której granica ciągu \((a_n)\) jest równa \(\frac43\). W poniższe kratki wpisz kolejno – od lewej do prawej – pierwszą, drugą oraz trzecią cyfrę po przecinku nieskończonego rozwinięcia dziesiętnego otrzymanego wyniku.</p>
+--- rozw
+<div class="rule"><p><b>Granica ilorazu wielomianów tego samego stopnia:</b> \(\lim\frac{a_3n^3+\dots}{b_3n^3+\dots}=\frac{a_3}{b_3}\), gdy \(b_3\ne0\).</p></div>
+<h4>Krok 1. Granica</h4>
+\[\lim_{n\to\infty}a_n=\frac{7p-1}{p+1}\]
+<h4>Krok 2. Równanie</h4>
+\[\frac{7p-1}{p+1}=\frac43\ \Leftrightarrow\ 21p-3=4p+4\ \Leftrightarrow\ 17p=7\ \Leftrightarrow\ p=\frac7{17}\]
+<h4>Krok 3. Rozwinięcie dziesiętne</h4>
+<p>\(\frac7{17}=0{,}41176470588\ldots\), więc pierwsza, druga i trzecia cyfra po przecinku to \(4\), \(1\), \(1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(p=\dfrac7{17}\); w kratki wpisujemy kolejno \(4\), \(1\), \(1\).</p></div>
+
+=== 6
+<p>Wykaż, że dla każdej liczby rzeczywistej \(x\) i dla każdej liczby rzeczywistej \(y\) takich, że \(2x\gt y\), spełniona jest nierówność \(7x^3+4x^2y\ge y^3+2xy^2-x^3\).</p>
+--- rozw
+<div class="rule"><p><b>Dowód nierówności przez przeniesienie na jedną stronę i rozkład na czynniki.</b> Kwadrat \((2x+y)^2\) jest nieujemny.</p></div>
+<h4>Krok 1. Różnica</h4>
+\[7x^3+4x^2y-y^3-2xy^2+x^3=8x^3+4x^2y-2xy^2-y^3\]
+<h4>Krok 2. Rozkład</h4>
+<p>Mnożymy \((2x-y)(4x^2+4xy+y^2)=8x^3+8x^2y+2xy^2-4x^2y-4xy^2-y^3\). Po zebraniu wyrazów podobnych: \(8x^3+4x^2y-2xy^2-y^3\). Ponadto \(4x^2+4xy+y^2=(2x+y)^2\), zatem</p>
+\[8x^3+4x^2y-2xy^2-y^3=(2x-y)(2x+y)^2\]
+<h4>Krok 3. Znak</h4>
+<p>Z założenia \(2x-y\gt0\), a \((2x+y)^2\ge0\). Iloczyn jest więc nieujemny, czyli \(7x^3+4x^2y\ge y^3+2xy^2-x^3\). Co kończy dowód.</p>
+<div class="wynik"><p>Nierówność zachodzi dla \(2x\gt y\), co kończy dowód.</p></div>
+
+=== 7
+<p>Rozwiąż równanie \(|x-3|=2x+11\).</p>
+--- rozw
+<div class="rule"><p><b>Definicja wartości bezwzględnej:</b> \(|a|=a\) dla \(a\ge0\), \(|a|=-a\) dla \(a\lt0\). Rozwiązanie musi spełniać także \(2x+11\ge0\).</p></div>
+<h4>Krok 1. Przypadek \(x\ge3\)</h4>
+\[x-3=2x+11\ \Rightarrow\ x=-14\]
+<p>\(-14\) nie spełnia \(x\ge3\), odrzucamy.</p>
+<h4>Krok 2. Przypadek \(x\lt3\)</h4>
+\[3-x=2x+11\ \Rightarrow\ -8=3x\ \Rightarrow\ x=-\frac83\]
+<p>\(-\frac83\lt3\) oraz \(2\cdot(-\frac83)+11=\frac{17}3\ge0\). Rozwiązanie poprawne.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=-\dfrac83\).</p></div>
+
+=== 8
+<p>Punkt \(P\) jest punktem przecięcia przekątnych trapezu \(ABCD\). Długość podstawy \(CD\) jest o \(2\) mniejsza od długości podstawy \(AB\). Promień okręgu opisanego na trójkącie ostrokątnym \(CPD\) jest o \(3\) mniejszy od promienia okręgu opisanego na trójkącie \(APB\). Wykaż, że spełniony jest warunek \(|DP|^2+|CP|^2-|CD|^2=\dfrac{4\sqrt2}{3}\cdot|DP|\cdot|CP|\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie sinusów:</b> \(\dfrac{c}{\sin\gamma}=2R\). <b>Twierdzenie cosinusów:</b> \(c^2=a^2+b^2-2ab\cos\gamma\). Kąty wierzchołkowe są równe.</p></div>
+<h4>Krok 1. Kąt przy P</h4>
+<p>Odcinki \(AC\) i \(BD\) przecinają się w \(P\), więc \(\angle CPD=\angle APB=\theta\) (kąty wierzchołkowe). Trójkąt \(CPD\) jest ostrokątny, więc \(\theta\) jest ostry, \(\sin\theta\gt0\), \(\cos\theta\gt0\).</p>
+<h4>Krok 2. Cosinusy w trójkącie CPD</h4>
+\[|CD|^2=|DP|^2+|CP|^2-2|DP||CP|\cos\theta\ \Rightarrow\ |DP|^2+|CP|^2-|CD|^2=2|DP||CP|\cos\theta\]
+<h4>Krok 3. Promienie</h4>
+<p>Z twierdzenia sinusów w trójkątach \(CPD\) i \(APB\) (oba mają kąt \(\theta\) przy \(P\)): \(R_{CPD}=\dfrac{|CD|}{2\sin\theta}\), \(R_{APB}=\dfrac{|AB|}{2\sin\theta}\).</p>
+<h4>Krok 4. Różnica promieni</h4>
+\[R_{APB}-R_{CPD}=\frac{|AB|-|CD|}{2\sin\theta}=\frac{2}{2\sin\theta}=\frac1{\sin\theta}\]
+<p>Z warunku zadania ta różnica równa się \(3\), więc \(\sin\theta=\frac13\).</p>
+<h4>Krok 5. Cosinus</h4>
+\[\cos\theta=\sqrt{1-\tfrac19}=\frac{2\sqrt2}3\]
+<h4>Krok 6. Wniosek</h4>
+\[|DP|^2+|CP|^2-|CD|^2=2|DP||CP|\cdot\frac{2\sqrt2}3=\frac{4\sqrt2}3|DP||CP|\]
+<div class="wynik"><p>Warunek jest spełniony. Co kończy dowód.</p></div>
+
+=== 9
+<p>Reszta z dzielenia wielomianu \(W(x)=4x^3-6x^2-(5m+1)x-2m\) przez dwumian \(x+2\) jest równa \(-30\). Oblicz \(m\) i dla wyznaczonej wartości \(m\) rozwiąż nierówność \(W(x)\ge0\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie Bezouta:</b> reszta z dzielenia \(W(x)\) przez \(x-a\) równa się \(W(a)\).</p></div>
+<h4>Krok 1. Równanie na m</h4>
+\[W(-2)=4(-8)-6(4)-(5m+1)(-2)-2m=-32-24+10m+2-2m=8m-54\]
+\[8m-54=-30\ \Rightarrow\ 8m=24\ \Rightarrow\ m=3\]
+<h4>Krok 2. Wielomian</h4>
+\[W(x)=4x^3-6x^2-16x-6\]
+<h4>Krok 3. Pierwiastki</h4>
+<p>Sprawdzamy \(x=-\frac12\): \(4\cdot(-\frac18)-6\cdot\frac14+8-6=-\frac12-\frac32+2=0\). Dzielimy przez \(2x+1\):</p>
+\[W(x)=(2x+1)(2x^2-4x-6)=2(2x+1)(x-3)(x+1)\]
+<h4>Krok 4. Nierówność</h4>
+<p>Pierwiastki: \(-1\), \(-\frac12\), \(3\). Współczynnik przy \(x^3\) jest dodatni, więc \(W\) jest dodatnia dla \(x\gt3\) i dla \(-1\lt x\lt-\frac12\), ujemna między \(-\frac12\) a \(3\) oraz dla \(x\lt-1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m=3\); \(W(x)\ge0\) dla \(x\in\left[-1,-\frac12\right]\cup[3,\infty)\).</p></div>
+
+=== 10
+<p>Ciąg \((a_n)\), określony dla każdej liczby naturalnej \(n\ge1\), jest geometryczny i ma wszystkie wyrazy dodatnie. Ponadto \(a_1=675\) i \(a_{22}=\frac54a_{23}+\frac15a_{21}\). Ciąg \((b_n)\), określony dla każdej liczby naturalnej \(n\ge1\), jest arytmetyczny. Suma wszystkich wyrazów ciągu \((a_n)\) jest równa sumie dwudziestu pięciu początkowych kolejnych wyrazów ciągu \((b_n)\). Ponadto \(a_3=b_4\). Oblicz \(b_1\).</p>
+--- rozw
+<div class="rule"><p><b>Wzór ogólny ciągu geometrycznego:</b> \(a_n=a_1q^{n-1}\). <b>Suma nieskończonego ciągu geometrycznego:</b> \(S=\dfrac{a_1}{1-q}\) dla \(|q|\lt1\). <b>Suma \(n\) początkowych wyrazów ciągu arytmetycznego:</b> \(S_n=\dfrac{n(b_1+b_n)}2\).</p></div>
+<h4>Krok 1. Iloraz</h4>
+<p>Dzielimy równanie \(a_{22}=\frac54a_{23}+\frac15a_{21}\) przez \(a_{21}\), korzystając z \(a_{22}/a_{21}=q\):</p>
+\[q=\frac54q^2+\frac15\ \Rightarrow\ 25q^2-20q+4=0\ \Rightarrow\ (5q-2)^2=0\ \Rightarrow\ q=\frac25\]
+<p>Wyrazy są dodatnie, więc \(q\gt0\).</p>
+<h4>Krok 2. Suma ciągu (a_n)</h4>
+\[S=\frac{a_1}{1-q}=\frac{675}{\frac35}=1125\]
+<h4>Krok 3. Wyraz a_3</h4>
+\[a_3=675\cdot\left(\tfrac25\right)^2=675\cdot\frac4{25}=108\]
+<h4>Krok 4. Suma 25 wyrazów ciągu (b_n)</h4>
+<p>\(S_{25}=25\cdot\dfrac{2b_1+24r}{2}=25(b_1+12r)=1125\), więc \(b_1+12r=45\). Z \(a_3=b_4\): \(b_1+3r=108\).</p>
+<h4>Krok 5. Rozwiązanie</h4>
+<p>Odejmujemy: \(9r=45-108=-63\), więc \(r=-7\). Stąd \(b_1=108-3r=129\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(b_1=129\).</p></div>
+
+=== 11
+<p>Rozwiąż równanie \(\sin x+\sin2x+\sin3x=0\) w przedziale \(\langle0,\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p><b>Suma sinusów:</b> \(\sin\alpha+\sin\beta=2\sin\frac{\alpha+\beta}2\cos\frac{\alpha-\beta}2\). <b>Sinus kąta podwojonego:</b> \(\sin2x=2\sin x\cos x\).</p></div>
+<h4>Krok 1. Grupowanie</h4>
+\[\sin x+\sin3x=2\sin2x\cos x\]
+<h4>Krok 2. Wyłączenie wspólnego czynnika</h4>
+\[\sin2x\,(2\cos x+1)=0\]
+<h4>Krok 3. Dwa przypadki</h4>
+<p>\(\sin2x=0\): \(2x=k\pi\), \(x=\frac{k\pi}2\). W \((0,\pi)\) (lub \(\langle0,\pi\rangle\) bez końców, ponieważ \(\sin0=\sin\pi\) też spełnia równanie): \(x=0,\ \frac\pi2,\ \pi\).</p>
+<p>\(2\cos x+1=0\): \(\cos x=-\frac12\), więc \(x=\frac{2\pi}3\) w przedziale \(\langle0,\pi\rangle\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{0,\ \dfrac\pi2,\ \dfrac{2\pi}3,\ \pi\right\}\).</p></div>
+
+=== 12
+<p>Wyznacz wszystkie wartości parametru \(m\), dla których równanie \(x^2-(m+1)x+m=0\) ma dwa różne rozwiązania rzeczywiste \(x_1\) oraz \(x_2\), spełniające warunki \(x_1\ne0\), \(x_2\ne0\) oraz \(\dfrac1{x_1}+\dfrac1{x_2}+2=\dfrac1{x_1^2}+\dfrac1{x_2^2}\).</p>
+--- rozw
+<div class="rule"><p><b>Wzory Viète'a:</b> \(x_1+x_2=m+1\), \(x_1x_2=m\). Dwa różne pierwiastki: \(\Delta\gt0\).</p></div>
+<h4>Krok 1. Warunki istnienia</h4>
+\[\Delta=(m+1)^2-4m=(m-1)^2\gt0\ \Rightarrow\ m\ne1\]
+<p>\(x_1,x_2\ne0\) oznacza \(m=x_1x_2\ne0\).</p>
+<h4>Krok 2. Wyrażenia symetryczne</h4>
+\[u=\frac1{x_1}+\frac1{x_2}=\frac{m+1}m,\qquad\frac1{x_1x_2}=\frac1m\]
+\[\frac1{x_1^2}+\frac1{x_2^2}=u^2-\frac2m\]
+<h4>Krok 3. Równanie</h4>
+\[\frac{m+1}m+2=\frac{(m+1)^2}{m^2}-\frac2m\]
+<p>Mnożymy przez \(m^2\): \(m(m+1)+2m^2=(m+1)^2-2m\), czyli \(3m^2+m=m^2+1\), więc \(2m^2+m-1=0\), \(m=\dfrac{-1\pm3}4\), \(m=-1\) lub \(m=\dfrac12\).</p>
+<h4>Krok 4. Sprawdzenie</h4>
+<p>Oba \(m\) spełniają \(m\ne0\) i \(m\ne1\). Dla \(m=-1\): \(x^2-1=0\), pierwiastki \(\pm1\), lewa strona \(0+2=2\), prawa \(1+1=2\). Dla \(m=\frac12\): pierwiastki \(1\) i \(\frac12\), lewa \(1+2+2=5\), prawa \(1+4=5\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in\{-1,\ \tfrac12\}\).</p></div>
+
+=== 13
+<p>Dany jest graniastosłup prosty \(ABCDEFGH\) o podstawie prostokątnej \(ABCD\). Przekątne \(AH\) i \(AF\) ścian bocznych tworzą kąt ostry o mierze \(\alpha\) taki, że \(\sin\alpha=\frac{12}{13}\). Pole trójkąta \(AFH\) jest równe \(26{,}4\). Oblicz wysokość \(h\) tego graniastosłupa.</p>
+<img src="data/img/2022-maj-13.png" alt="Graniastosłup prosty ABCDEFGH z trójkątem AFH zacieniowanym">
+--- rozw
+<div class="rule"><p><b>Pole trójkąta:</b> \(P=\frac12\,|AF|\cdot|AH|\sin\alpha\). <b>Twierdzenie cosinusów</b> w trójkącie \(AFH\).</p></div>
+<h4>Krok 1. Oznaczenia</h4>
+<p>Niech \(|AB|=b\), \(|AD|=a\), \(h=|AE|=|BF|=|DH|=|CG|\). Wtedy \(|AF|=\sqrt{b^2+h^2}\), \(|AH|=\sqrt{a^2+h^2}\), a \(FH\) jest przekątną podstawy \(EFGH\) (prostokąta o bokach \(a\), \(b\)), więc \(|FH|^2=a^2+b^2\).</p>
+<h4>Krok 2. Cosinus kąta</h4>
+<p>Z \(\sin\alpha=\frac{12}{13}\) i \(\alpha\) ostry: \(\cos\alpha=\frac5{13}\).</p>
+<h4>Krok 3. Iloczyn długości</h4>
+\[\frac12|AF|\cdot|AH|\cdot\frac{12}{13}=26{,}4\ \Rightarrow\ |AF|\cdot|AH|=\frac{52{,}8\cdot13}{12}=57{,}2\]
+<h4>Krok 4. Twierdzenie cosinusów</h4>
+\[|FH|^2=|AF|^2+|AH|^2-2|AF||AH|\cos\alpha\]
+\[a^2+b^2=(b^2+h^2)+(a^2+h^2)-2\cdot57{,}2\cdot\frac5{13}\]
+<h4>Krok 5. Wysokość</h4>
+\[2h^2=2\cdot57{,}2\cdot\frac5{13}=\frac{572}{13}=44\ \Rightarrow\ h^2=22\ \Rightarrow\ h=\sqrt{22}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(h=\sqrt{22}\).</p></div>
+
+=== 14
+<p>Punkt \(A=(-3,2)\) jest wierzchołkiem trójkąta równoramiennego \(ABC\), w którym \(|AC|=|BC|\). Pole tego trójkąta jest równe \(15\). Bok \(BC\) zawarty jest w prostej o równaniu \(y=x-1\). Oblicz współrzędne wierzchołków \(B\) i \(C\) tego trójkąta.</p>
+--- rozw
+<div class="rule"><p><b>Odległość punktu od prostej:</b> \(d=\dfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}\). <b>Pole trójkąta:</b> \(P=\frac12\cdot\text{podstawa}\cdot\text{wysokość}\).</p></div>
+<h4>Krok 1. Wysokość z A na BC</h4>
+<p>Prosta \(BC\): \(x-y-1=0\). \(d(A,BC)=\dfrac{|-3-2-1|}{\sqrt2}=\dfrac6{\sqrt2}=3\sqrt2\).</p>
+<h4>Krok 2. Długość boku BC</h4>
+\[15=\frac12\,|BC|\cdot3\sqrt2\ \Rightarrow\ |BC|=5\sqrt2\]
+<h4>Krok 3. Spodek wysokości</h4>
+<p>Spodek \(F\) prostopadłej z \(A\) na prostą: \(F=A+3\,(1,-1)=(0,-1)\). Sprawdzamy: \(0-(-1)-1=0\).</p>
+<h4>Krok 4. Punkt C</h4>
+<p>\(|AC|=|BC|=5\sqrt2\), więc \(|FC|^2=50-18=32\), \(|FC|=4\sqrt2\). Kierunek prostej (jednostkowy) to \(\frac1{\sqrt2}(1,1)\), zatem \(C=F\pm4\sqrt2\cdot\frac1{\sqrt2}(1,1)=(0,-1)\pm(4,4)\):</p>
+\[C=(4,3)\quad\text{lub}\quad C=(-4,-5)\]
+<h4>Krok 5. Punkt B</h4>
+<p>\(B\) leży na prostej w odległości \(5\sqrt2\) od \(C\), czyli \(B=C\pm(5,5)\):</p>
+<p>Dla \(C=(4,3)\): \(B=(9,8)\) lub \(B=(-1,-2)\). Dla \(C=(-4,-5)\): \(B=(1,0)\) lub \(B=(-9,-10)\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(C=(4,3)\), \(B=(9,8)\) albo \(B=(-1,-2)\); lub \(C=(-4,-5)\), \(B=(1,0)\) albo \(B=(-9,-10)\).</p></div>
+
+=== 15
+<p>Rozpatrujemy wszystkie trójkąty równoramienne o obwodzie równym \(18\). a) Wykaż, że pole \(P\) każdego z tych trójkątów, jako funkcja długości \(b\) ramienia, wyraża się wzorem \(P(b)=\dfrac{(18-2b)\cdot\sqrt{18b-81}}2\). b) Wyznacz dziedzinę funkcji \(P\). c) Oblicz długości boków tego z rozpatrywanych trójkątów, który ma największe pole.</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie Pitagorasa</b> w połowie trójkąta równoramiennego. <b>Pole:</b> \(P=\frac12 a h\).</p></div>
+<h4>Krok 1. Podstawa i wysokość (a)</h4>
+<p>Podstawa \(a=18-2b\). Wysokość opuszczona na podstawę dzieli ją na połowy \(\frac a2=9-b\):</p>
+\[h=\sqrt{b^2-(9-b)^2}=\sqrt{18b-81}\]
+\[P(b)=\frac12(18-2b)\sqrt{18b-81}\]
+<h4>Krok 2. Dziedzina (b)</h4>
+<p>Warunki: \(a\gt0\) daje \(b\lt9\); \(18b-81\gt0\) daje \(b\gt\frac92\). Nierówność trójkąta \(a\lt2b\) daje \(18-2b\lt2b\), czyli \(b\gt\frac92\). Dziedzina: \(b\in\left(\frac92,9\right)\).</p>
+<h4>Krok 3. Maksimum (c)</h4>
+<p>\(P^2=\frac14(18-2b)^2(18b-81)=9(9-b)^2(2b-9)\). Niech \(f(b)=(9-b)^2(2b-9)\). Wtedy \(f'(b)=6(9-b)(6-b)\), więc \(f'\) zmienia znak z dodatniego na ujemny w \(b=6\) i \(b=6\) jest maksimum w dziedzinie.</p>
+<h4>Krok 4. Boki</h4>
+<p>Dla \(b=6\): ramiona \(6\), \(6\), podstawa \(18-12=6\). Trójkąt jest równoboczny, \(P=\frac{\sqrt3}4\cdot36=9\sqrt3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> a) wzór wyprowadzony; b) \(D=\left(\frac92,9\right)\); c) boki \(6\), \(6\), \(6\).</p></div>
