@@ -1,0 +1,75 @@
+=== 1
+<p>Liczba \(81^{\frac{3\log6}{\log27}}\) jest równa: A. \(6561\), B. \(3^{8/3}\), C. \(1296\), D. \(3^{4\log189}\).</p>
+--- rozw
+<div class="rule"><p>\(\log b^n=n\log b\), \(\dfrac{\log b}{\log a}=\log_ab\), \(a^{\log_ab}=b\).</p></div>
+<h4>Krok 1. Wykładnik</h4>
+\[\frac{3\log6}{3\log3}=\log_36\]
+<h4>Krok 2</h4>
+\[81^{\log_36}=\left(3^{\log_36}\right)^4=6^4=1296\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 2
+<p>Liczba \((2-4\sqrt3)^3-(2+4\sqrt3)^3\) to: A. \(-128\sqrt3\), B. \(-384\sqrt3\), C. \(-1184\sqrt3\), D. \(-480\sqrt3\).</p>
+--- rozw
+<div class="rule"><p>\((a-b)^3-(a+b)^3=-6a^2b-2b^3\).</p></div>
+<h4>Krok 1. a = 2, b = 4√3</h4>
+\[-6\cdot4\cdot4\sqrt3-2\cdot(4\sqrt3)^3=-96\sqrt3-384\sqrt3=-480\sqrt3\]
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 3
+<p>W trójkącie \(ABC\): \(|AB|=4\sqrt6\), \(\sin(\alpha+\beta)=\frac{2\sqrt6}{7}\). Długość okręgu opisanego to: A. \(14\pi\), B. \(14\sqrt6\pi\), C. \(49\pi\), D. \(\frac{14\sqrt6}{5}\pi\).</p>
+--- rozw
+<div class="rule"><p>\(\sin(180^\circ-x)=\sin x\). <b>Twierdzenie sinusów:</b> \(\dfrac{c}{\sin\gamma}=2R\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\gamma=180^\circ-(\alpha+\beta)\), więc \(\sin\gamma=\frac{2\sqrt6}{7}\).</p>
+<h4>Krok 2</h4>
+\[2R=\frac{4\sqrt6}{2\sqrt6/7}=14,\qquad\text{obwód}=2\pi R=14\pi\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 4
+<p>\(f(x)=2x^3+4x^2-9\). Prosta \(y=ax+b\) jest styczna do wykresu w \(P=(-2,-9)\). Współczynnik \(a\) to: A. \(8\), B. \(-2\), C. \(-1\), D. \(-11\).</p>
+--- rozw
+<div class="rule"><p>Współczynnik kierunkowy stycznej to pochodna w punkcie styczności.</p></div>
+<h4>Krok 1</h4>
+\[f'(x)=6x^2+8x,\qquad f'(-2)=24-16=8\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 5
+<p>Oblicz \(\displaystyle\lim_{n\to\infty}\frac{15n+24}{2\sqrt{3n^2+4n-2}}\). Podaj cyfrę jedności i dwie pierwsze cyfry po przecinku.</p>
+--- rozw
+<div class="rule"><p>Dzielimy licznik i mianownik przez \(n\); pod pierwiastkiem dzielimy przez \(n^2\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{15+\frac{24}n}{2\sqrt{3+\frac4n-\frac2{n^2}}}\to\frac{15}{2\sqrt3}=\frac{5\sqrt3}{2}\approx4{,}330\]
+<div class="wynik"><p><b>Odpowiedź:</b> cyfry \(4,3,3\).</p></div>
+
+=== 6 @2024-czerwiec#4
+
+=== 7 @2024-czerwiec#5
+
+=== 8 @2024-czerwiec#6
+
+=== 9 @2024-czerwiec#7
+
+=== 10 @2024-czerwiec#8
+
+=== 11 @2024-czerwiec#9
+
+=== 12 @2024-czerwiec#10
+
+=== 13 @2024-czerwiec#11
+
+=== 14 @2024-czerwiec#12
+
+=== 15
+<p>Trapezy równoramienne o przekątnych długości \(10\). \(x\) to długość odcinka łączącego środki ramion. a) Wykaż, że \(P(x)=x\sqrt{100-x^2}\). b) Podaj dziedzinę. c) Znajdź \(x\) dla największego pola i to pole.</p>
+--- rozw
+<div class="rule"><p>Odcinek łączący środki ramion ma długość \(\frac{a+b}2\). Pole trapezu to \(\frac{a+b}{2}\cdot h\).</p></div>
+<h4>Krok 1. Rzut przekątnej</h4>
+<p>W trapezie równoramiennym rzut przekątnej na podstawę ma długość \(\frac{a+b}2=x\). Z Pitagorasa \(h=\sqrt{100-x^2}\).</p>
+<h4>Krok 2. a)</h4>
+\[P(x)=x\cdot h=x\sqrt{100-x^2}\]
+<h4>Krok 3. b)</h4>
+<p>\(x\gt0\) i \(h\gt0\), więc \(x\in(0,10)\).</p>
+<h4>Krok 4. c)</h4>
+<p>\(P^2=100x^2-x^4\) ma pochodną \(4x(50-x^2)\): dodatnią przed \(5\sqrt2\), ujemną po.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=5\sqrt2\), \(P_{\max}=50\).</p></div>

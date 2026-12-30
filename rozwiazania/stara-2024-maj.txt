@@ -1,0 +1,103 @@
+=== 1
+<p>Odległość punktu \(A=(6,2)\) od prostej \(5x-12y+1=0\) to: A. \(\frac7{13}\), B. \(\frac7{12}\), C. \(\frac5{12}\), D. \(\frac{12}{13}\).</p>
+--- rozw
+<div class="rule"><p>\(d=\dfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}\).</p></div>
+<h4>Krok 1</h4>
+\[d=\frac{|30-24+1|}{\sqrt{25+144}}=\frac7{13}\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 2
+<p>Równanie \(|2x-4|=3x+1\): A. nie ma rozwiązań, B. ma jedno, C. ma dwa, D. ma cztery.</p>
+--- rozw
+<div class="rule"><p>Moduł otwieramy osobno dla wyrażenia nieujemnego i ujemnego.</p></div>
+<h4>Krok 1. x ≥ 2</h4>
+<p>\(2x-4=3x+1\Rightarrow x=-5\), nie należy do przedziału.</p>
+<h4>Krok 2. x &lt; 2</h4>
+<p>\(-2x+4=3x+1\Rightarrow x=\frac35\), należy.</p>
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 3
+<p>\(f(x)=|-(x+2)^3+5|\). Zbiór wartości to: A. \(\langle-2,\infty)\), B. \(\langle0,\infty)\), C. \(\langle3,\infty)\), D. \(\langle5,\infty)\).</p>
+--- rozw
+<div class="rule"><p>Wielomian stopnia trzeciego przyjmuje wszystkie liczby rzeczywiste, a moduł zamienia je na nieujemne.</p></div>
+<h4>Krok 1</h4>
+<p>\(-(x+2)^3+5\) przyjmuje każdą wartość, także \(0\).</p>
+<div class="wynik"><p><b>Odpowiedź: B</b>, \(\langle0,\infty)\).</p></div>
+
+=== 4
+<p>\(\displaystyle\lim_{x\to\infty}\frac{1+3a+2ax+ax^3}{3+4x+5x^2+5x^3}=3\). Wtedy: A. \(a=3\), B. \(a=9\), C. \(a=15\), D. \(a=21\).</p>
+--- rozw
+<div class="rule"><p>Gdy stopnie licznika i mianownika są równe, granica to iloraz współczynników przy najwyższej potędze.</p></div>
+<h4>Krok 1</h4>
+\[\frac a5=3\ \Rightarrow\ a=15\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 5
+<p>\(W(x)=8x^3+14x^2+5x+3\) jest iloczynem \(P(x)=2x+3\) i \(Q(x)=ax^2+bx+c\). Podaj \(a,b,c\).</p>
+--- rozw
+<div class="rule"><p>Dwa wielomiany są równe, gdy mają równe współczynniki przy tych samych potęgach.</p></div>
+<h4>Krok 1. Mnożymy</h4>
+\[(2x+3)(ax^2+bx+c)=2ax^3+(2b+3a)x^2+(2c+3b)x+3c\]
+<h4>Krok 2. Porównujemy</h4>
+<p>\(2a=8\Rightarrow a=4\); \(3c=3\Rightarrow c=1\); \(2b+12=14\Rightarrow b=1\). Sprawdzenie: \(2c+3b=5\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(4,1,1\).</p></div>
+
+=== 6 @2024-maj#5
+
+=== 7
+<p>Przekątne czworokąta wypukłego \(ABCD\) przecinają się w \(S\). Wykaż, że jeżeli \(\dfrac{|AS|}{|DS|}=\dfrac{|BS|}{|CS|}\), to na \(ABCD\) można opisać okrąg.</p>
+--- rozw
+<div class="rule"><p><b>Cecha podobieństwa bok–kąt–bok.</b> Jeśli dwa punkty po tej samej stronie odcinka widzą go pod równymi kątami, to te cztery punkty leżą na jednym okręgu.</p></div>
+<h4>Krok 1. Podobieństwo</h4>
+<p>\(\angle ASB=\angle DSC\) (wierzchołkowe) i \(\frac{|AS|}{|DS|}=\frac{|BS|}{|CS|}\), więc \(\triangle ASB\sim\triangle DSC\).</p>
+<h4>Krok 2. Równe kąty</h4>
+<p>Zatem \(\angle ABS=\angle DCS\), czyli \(\angle ABD=\angle ACD\).</p>
+<div class="wynik"><p>Punkty \(B\) i \(C\) leżą po tej samej stronie \(AD\) i widzą go pod tym samym kątem, więc \(A,B,C,D\) leżą na jednym okręgu. Co kończy dowód.</p></div>
+
+=== 8 @2024-maj#6
+
+=== 9 @2024-maj#4
+
+=== 10
+<p>Spośród liczb sześciocyfrowych o cyfrach ze zbioru \(\{1,\ldots,8\}\) losujemy jedną. Oblicz prawdopodobieństwo, że jej cyfry od lewej tworzą ciąg malejący.</p>
+--- rozw
+<div class="rule"><p>Wariacje z powtórzeniami: \(n^k\). Ciąg malejący jest wyznaczony przez sam zbiór cyfr, więc liczymy kombinacje.</p></div>
+<h4>Krok 1</h4>
+<p>Wszystkich liczb: \(8^6=262144\). Sprzyjających: \(\binom86=28\).</p>
+<h4>Krok 2</h4>
+\[P=\frac{28}{262144}=\frac{7}{65536}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{7}{65536}\).</p></div>
+
+=== 11 @2024-maj#7
+
+=== 12
+<p>Rozwiąż równanie \(\sin2x+\cos2x=1+\sin x-\cos x\) w zbiorze \(\langle0,2\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\sin2x=2\sin x\cos x\), \(\cos2x=1-2\sin^2x\).</p></div>
+<h4>Krok 1</h4>
+\[2\sin x\cos x+1-2\sin^2x=1+\sin x-\cos x\]
+<h4>Krok 2. Grupujemy</h4>
+\[2\sin x(\cos x-\sin x)+(\cos x-\sin x)=0\ \Rightarrow\ (\cos x-\sin x)(2\sin x+1)=0\]
+<h4>Krok 3. Przypadki</h4>
+<p>\(\cos x=\sin x\), czyli \(\operatorname{tg}x=1\): \(x=\frac\pi4,\ \frac{5\pi}4\).</p>
+<p>\(\sin x=-\frac12\): \(x=\frac{7\pi}6,\ \frac{11\pi}6\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi4,\dfrac{7\pi}6,\dfrac{5\pi}4,\dfrac{11\pi}6\right\}\).</p></div>
+
+=== 13
+<p>Promień okręgu opisanego na trójkącie \(ABC\) to \(17\). Najdłuższy bok to \(AC\), \(|AB|=30\), \(|BC|=17\). Oblicz kąt \(BAC\) i długość \(AC\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie sinusów:</b> \(\dfrac{a}{\sin\alpha}=2R\). \(\sin(\alpha+\gamma)=\sin\alpha\cos\gamma+\cos\alpha\sin\gamma\).</p></div>
+<h4>Krok 1. Kąt A</h4>
+\[\sin A=\frac{17}{34}=\frac12\]
+<p>\(BC\) nie jest najdłuższy, więc \(A\) jest ostry: \(A=30^\circ\).</p>
+<h4>Krok 2. Kąt C</h4>
+\[\sin C=\frac{30}{34}=\frac{15}{17},\qquad\cos C=\frac8{17}\]
+<h4>Krok 3. AC</h4>
+\[|AC|=34\sin B=34\sin(A+C)=34\left(\frac12\cdot\frac8{17}+\frac{\sqrt3}2\cdot\frac{15}{17}\right)=8+15\sqrt3\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\angle BAC=30^\circ\), \(|AC|=8+15\sqrt3\).</p></div>
+
+=== 14 @2024-maj#11
+
+=== 15 @2024-maj#12
+
+=== 16 @2024-maj#13.1+2024-maj#13.2

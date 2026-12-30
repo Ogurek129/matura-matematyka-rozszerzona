@@ -1,0 +1,87 @@
+=== 1
+<p>Wartość \(\log_{\sqrt2}3\cdot\log_{\sqrt3}2\) to: A. \(\frac14\), B. \(3^2\), C. \(2^3\), D. \(4\).</p>
+--- rozw
+<div class="rule"><p>\(\log_{a^n}b=\frac1n\log_ab\), \(\log_ab\cdot\log_ba=1\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\sqrt2=2^{1/2}\), więc \(\log_{\sqrt2}3=2\log_23\). Podobnie \(\log_{\sqrt3}2=2\log_32\).</p>
+\[2\log_23\cdot2\log_32=4\]
+<div class="wynik"><p><b>Odpowiedź: D</b> (\(4\)).</p></div>
+
+=== 2
+<p>Trójkąt o bokach \(4,5,6\). Cosinus największego kąta to: A. \(\frac18\), B. \(\frac9{16}\), C. \(\frac34\), D. \(-\frac34\).</p>
+--- rozw
+<div class="rule"><p>Największy kąt leży naprzeciw najdłuższego boku. <b>Twierdzenie cosinusów:</b> \(c^2=a^2+b^2-2ab\cos\gamma\).</p></div>
+<h4>Krok 1</h4>
+\[\cos\gamma=\frac{16+25-36}{2\cdot4\cdot5}=\frac5{40}=\frac18\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 3
+<p>Reszta z dzielenia \(W(x)=5x^3-3x^2+2x-7\) przez \(x+2\) to: A. \(-63\), B. \(-39\), C. \(25\), D. \(41\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie o reszcie:</b> reszta z dzielenia przez \(x-a\) to \(W(a)\).</p></div>
+<h4>Krok 1</h4>
+\[W(-2)=-40-12-4-7=-63\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 4
+<p>Funkcja \(f\) ma wykres złożony z półprostej \(y=x+1\) dla \(x\le0\) i poziomej \(y=1\) dla \(x\ge0\). \(g(x)=f\left(\frac12x\right)\). Który wykres przedstawia \(g\)? A: łamie się w \((0,1)\), zero w \(-\frac12\). B: poziomo na wysokości \(2\), zero w \(-1\). C: łamie się w \((0,1)\), zero w \(-2\). D: poziomo na wysokości \(\frac12\).</p>
+<img src="data/img/stara-2023-czerwiec-4.png" alt="Wykres funkcji f">
+--- rozw
+<div class="rule"><p>Wykres \(y=f(kx)\) dla \(0\lt k\lt1\) powstaje przez rozciągnięcie w poziomie \(\frac1k\) razy. Wartości (wysokości) się nie zmieniają.</p></div>
+<h4>Krok 1</h4>
+<p>Tu rozciągamy \(2\) razy. Poziomy kawałek zostaje na wysokości \(1\).</p>
+<h4>Krok 2. Miejsce zerowe</h4>
+\[g(x)=0\ \Leftrightarrow\ \tfrac x2=-1\ \Leftrightarrow\ x=-2\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 5
+<p>Oblicz \(\displaystyle\lim_{n\to\infty}\frac{4n^3-2n+1}{3n^3-n^2-2n+3}\) i podaj trzy pierwsze cyfry po przecinku.</p>
+--- rozw
+<div class="rule"><p>Dzielimy licznik i mianownik przez najwyższą potęgę \(n\); \(\frac1{n^k}\to0\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{4-\frac2{n^2}+\frac1{n^3}}{3-\frac1n-\frac2{n^2}+\frac3{n^3}}\to\frac43=1{,}333\ldots\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac43\), cyfry \(3,3,3\).</p></div>
+
+=== 6 @2023-czerwiec#4
+
+=== 7 @2023-czerwiec#5
+
+=== 8 @2023-czerwiec#6
+
+=== 9 @2023-czerwiec#7
+
+=== 10 @2023-czerwiec#8
+
+=== 11
+<p>W pudełku jest \(n\ge3\) kul, w tym \(2\) czarne, reszta białe. Losujemy kulę i odkładamy. Jeśli była biała, wrzucamy czarną; jeśli czarna, wrzucamy białą. Po tej zmianie prawdopodobieństwo wylosowania białej to \(\frac{37}{50}\). Oblicz \(n\).</p>
+--- rozw
+<div class="rule"><p><b>Prawdopodobieństwo całkowite:</b> \(P(A)=\sum P(B_i)\,P(A\mid B_i)\).</p></div>
+<h4>Krok 1. Dwa przypadki</h4>
+<p>Biała (\(\frac{n-2}n\)): zostaje \(n-3\) białych na \(n\) kul. Czarna (\(\frac2n\)): jest \(n-1\) białych na \(n\) kul.</p>
+<h4>Krok 2</h4>
+\[\frac{(n-2)(n-3)+2(n-1)}{n^2}=\frac{37}{50}\]
+\[50(n^2-3n+4)=37n^2\ \Rightarrow\ 13n^2-150n+200=0\]
+<h4>Krok 3</h4>
+\[\Delta=12100,\quad n=\frac{150\pm110}{26}\]
+<p>Naturalne jest tylko \(n=10\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(n=10\).</p></div>
+
+=== 12 @2023-czerwiec#10
+
+=== 13 @2023-czerwiec#12
+
+=== 14 @2023-czerwiec#13
+
+=== 15
+<p>Okrąg \(o_1: (x-6)^2+(y+1)^2=16\) o środku \(S_1\). Okrąg \(o_2\) ma ten sam promień i środek \(S_2\), \(\overrightarrow{S_1S_2}=[-4,4]\). Figura \(F\) to oba okręgi. \(M,N\) to punkty przecięcia \(F\) z jej osią symetrii o dodatnim współczynniku kierunkowym. Wyznacz punkt \(K\) na osi symetrii \(F\), dla którego pole \(MNK\) wynosi \(40\).</p>
+--- rozw
+<div class="rule"><p>Dwa okręgi o równych promieniach mają dwie osie symetrii: prostą przez środki i symetralną odcinka łączącego środki.</p></div>
+<h4>Krok 1. Osie</h4>
+<p>\(S_1=(6,-1)\), \(S_2=(2,3)\), środek \(Q=(4,1)\). Prosta \(S_1S_2\): \(y=-x+5\). Symetralna: \(y=x-3\) (ta ma dodatni współczynnik).</p>
+<h4>Krok 2. Punkty M, N</h4>
+\[(x-6)^2+(x-2)^2=16\ \Rightarrow\ x^2-8x+12=0\ \Rightarrow\ x=2,\ 6\]
+<p>\(M=(6,3)\), \(N=(2,-1)\), \(|MN|=4\sqrt2\).</p>
+<h4>Krok 3. Wysokość</h4>
+\[\tfrac12\cdot4\sqrt2\cdot h=40\ \Rightarrow\ h=10\sqrt2\]
+<p>Na osi \(y=x-3\) leżą \(M\) i \(N\), więc \(K\) musi być na \(y=-x+5\), w odległości \(10\sqrt2\) od \(Q\) (to przesunięcie o \(10\) w poziomie i pionie).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(K=(-6,11)\) lub \(K=(14,-9)\).</p></div>

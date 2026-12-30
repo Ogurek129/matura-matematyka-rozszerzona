@@ -1,0 +1,62 @@
+=== 1
+<p>\(W(x)=(2\sqrt3x-x^2+1)^2=ax^4+bx^3+cx^2+dx+e\). Współczynnik \(c\) to: A. \(-1\), B. \(10\), C. \(12\), D. \(14\).</p>
+--- rozw
+<div class="rule"><p>\((p+q+r)^2=p^2+q^2+r^2+2pq+2pr+2qr\).</p></div>
+<h4>Krok 1. Skąd bierze się x²</h4>
+<p>Z \((2\sqrt3x)^2=12x^2\) oraz z \(2\cdot(-x^2)\cdot1=-2x^2\).</p>
+\[c=12-2=10\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 2
+<p>\(f(x)=x^2+x\), \(g(x)=x^2-x\). Wykres \(g\) powstaje przez przesunięcie wykresu \(f\) o wektor: A. \([-1,0]\), B. \([1,0]\), C. \([-1,1]\), D. \([1,-1]\).</p>
+--- rozw
+<div class="rule"><p>Przesunięcie o \([p,q]\): \(y=f(x-p)+q\).</p></div>
+<h4>Krok 1. Sprawdzamy p = 1</h4>
+\[f(x-1)=(x-1)^2+(x-1)=x^2-x=g(x)\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 3
+<p>Zbiór \(m\), dla których \(|x^2-x|=m\) ma dokładnie dwa rozwiązania: A. \(\langle0,\infty)\), B. \((\frac14,\infty)\), C. \(\langle\frac14,\infty)\), D. \(\{0\}\cup(\frac14,\infty)\).</p>
+--- rozw
+<div class="rule"><p>Rysujemy \(y=|x^2-x|\) i liczymy przecięcia z prostą \(y=m\).</p></div>
+<h4>Krok 1</h4>
+<p>Zera w \(0\) i \(1\), między nimi „garb” o wysokości \(\frac14\) w \(x=\frac12\).</p>
+<h4>Krok 2. Liczba rozwiązań</h4>
+<p>\(m=0\): dwa; \(0\lt m\lt\frac14\): cztery; \(m=\frac14\): trzy; \(m\gt\frac14\): dwa.</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 4
+<p>\(\displaystyle\lim_{x\to-\infty}\frac{\sqrt{x^2+1}}{x}\) to: A. \(-\infty\), B. \(+\infty\), C. \(-1\), D. \(1\).</p>
+--- rozw
+<div class="rule"><p>\(\sqrt{x^2}=|x|\); dla \(x\lt0\) mamy \(|x|=-x\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{-x\sqrt{1+\frac1{x^2}}}{x}=-\sqrt{1+\tfrac1{x^2}}\to-1\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 5
+<p>Pudełko I: \(4\) białe i \(7\) czarnych. Pudełko II: \(8\) białych i \(3\) czarne. Rzucamy kostką: przy \(5\) lub \(6\) losujemy z I, inaczej z II. Oblicz prawdopodobieństwo kuli białej; podaj trzy cyfry po przecinku.</p>
+--- rozw
+<div class="rule"><p><b>Prawdopodobieństwo całkowite.</b></p></div>
+<h4>Krok 1</h4>
+\[P=\frac13\cdot\frac4{11}+\frac23\cdot\frac8{11}=\frac{20}{33}=0{,}6060\ldots\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{20}{33}\), cyfry \(6,0,6\).</p></div>
+
+=== 6 @2025-czerwiec#2
+
+=== 7 @2025-czerwiec#4
+
+=== 8 @2025-czerwiec#5
+
+=== 9 @2025-czerwiec#6
+
+=== 10 @2025-czerwiec#7
+
+=== 11 @2025-czerwiec#8
+
+=== 12 @2025-czerwiec#9
+
+=== 13 @2025-czerwiec#10
+
+=== 14 @2025-czerwiec#11
+
+=== 15 @2025-czerwiec#12.1+2025-czerwiec#12.2

@@ -1,0 +1,105 @@
+=== 1
+<p>Granica \(\displaystyle\lim_{x\to1}\frac{x^3-1}{(x-1)(x+2)}\) jest równa: A. \(-1\), B. \(0\), C. \(\frac13\), D. \(1\).</p>
+--- rozw
+<div class="rule"><p>\(a^3-b^3=(a-b)(a^2+ab+b^2)\). Gdy podstawienie daje \(\frac00\), skracamy wspólny czynnik.</p></div>
+<h4>Krok 1. Rozkład licznika</h4>
+\[\frac{(x-1)(x^2+x+1)}{(x-1)(x+2)}=\frac{x^2+x+1}{x+2}\]
+<h4>Krok 2. Podstawiamy x = 1</h4>
+\[\frac{3}{3}=1\]
+<div class="wynik"><p><b>Odpowiedź: D</b> (\(1\)).</p></div>
+
+=== 2
+<p>\(\vec u=[4,-5]\), \(\vec v=[-1,-5]\). Długość wektora \(\vec u-4\vec v\) to: A. \(7\), B. \(15\), C. \(17\), D. \(23\).</p>
+--- rozw
+<div class="rule"><p>Wektory odejmujemy i mnożymy po współrzędnych. \(|[a,b]|=\sqrt{a^2+b^2}\).</p></div>
+<h4>Krok 1</h4>
+\[\vec u-4\vec v=[4+4,\,-5+20]=[8,15]\]
+<h4>Krok 2</h4>
+\[\sqrt{64+225}=\sqrt{289}=17\]
+<div class="wynik"><p><b>Odpowiedź: C</b> (\(17\)).</p></div>
+
+=== 3
+<p>Punkty \(A,B,C,D,E\) leżą na okręgu. \(\angle BCD=110^\circ\), \(\angle BDA=35^\circ\). Kąt \(DEA\) ma miarę: A. \(100^\circ\), B. \(105^\circ\), C. \(110^\circ\), D. \(115^\circ\).</p>
+<img src="data/img/stara-2023-maj-3.png" alt="Pięciokąt wpisany w okrąg">
+--- rozw
+<div class="rule"><p>W czworokącie wpisanym w okrąg przeciwległe kąty dają razem \(180^\circ\). Suma kątów trójkąta to \(180^\circ\).</p></div>
+<h4>Krok 1. Czworokąt ABCD</h4>
+\[\angle BAD=180^\circ-110^\circ=70^\circ\]
+<h4>Krok 2. Trójkąt ABD</h4>
+\[\angle ABD=180^\circ-70^\circ-35^\circ=75^\circ\]
+<h4>Krok 3. Czworokąt ABDE</h4>
+\[\angle DEA=180^\circ-75^\circ=105^\circ\]
+<div class="wynik"><p><b>Odpowiedź: B</b> (\(105^\circ\)).</p></div>
+
+=== 4
+<p>Ze zbioru \(\{1,2,\ldots,13\}\) losujemy jednocześnie dwie liczby. Liczba sposobów, w których iloczyn jest parzysty, to: A. \(\binom72+49\), B. \(\binom61\binom71+49\), C. \(\binom{13}2-\binom72\), D. \(\binom{13}2-\binom62\).</p>
+--- rozw
+<div class="rule"><p>Iloczyn jest nieparzysty tylko, gdy obie liczby są nieparzyste. Liczymy: wszystkie minus niepasujące.</p></div>
+<h4>Krok 1</h4>
+<p>Wszystkich par: \(\binom{13}2\). Liczb nieparzystych jest \(7\), więc par o nieparzystym iloczynie: \(\binom72\).</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>, czyli \(\binom{13}2-\binom72=57\).</p></div>
+
+=== 5
+<p>Wielomian \(W(x)=7x^3-9x^2+9x-2\) ma dokładnie jeden pierwiastek rzeczywisty. Oblicz go i podaj trzy pierwsze cyfry po przecinku.</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie o pierwiastkach wymiernych:</b> pierwiastek \(\frac pq\) ma \(p\) dzielące wyraz wolny (\(-2\)) i \(q\) dzielące współczynnik przy \(x^3\) (\(7\)).</p></div>
+<h4>Krok 1. Sprawdzamy 2/7</h4>
+\[W\left(\tfrac27\right)=\tfrac{8}{49}-\tfrac{36}{49}+\tfrac{18}{7}-2=-\tfrac{28}{49}+\tfrac47=0\]
+<h4>Krok 2. Rozwinięcie</h4>
+\[\tfrac27=0{,}285714\ldots\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=\dfrac27\), cyfry \(2,8,5\).</p></div>
+
+=== 6 @2023-maj#4
+
+=== 7 @2023-maj#5
+
+=== 8
+<p>W pojemniku jest \(5\) kul białych i \(2\) czarne. Losujemy jednocześnie dwie bez zwracania, a potem z pozostałych jeszcze jedną. Oblicz prawdopodobieństwo, że w drugim losowaniu będzie czarna.</p>
+--- rozw
+<div class="rule"><p><b>Wzór na prawdopodobieństwo całkowite:</b> \(P(A)=\sum P(B_i)\,P(A\mid B_i)\).</p></div>
+<h4>Krok 1. Co wylosowano najpierw (par jest C(7,2)=21)</h4>
+<ul><li>dwie białe: \(\frac{10}{21}\), zostaje \(3\) białe i \(2\) czarne,</li><li>biała i czarna: \(\frac{10}{21}\), zostaje \(4\) białe i \(1\) czarna,</li><li>dwie czarne: \(\frac1{21}\), czarnych nie ma.</li></ul>
+<h4>Krok 2</h4>
+\[P=\frac{10}{21}\cdot\frac25+\frac{10}{21}\cdot\frac15+\frac1{21}\cdot0=\frac{6}{21}=\frac27\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac27\).</p></div>
+
+=== 9 @2023-maj#3
+
+=== 10 @2023-maj#9
+
+=== 11 @2023-maj#10
+
+=== 12
+<p>Rozwiąż równanie \(3\sin^2x-\sin^2(2x)=0\) w przedziale \(\langle\pi,2\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\sin2x=2\sin x\cos x\).</p></div>
+<h4>Krok 1</h4>
+\[3\sin^2x-4\sin^2x\cos^2x=0\ \Rightarrow\ \sin^2x\,(3-4\cos^2x)=0\]
+<h4>Krok 2. Przypadki w przedziale</h4>
+<p>\(\sin x=0\): \(x=\pi,\ 2\pi\).</p>
+<p>\(\cos x=\frac{\sqrt3}{2}\): \(x=\frac{11\pi}6\). \(\cos x=-\frac{\sqrt3}2\): \(x=\frac{7\pi}6\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\pi,\dfrac{7\pi}6,\dfrac{11\pi}6,2\pi\right\}\).</p></div>
+
+=== 13 @2023-maj#8
+
+=== 14 @2023-maj#7
+
+=== 15 @2023-maj#11
+
+=== 16
+<p>Trójkąty \(ABC\): \(A=(0,0)\), \(B=(m,0)\), \(m\gt4\), \(C\) leży na prostej \(y=-2x\), a na boku \(BC\) leży \(D=(3,2)\). a) Wykaż, że pole to \(P(m)=\frac{m^2}{m-4}\). b) Znajdź \(m\) dające najmniejsze pole i równanie prostej \(BC\).</p>
+--- rozw
+<div class="rule"><p>Punkt \(C\) leży na przecięciu prostych \(BD\) i \(y=-2x\). Minimum: pochodna zmienia znak z minusa na plus.</p></div>
+<h4>Krok 1. Prosta BD</h4>
+\[y=\frac{2}{3-m}(x-m)\]
+<h4>Krok 2. Punkt C</h4>
+<p>Podstawiamy \(x=-\frac y2\): \(y(3-m)=2\left(-\frac y2-m\right)\), czyli \(y(4-m)=-2m\), więc</p>
+\[y_C=\frac{2m}{m-4}\gt0\]
+<h4>Krok 3. Pole</h4>
+\[P=\tfrac12\cdot m\cdot y_C=\frac{m^2}{m-4}\]
+<p>Co dowodzi a).</p>
+<h4>Krok 4. Pochodna</h4>
+\[P'(m)=\frac{2m(m-4)-m^2}{(m-4)^2}=\frac{m(m-8)}{(m-4)^2}\]
+<p>Dla \(m\in(4,8)\) ujemna, dla \(m\gt8\) dodatnia: minimum w \(m=8\), \(P=16\).</p>
+<h4>Krok 5. Prosta BC przez (8,0) i (3,2)</h4>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m=8\), \(BC:\ y=-\dfrac25x+\dfrac{16}5\).</p></div>

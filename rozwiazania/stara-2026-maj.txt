@@ -1,3 +1,51 @@
+=== 1
+<p>\(f(x)=x^2+4\). Styczna do wykresu w punkcie \((2,8)\) przecina oś \(Ox\) w: A. \((-1,0)\), B. \((0,0)\), C. \((1,0)\), D. \((2,0)\).</p>
+--- rozw
+<div class="rule"><p><b>Styczna:</b> \(y=f'(x_0)(x-x_0)+f(x_0)\).</p></div>
+<h4>Krok 1</h4>
+\[f'(x)=2x,\quad f'(2)=4,\quad y=4(x-2)+8=4x\]
+<h4>Krok 2</h4>
+<p>\(4x=0\Rightarrow x=0\).</p>
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 2
+<p>Ciąg geometryczny o ilorazie \(\frac23\) i sumie wszystkich wyrazów \(\frac94\). Pierwszy wyraz to: A. \(\frac34\), B. \(\frac43\), C. \(\frac32\), D. \(\frac{27}4\).</p>
+--- rozw
+<div class="rule"><p>\(S=\dfrac{a_1}{1-q}\) dla \(|q|\lt1\).</p></div>
+<h4>Krok 1</h4>
+\[a_1=S(1-q)=\frac94\cdot\frac13=\frac34\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 3
+<p>Najmniejsza liczba naturalna \(n\) spełniająca \(\left|\dfrac{2n-5}{3n+2}-\dfrac23\right|\lt\dfrac1{20}\) to: A. \(41\), B. \(42\), C. \(82\), D. \(84\).</p>
+--- rozw
+<h4>Krok 1. Wspólny mianownik</h4>
+\[\frac{3(2n-5)-2(3n+2)}{3(3n+2)}=\frac{-19}{9n+6}\]
+<h4>Krok 2. Moduł i nierówność</h4>
+\[\frac{19}{9n+6}\lt\frac1{20}\ \Rightarrow\ 380\lt9n+6\ \Rightarrow\ n\gt41{,}6\]
+<div class="wynik"><p><b>Odpowiedź: B</b> (\(n=42\)).</p></div>
+
+=== 4
+<p>\(x,y\gt0\), \(xy\ne1\), \(y\ne1\), \(\log_{xy}x=2026\). Liczba \(\log_y(xy)\) to: A. \(-\frac1{2025}\), B. \(-2025\), C. \(\frac1{2025}\), D. \(2025\).</p>
+--- rozw
+<div class="rule"><p>\(\log(xy)=\log x+\log y\), \(\log_ab=\dfrac{\log_cb}{\log_ca}\).</p></div>
+<h4>Krok 1. Liczymy w podstawie xy</h4>
+\[\log_{xy}y=\log_{xy}(xy)-\log_{xy}x=1-2026=-2025\]
+<h4>Krok 2. Zamiana podstawy</h4>
+\[\log_y(xy)=\frac1{\log_{xy}y}=-\frac1{2025}\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 5
+<p>\(a_1=\sqrt2\), \(a_{n+1}=\dfrac4{a_n}\). Oblicz \(a_{10}\) i podaj trzy cyfry po przecinku.</p>
+--- rozw
+<div class="rule"><p>Liczymy kilka wyrazów i szukamy okresu.</p></div>
+<h4>Krok 1</h4>
+\[a_2=\frac4{\sqrt2}=2\sqrt2,\quad a_3=\frac{4}{2\sqrt2}=\sqrt2\]
+<p>Wyrazy powtarzają się co dwa: parzyste są równe \(2\sqrt2\).</p>
+<h4>Krok 2</h4>
+\[a_{10}=2\sqrt2\approx2{,}828\]
+<div class="wynik"><p><b>Odpowiedź:</b> cyfry \(8,2,8\).</p></div>
+
 # te same zadania co w obecnej formule: "@arkusz#nr" przepisuje treść i rozwiązanie
 === 6 @2026-maj#2
 === 7 @2026-maj#3
