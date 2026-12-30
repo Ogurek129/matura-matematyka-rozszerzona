@@ -1,0 +1,76 @@
+=== 1
+<p>Dany jest nieskończony ciąg geometryczny \(\left(\dfrac{\sqrt3+1}{4},\ \dfrac12,\ \dfrac{\sqrt3-1}{2},\ 2-\sqrt3,\ \ldots\right)\). Suma wszystkich wyrazów tego ciągu jest równa:</p>
+<p>A. \(\dfrac{5+3\sqrt3}{4}\)  B. \(\dfrac{\sqrt3+1}{2}\)  C. \(\dfrac{\sqrt3+1}{4(\sqrt3-1)}\)  D. \(\dfrac{(\sqrt3+1)^2}{4(\sqrt3+3)}\)</p>
+--- rozw
+<div class="rule"><p><b>Suma nieskończonego ciągu geometrycznego</b> (\(|q|\lt1\)): \(S=\dfrac{a_1}{1-q}\).</p>
+<p><b>Usuwanie niewymierności:</b> mnożymy licznik i mianownik przez wyrażenie sprzężone, bo \((x-y)(x+y)=x^2-y^2\).</p></div>
+<h4>Krok 1. Iloraz</h4>
+\[q=\frac{a_2}{a_1}=\frac{1/2}{(\sqrt3+1)/4}=\frac{2}{\sqrt3+1}=\frac{2(\sqrt3-1)}{3-1}=\sqrt3-1\approx0{,}73\]
+<p>\(|q|\lt1\), więc suma istnieje.</p>
+<h4>Krok 2. Suma</h4>
+\[S=\frac{(\sqrt3+1)/4}{1-(\sqrt3-1)}=\frac{\sqrt3+1}{4(2-\sqrt3)}\]
+<p>Mnożymy przez \(2+\sqrt3\) (wtedy mianownik to \(4(4-3)=4\)):</p>
+\[S=\frac{(\sqrt3+1)(2+\sqrt3)}{4}=\frac{2\sqrt3+3+2+\sqrt3}{4}=\frac{5+3\sqrt3}{4}\]
+<div class="wynik"><p><b>Odpowiedź:</b> A.</p></div>
+
+=== 2
+<p>Funkcja \(f(x)=3x^4-4x^3-7\) ma dokładnie:</p>
+<p>A. jedno ekstremum – dla \(x=-1\)  B. jedno ekstremum – dla \(x=0\)  C. jedno ekstremum – dla \(x=1\)  D. dwa ekstrema – dla \(x=0\) i \(x=1\)</p>
+--- rozw
+<div class="rule"><p><b>Warunek ekstremum:</b> pochodna równa zero <b>i</b> zmienia w tym punkcie znak. Samo \(f'(x)=0\) nie wystarcza.</p>
+<p>\((x^n)'=nx^{n-1}\).</p></div>
+<h4>Krok 1. Pochodna</h4>
+\[f'(x)=12x^3-12x^2=12x^2(x-1)\]
+<h4>Krok 2. Miejsca zerowe i znak</h4>
+<p>\(f'(x)=0\) dla \(x=0\) i \(x=1\). Czynnik \(12x^2\) jest zawsze nieujemny, więc o znaku decyduje \(x-1\).</p>
+<p>Wokół \(x=0\) pochodna jest ujemna po obu stronach – nie ma ekstremum. W \(x=1\) zmienia znak z minusa na plus – jest minimum.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> C.</p></div>
+
+=== 3
+<p>Wartość wyrażenia \(\sqrt{25^a+49^b}\) dla \(a=\dfrac1{\log_6 5}\) oraz \(b=\dfrac1{\log_8 7}\) jest równa: A. \(9\)  B. \(10\)  C. \(12\)  D. \(15\)</p>
+--- rozw
+<div class="rule"><p><b>Odwrotność logarytmu:</b> \(\dfrac1{\log_c x}=\log_x c\).</p>
+<p>\(c^{\log_c x}=x\).</p></div>
+<h4>Krok 1</h4>
+\[a=\log_5 6\qquad b=\log_7 8\]
+<h4>Krok 2</h4>
+\[25^a=\left(5^{\log_5 6}\right)^2=6^2=36\qquad 49^b=\left(7^{\log_7 8}\right)^2=8^2=64\]
+<h4>Krok 3</h4>
+\[\sqrt{36+64}=\sqrt{100}=10\]
+<div class="wynik"><p><b>Odpowiedź:</b> B.</p></div>
+
+=== 4
+<p>Funkcja \(f(x)=\sin^4x+\cos^4x\). Największa wartość funkcji \(f\) jest równa: A. \(0\)  B. \(\frac12\)  C. \(1\)  D. \(2\)</p>
+--- rozw
+<div class="rule"><p><b>Jedynka trygonometryczna:</b> \(\sin^2x+\cos^2x=1\).</p>
+<p>\(a^2+b^2=(a+b)^2-2ab\), oraz \(\sin2x=2\sin x\cos x\).</p></div>
+<h4>Krok 1. Przekształcamy</h4>
+\[\sin^4x+\cos^4x=(\sin^2x+\cos^2x)^2-2\sin^2x\cos^2x=1-\frac12\sin^22x\]
+<h4>Krok 2. Największa wartość</h4>
+<p>Odejmujemy coś nieujemnego, więc największa wartość jest wtedy, gdy \(\sin 2x=0\) (np. \(x=0\)), i wynosi \(1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> C.</p></div>
+
+=== 5
+<p>Oblicz granicę \(\displaystyle\lim_{x\to2}\frac{x^5-2x^4+x^2-3x+2}{x^3-2x^2+3x-6}\). Podaj kolejno pierwszą, drugą i trzecią cyfrę po przecinku rozwinięcia dziesiętnego wyniku.</p>
+--- rozw
+<div class="rule"><p>Jeśli po wstawieniu liczby wychodzi \(\frac00\), to licznik i mianownik mają wspólny czynnik \((x-2)\) (twierdzenie Bézouta). Wyłączamy go i skracamy.</p></div>
+<h4>Krok 1. Sprawdzamy</h4>
+<p>Dla \(x=2\): licznik \(32-32+4-6+2=0\), mianownik \(8-8+6-6=0\).</p>
+<h4>Krok 2. Rozkładamy</h4>
+\[x^5-2x^4+x^2-3x+2=x^4(x-2)+(x-2)(x-1)=(x-2)(x^4+x-1)\]
+\[x^3-2x^2+3x-6=x^2(x-2)+3(x-2)=(x-2)(x^2+3)\]
+<h4>Krok 3. Skracamy i wstawiamy</h4>
+\[\lim_{x\to2}\frac{x^4+x-1}{x^2+3}=\frac{16+2-1}{7}=\frac{17}{7}=2{,}428571\ldots\]
+<div class="wynik"><p><b>Odpowiedź:</b> cyfry \(4,\ 2,\ 8\).</p></div>
+
+=== 6 @2026-czerwiec#2
+=== 7 @2026-czerwiec#3
+=== 8 @2026-czerwiec#4
+=== 9 @2026-czerwiec#5
+=== 10 @2026-czerwiec#6
+=== 11 @2026-czerwiec#8
+=== 12 @2026-czerwiec#9
+=== 13 @2026-czerwiec#10
+=== 14 @2026-czerwiec#11
+=== 15 @2026-czerwiec#12
+=== 16 @2026-czerwiec#13.1+2026-czerwiec#13.2

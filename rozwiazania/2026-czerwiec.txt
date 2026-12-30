@@ -1,0 +1,294 @@
+=== 1
+<p>Dane są liczby rzeczywiste \(a\) oraz \(b\):</p>
+\[a=16^{\frac12\log_4 36-2\log_4 3}\qquad b=\log_2 9\cdot\log_3 5\cdot\log_5 8\]
+<p>Oblicz wartość ilorazu \(\dfrac{a}{2b}\). Wynik zapisz w postaci \(3^k\), gdzie \(k\in\mathbb Z\).</p>
+--- rozw
+<p><b>Plan:</b> osobno upraszczamy \(a\) (wykładnik) i \(b\) (iloczyn logarytmów), potem dzielimy.</p>
+<div class="rule"><p><b>Reguły logarytmów</b></p>
+\[r\log_c x=\log_c x^r\qquad \log_c x-\log_c y=\log_c\frac{x}{y}\qquad c^{\log_c x}=x\]
+\[\log_c x\cdot\log_x y=\log_c y\]</div>
+<h4>Krok 1. Wykładnik w liczbie a</h4>
+<p>Liczbę przed logarytmem wciągamy do potęgi: \(\frac12\log_4 36=\log_4 36^{1/2}=\log_4 6\), bo potęga \(\frac12\) to pierwiastek. Tak samo \(2\log_4 3=\log_4 9\).</p>
+\[\log_4 6-\log_4 9=\log_4\frac69=\log_4\frac23\]
+<h4>Krok 2. Obliczamy a</h4>
+<p>Zapisujemy \(16=4^2\) i korzystamy z \((x^m)^n=(x^n)^m\):</p>
+\[a=\left(4^2\right)^{\log_4\frac23}=\left(4^{\log_4\frac23}\right)^2=\left(\frac23\right)^2=\frac49\]
+<h4>Krok 3. Obliczamy b</h4>
+<p>\(\log_2 9=\log_2 3^2=2\log_2 3\). Dwa pozostałe logarytmy tworzą „łańcuszek”: \(\log_3 5\cdot\log_5 8=\log_3 8=\log_3 2^3=3\log_3 2\).</p>
+\[b=2\log_2 3\cdot 3\log_3 2=6\cdot\left(\log_2 3\cdot\log_3 2\right)=6\cdot\log_2 2=6\]
+<h4>Krok 4. Iloraz</h4>
+\[\frac{a}{2b}=\frac{4/9}{12}=\frac{4}{108}=\frac1{27}=3^{-3}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{a}{2b}=3^{-3}\), czyli \(k=-3\).</p></div>
+
+=== 2
+<p>Rozważamy wszystkie dziewięciocyfrowe kody, które spełniają jednocześnie warunki: na pierwszym miejscu jest cyfra \(2\), cyfra \(4\) występuje dokładnie trzy razy, cyfra \(8\) dokładnie dwa razy, a pozostałe cyfry są parami różnymi liczbami nieparzystymi. Oblicz liczbę wszystkich takich kodów.</p>
+--- rozw
+<p><b>Plan:</b> pierwsze miejsce jest ustalone. Na pozostałych \(8\) miejscach wybieramy kolejno: miejsca dla czwórek, miejsca dla ósemek, cyfry nieparzyste.</p>
+<div class="rule"><p><b>Reguła mnożenia</b></p><p>Jeśli wybór składa się z kolejnych etapów, liczby możliwości w etapach mnożymy.</p>
+<p><b>Kombinacje:</b> liczba sposobów wybrania \(k\) miejsc z \(n\), gdy kolejność nie ma znaczenia:</p>
+\[\binom nk=\frac{n!}{k!\,(n-k)!}\]</div>
+<h4>Krok 1. Miejsca dla trzech czwórek</h4>
+<p>Zostało \(8\) wolnych miejsc. Czwórki są nierozróżnialne, więc liczy się tylko zbiór miejsc:</p>
+\[\binom83=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}=56\]
+<h4>Krok 2. Miejsca dla dwóch ósemek</h4>
+<p>Wolnych miejsc jest teraz \(8-3=5\):</p>
+\[\binom52=\frac{5\cdot4}{2}=10\]
+<h4>Krok 3. Trzy pozostałe miejsca</h4>
+<p>Cyfry nieparzyste to \(1,3,5,7,9\) (pięć). Mają być różne, a ich kolejność w kodzie jest ważna: \(5\cdot4\cdot3=60\).</p>
+<h4>Krok 4. Mnożymy</h4>
+\[56\cdot10\cdot60=33\,600\]
+<div class="wynik"><p><b>Odpowiedź:</b> jest \(33\,600\) takich kodów.</p></div>
+
+=== 3
+<p>Funkcja \(f\) jest określona wzorem \(f(x)=\dfrac{ax^2+x}{x-1}\) dla \(x\ne1\). Wyznacz wszystkie wartości \(a\), dla których pochodna funkcji \(f\) w punkcie \(x=a\) jest równa \(-\frac12a\).</p>
+--- rozw
+<p><b>Plan:</b> liczymy pochodną ilorazu, wstawiamy \(x=a\) i rozwiązujemy równanie na \(a\).</p>
+<div class="rule"><p><b>Reguła: pochodna ilorazu</b></p>
+\[\left(\frac{u}{v}\right)'=\frac{u'v-uv'}{v^2}\]</div>
+<h4>Krok 1. Pochodna</h4>
+<p>\(u=ax^2+x\), więc \(u'=2ax+1\). \(v=x-1\), więc \(v'=1\).</p>
+\[f'(x)=\frac{(2ax+1)(x-1)-(ax^2+x)}{(x-1)^2}=\frac{2ax^2-2ax+x-1-ax^2-x}{(x-1)^2}=\frac{ax^2-2ax-1}{(x-1)^2}\]
+<h4>Krok 2. Wstawiamy x = a</h4>
+<p>Punkt \(x=a\) musi należeć do dziedziny, więc \(a\ne1\).</p>
+\[\frac{a^3-2a^2-1}{(a-1)^2}=-\frac a2\]
+<h4>Krok 3. Rozwiązujemy</h4>
+<p>Mnożymy na krzyż:</p>
+\[2a^3-4a^2-2=-a(a^2-2a+1)=-a^3+2a^2-a\]
+\[3a^3-6a^2+a-2=0\]
+<p>Grupujemy wyrazy i wyłączamy wspólny nawias:</p>
+\[3a^2(a-2)+(a-2)=0\quad\Rightarrow\quad(a-2)(3a^2+1)=0\]
+<p>\(3a^2+1\) jest zawsze dodatnie, więc jedyne rozwiązanie to \(a=2\). Spełnia \(a\ne1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(a=2\).</p></div>
+
+=== 4
+<p>Wykaż, że dla każdej liczby rzeczywistej \(x\) i każdej liczby rzeczywistej \(y\) prawdziwa jest nierówność \(xy+x+y\le x^2+y^2+1\).</p>
+--- rozw
+<p><b>Plan:</b> przenosimy wszystko na jedną stronę i zapisujemy jako sumę kwadratów.</p>
+<div class="rule"><p><b>Reguły</b></p>
+\[(p-q)^2=p^2-2pq+q^2\]
+<p>Kwadrat liczby rzeczywistej jest zawsze \(\ge0\), więc suma kwadratów też.</p></div>
+<h4>Krok 1. Przenosimy na prawą stronę</h4>
+\[x^2+y^2+1-xy-x-y\ge0\]
+<h4>Krok 2. Mnożymy przez 2</h4>
+<p>Mnożenie przez liczbę dodatnią nie zmienia zwrotu nierówności, więc otrzymujemy nierówność równoważną:</p>
+\[2x^2+2y^2+2-2xy-2x-2y\ge0\]
+<h4>Krok 3. Grupujemy w kwadraty</h4>
+<p>Każde \(2x^2\), \(2y^2\) i \(2\) dzielimy na dwie części:</p>
+\[(x^2-2xy+y^2)+(x^2-2x+1)+(y^2-2y+1)\ge0\]
+\[(x-y)^2+(x-1)^2+(y-1)^2\ge0\]
+<div class="wynik"><p>Suma trzech kwadratów jest nieujemna dla dowolnych \(x,y\), więc nierówność jest prawdziwa. Równość zachodzi tylko dla \(x=y=1\). Co kończy dowód.</p></div>
+
+=== 5
+<p>Odcinek \(CD\) jest wysokością trójkąta równoramiennego \(ABC\), w którym \(|AC|=|BC|\). Prosta \(p\) jest prostopadła do boku \(BC\) i przecina ten bok w punkcie \(L\). Ta prosta przecina wysokość \(CD\) w punkcie \(K\) oraz bok \(AC\) w punkcie różnym od \(A\). Wykaż, że \(|\angle CAK|=|\angle KDL|\).</p>
+--- rozw
+<p><b>Plan:</b> pokazujemy, że oba kąty są równe kątowi \(CBK\). Jeden z symetrii trójkąta, drugi z okręgu opisanego na czworokącie \(KDBL\).</p>
+<h4>Krok 1. Kąt CAK</h4>
+<div class="rule"><p><b>Cecha przystawania bok–kąt–bok</b></p><p>Jeśli dwa boki i kąt między nimi w jednym trójkącie są takie same jak w drugim, to trójkąty są przystające.</p>
+<p>W trójkącie równoramiennym wysokość opuszczona na podstawę jest też dwusieczną kąta przy wierzchołku.</p></div>
+<p>Porównujemy trójkąty \(ACK\) i \(BCK\): \(|AC|=|BC|\) (z założenia), \(CK\) jest wspólne, \(|\angle ACK|=|\angle BCK|\) (dwusieczna). Są przystające, więc</p>
+\[|\angle CAK|=|\angle CBK|\]
+<h4>Krok 2. Czworokąt KDBL</h4>
+<div class="rule"><p><b>Twierdzenie o czworokącie wpisanym w okrąg</b></p><p>Na czworokącie można opisać okrąg, gdy sumy przeciwległych kątów są równe \(180^\circ\).</p></div>
+<p>\(CD\) to wysokość, więc \(|\angle KDB|=90^\circ\). Prosta \(p\) jest prostopadła do \(BC\), więc \(|\angle KLB|=90^\circ\). Razem \(180^\circ\), zatem na czworokącie \(KDBL\) można opisać okrąg.</p>
+<h4>Krok 3. Kąty wpisane</h4>
+<div class="rule"><p><b>Twierdzenie o kątach wpisanych</b></p><p>Kąty wpisane oparte na tym samym łuku są równe.</p></div>
+<p>Kąty \(KDL\) i \(KBL\) są oparte na tym samym łuku \(KL\), więc \(|\angle KDL|=|\angle KBL|\).</p>
+<h4>Krok 4. Łączymy</h4>
+<p>\(L\) leży na odcinku \(BC\), więc kąt \(KBL\) to ten sam kąt co \(CBK\). Zatem</p>
+\[|\angle KDL|=|\angle KBL|=|\angle CBK|=|\angle CAK|\]
+<div class="wynik"><p>Stąd \(|\angle CAK|=|\angle KDL|\). Co kończy dowód.</p></div>
+
+=== 6
+<p>Chleb sprzedawany w supermarkecie pochodzi z trzech piekarni \(P_1,P_2,P_3\). Stosunek liczby bochenków dostarczonych przez te piekarnie jest równy \(2:3:4\). Chleb razowy stanowi \(10\%\) bochenków z \(P_1\), \(12\%\) z \(P_2\) i \(15\%\) z \(P_3\). Oblicz prawdopodobieństwo, że losowo wybrany bochenek pochodzi z piekarni \(P_1\), jeśli wiadomo, że jest razowy.</p>
+--- rozw
+<p><b>Plan:</b> to prawdopodobieństwo warunkowe. Liczymy prawdopodobieństwo, że chleb jest razowy (z każdej piekarni), a potem udział piekarni \(P_1\).</p>
+<div class="rule"><p><b>Prawdopodobieństwo warunkowe</b></p>
+\[P(A\mid B)=\frac{P(A\cap B)}{P(B)}\]
+<p><b>Prawdopodobieństwo całkowite</b> (gdy \(H_1,H_2,H_3\) dzielą wszystkie możliwości na rozłączne grupy):</p>
+\[P(B)=P(H_1)P(B\mid H_1)+P(H_2)P(B\mid H_2)+P(H_3)P(B\mid H_3)\]</div>
+<h4>Krok 1. Udziały piekarni</h4>
+<p>Części razem: \(2+3+4=9\). Zatem \(P(P_1)=\frac29\), \(P(P_2)=\frac39\), \(P(P_3)=\frac49\).</p>
+<h4>Krok 2. Prawdopodobieństwo, że chleb jest razowy</h4>
+<p>Niech \(B\) oznacza „bochenek jest razowy”.</p>
+\[P(B)=\frac29\cdot\frac{10}{100}+\frac39\cdot\frac{12}{100}+\frac49\cdot\frac{15}{100}=\frac{20+36+60}{900}=\frac{116}{900}\]
+<h4>Krok 3. Z piekarni P1 i razowy</h4>
+\[P(P_1\cap B)=\frac29\cdot\frac{10}{100}=\frac{20}{900}\]
+<h4>Krok 4. Wzór warunkowy</h4>
+\[P(P_1\mid B)=\frac{20/900}{116/900}=\frac{20}{116}=\frac5{29}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac5{29}\).</p></div>
+
+=== 7
+<p>Nieskończony ciąg geometryczny \((a_n)\), \(n\ge1\), ma sumę wszystkich wyrazów równą \(14\). Suma sześcianów wszystkich wyrazów tego ciągu jest równa \(392\). Wyznacz wzór ogólny na \(n\)-ty wyraz ciągu.</p>
+--- rozw
+<p><b>Plan:</b> sześciany wyrazów też tworzą ciąg geometryczny. Układamy dwa równania z niewiadomymi \(a_1\) i \(q\).</p>
+<div class="rule"><p><b>Suma nieskończonego ciągu geometrycznego</b> (istnieje, gdy \(|q|\lt1\)):</p>
+\[S=\frac{a_1}{1-q}\]
+<p><b>Wzór ogólny:</b> \(a_n=a_1q^{n-1}\).</p>
+<p><b>Różnica sześcianów:</b> \(1-q^3=(1-q)(1+q+q^2)\).</p></div>
+<h4>Krok 1. Ciąg sześcianów</h4>
+<p>\(a_n^3=a_1^3\,(q^3)^{n-1}\), czyli pierwszy wyraz to \(a_1^3\), a iloraz \(q^3\).</p>
+\[\frac{a_1}{1-q}=14\qquad\frac{a_1^3}{1-q^3}=392\]
+<h4>Krok 2. Podstawiamy</h4>
+<p>Z pierwszego \(a_1=14(1-q)\). Wstawiamy do drugiego:</p>
+\[\frac{14^3(1-q)^3}{(1-q)(1+q+q^2)}=392\]
+<p>Skracamy \((1-q)\). \(14^3=2744\), a \(2744:392=7\):</p>
+\[\frac{7(1-q)^2}{1+q+q^2}=1\]
+<h4>Krok 3. Równanie kwadratowe</h4>
+<p>Mianownik \(1+q+q^2\) jest zawsze dodatni.</p>
+\[7-14q+7q^2=1+q+q^2\]
+\[6q^2-15q+6=0\ \Rightarrow\ 2q^2-5q+2=0\]
+\[\Delta=25-16=9,\quad q=\frac{5-3}{4}=\frac12\ \text{ lub }\ q=\frac{5+3}{4}=2\]
+<h4>Krok 4. Warunek zbieżności</h4>
+<p>Musi być \(|q|\lt1\), więc \(q=\frac12\). Wtedy \(a_1=14\cdot\frac12=7\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(a_n=7\cdot\left(\dfrac12\right)^{n-1}\) dla \(n\ge1\).</p></div>
+
+=== 8
+<p>Trzywyrazowy ciąg \((x,y,z)\) jest geometryczny. Jeżeli trzeci wyraz pomniejszymy o \(4\), otrzymamy ciąg arytmetyczny. Jeżeli drugi i trzeci wyraz tego ciągu arytmetycznego pomniejszymy o \(1\), otrzymamy nowy ciąg geometryczny. Oblicz \(x,y,z\).</p>
+--- rozw
+<p><b>Plan:</b> zapisujemy trzy warunki i rozwiązujemy układ.</p>
+<div class="rule"><p><b>Własność ciągu geometrycznego</b> \((a,b,c)\): \(b^2=a\cdot c\).</p>
+<p><b>Własność ciągu arytmetycznego</b> \((a,b,c)\): \(2b=a+c\).</p></div>
+<h4>Krok 1. Trzy ciągi</h4>
+<ul><li>\((x,y,z)\) geometryczny: \(y^2=xz\),</li>
+<li>\((x,\ y,\ z-4)\) arytmetyczny: \(2y=x+z-4\),</li>
+<li>\((x,\ y-1,\ z-5)\) geometryczny: \((y-1)^2=x(z-5)\). Trzeci wyraz to \((z-4)-1=z-5\).</li></ul>
+<h4>Krok 2. Odejmujemy równania geometryczne</h4>
+\[y^2-2y+1=xz-5x\]
+<p>Ponieważ \(y^2=xz\), te wyrazy się skracają:</p>
+\[-2y+1=-5x\ \Rightarrow\ y=\frac{5x+1}{2}\]
+<h4>Krok 3. Wyznaczamy z</h4>
+\[z=2y-x+4=(5x+1)-x+4=4x+5\]
+<h4>Krok 4. Jedno równanie z x</h4>
+\[\left(\frac{5x+1}{2}\right)^2=x(4x+5)\]
+\[25x^2+10x+1=16x^2+20x\]
+\[9x^2-10x+1=0,\quad\Delta=100-36=64\]
+\[x=\frac{10-8}{18}=\frac19\quad\text{lub}\quad x=\frac{10+8}{18}=1\]
+<h4>Krok 5. Pozostałe wyrazy i sprawdzenie</h4>
+<p>Dla \(x=1\): \(y=3\), \(z=9\). Ciągi: \((1,3,9)\), \((1,3,5)\), \((1,2,4)\). Zgadza się.</p>
+<p>Dla \(x=\frac19\): \(y=\frac79\), \(z=\frac{49}9\). Ciągi: \((\frac19,\frac79,\frac{49}9)\), \((\frac19,\frac79,\frac{13}9)\), \((\frac19,-\frac29,\frac49)\). Też się zgadza.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \((x,y,z)=(1,3,9)\) lub \((x,y,z)=\left(\dfrac19,\dfrac79,\dfrac{49}9\right)\).</p></div>
+
+=== 9
+<p>Pole czworokąta \(ABCD\) wpisanego w okrąg jest równe \(18\). Boki \(AB\) i \(BC\) są prostopadłe, a ponadto \(|AB|=4\) i \(|BC|=7\). Oblicz obwód tego czworokąta.</p>
+--- rozw
+<p><b>Plan:</b> przekątna \(AC\) dzieli czworokąt na dwa trójkąty prostokątne.</p>
+<div class="rule"><p><b>Czworokąt wpisany w okrąg:</b> przeciwległe kąty sumują się do \(180^\circ\).</p>
+<p><b>Twierdzenie Pitagorasa</b> oraz pole trójkąta prostokątnego: połowa iloczynu przyprostokątnych.</p></div>
+<h4>Krok 1. Kąt D</h4>
+<p>\(|\angle ABC|=90^\circ\), więc \(|\angle ADC|=180^\circ-90^\circ=90^\circ\).</p>
+<h4>Krok 2. Trójkąt ABC</h4>
+\[|AC|^2=4^2+7^2=65\qquad P_{ABC}=\frac12\cdot4\cdot7=14\]
+<h4>Krok 3. Trójkąt ACD</h4>
+<p>\(P_{ACD}=18-14=4\). Oznaczmy \(c=|CD|\), \(d=|DA|\):</p>
+\[\frac12cd=4\ \Rightarrow\ cd=8\qquad c^2+d^2=65\]
+<h4>Krok 4. Sprytnie: suma c + d</h4>
+<p>Potrzebujemy tylko \(c+d\). Ze wzoru skróconego mnożenia:</p>
+\[(c+d)^2=c^2+d^2+2cd=65+16=81\]
+<p>Długości są dodatnie, więc \(c+d=9\). (Boki to \(1\) i \(8\).)</p>
+<h4>Krok 5. Obwód</h4>
+\[L=4+7+9=20\]
+<div class="wynik"><p><b>Odpowiedź:</b> obwód jest równy \(20\).</p></div>
+
+=== 10
+<p>Rozwiąż równanie \(\sin x+\sin(2x)-\cos x=\dfrac12\).</p>
+--- rozw
+<p><b>Plan:</b> zamieniamy \(\sin 2x\) i rozkładamy na iloczyn.</p>
+<div class="rule"><p><b>Sinus podwojonego kąta:</b> \(\sin2x=2\sin x\cos x\).</p>
+<p>Iloczyn jest równy zero, gdy któryś czynnik jest równy zero.</p></div>
+<h4>Krok 1. Wszystko na lewo</h4>
+\[\sin x+2\sin x\cos x-\cos x-\frac12=0\]
+<h4>Krok 2. Grupujemy</h4>
+\[\sin x\,(1+2\cos x)-\frac12\,(2\cos x+1)=0\]
+\[(2\cos x+1)\left(\sin x-\frac12\right)=0\]
+<h4>Krok 3. Pierwszy czynnik</h4>
+<p>\(\cos x=-\frac12\). Cosinus jest równy \(\frac12\) dla \(\frac\pi3\). Wartość ujemną przyjmuje w II i III ćwiartce: \(x=\pm\frac{2\pi}{3}+2k\pi\).</p>
+<h4>Krok 4. Drugi czynnik</h4>
+<p>\(\sin x=\frac12\): \(x=\frac\pi6+2k\pi\) lub \(x=\pi-\frac\pi6+2k\pi=\frac{5\pi}{6}+2k\pi\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi6+2k\pi,\ \dfrac{5\pi}6+2k\pi,\ \dfrac{2\pi}3+2k\pi,\ -\dfrac{2\pi}3+2k\pi\right\}\), gdzie \(k\in\mathbb Z\).</p></div>
+
+=== 11
+<p>Wyznacz wszystkie wartości parametru \(m\), dla których równanie \(x^2+mx+m=0\) ma dwa różne rozwiązania rzeczywiste \(x_1,x_2\) spełniające warunek \(x_1^4+x_2^4+4x_1^3x_2^3\ge3\).</p>
+--- rozw
+<p><b>Plan:</b> warunek na dwa pierwiastki (\(\Delta\gt0\)), potem wzory Viète’a, na końcu część wspólna.</p>
+<div class="rule"><p><b>Wzory Viète’a</b> dla \(ax^2+bx+c=0\):</p>
+\[x_1+x_2=-\frac ba\qquad x_1x_2=\frac ca\]
+<p>Przydatne przekształcenia:</p>
+\[x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2\qquad x_1^4+x_2^4=(x_1^2+x_2^2)^2-2(x_1x_2)^2\]</div>
+<h4>Krok 1. Dwa różne pierwiastki</h4>
+\[\Delta=m^2-4m=m(m-4)\gt0\ \Rightarrow\ m\in(-\infty,0)\cup(4,\infty)\]
+<h4>Krok 2. Viète</h4>
+<p>\(x_1+x_2=-m\), \(x_1x_2=m\).</p>
+\[x_1^2+x_2^2=m^2-2m\]
+\[x_1^4+x_2^4=(m^2-2m)^2-2m^2=m^4-4m^3+2m^2\]
+\[4x_1^3x_2^3=4(x_1x_2)^3=4m^3\]
+<h4>Krok 3. Nierówność</h4>
+\[m^4-4m^3+2m^2+4m^3\ge3\]
+\[m^4+2m^2-3\ge0\]
+<p>Podstawiamy \(t=m^2\ge0\): \(t^2+2t-3=(t+3)(t-1)\ge0\). Ponieważ \(t+3\gt0\), musi być \(t\ge1\), czyli \(m^2\ge1\):</p>
+\[m\in(-\infty,-1]\cup[1,\infty)\]
+<h4>Krok 4. Część wspólna z warunkiem z kroku 1</h4>
+<p>Z przedziału \((-\infty,0)\) zostaje \((-\infty,-1]\). Z przedziału \((4,\infty)\) zostaje cały.</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(-\infty,-1]\cup(4,\infty)\).</p></div>
+
+=== 12
+<p>Ostrosłup prawidłowy czworokątny \(ABCDS\) o podstawie \(ABCD\) ma objętość \(36\sqrt3\). Przecięto go płaszczyzną \(\gamma\), która jest prostopadła do ściany bocznej \(CDS\), przechodzi przez środek \(K\) krawędzi \(AD\) i środek \(L\) krawędzi \(BC\), przecina krawędź \(CS\) w punkcie \(M\) i krawędź \(DS\) w punkcie \(N\) oraz tworzy z płaszczyzną podstawy kąt \(30^\circ\). Przekrój \(KLMN\) jest trapezem równoramiennym. Oblicz jego pole.</p>
+<img src="data/img/2026-czerwiec-12.png" alt="Ostrosłup z przekrojem KLMN">
+--- rozw
+<p><b>Plan:</b> patrzymy na przekrój „z boku”, czyli na trójkąt przez środek podstawy, środek krawędzi \(CD\) i wierzchołek. Z kątów wyznaczamy wymiary.</p>
+<div class="rule"><p><b>Objętość ostrosłupa:</b> \(V=\frac13 P_p H\).</p>
+<p><b>Pole trapezu:</b> \(P=\frac{(a+b)h}{2}\).</p></div>
+<h4>Krok 1. Oznaczenia</h4>
+<p>\(a\) to krawędź podstawy, \(H\) to wysokość. \(O\) – środek podstawy (leży na \(KL\)), \(Q\) – środek \(CD\), \(R\) – środek \(MN\). Wtedy \(|OQ|=\frac a2\), a \(R\) leży na \(SQ\).</p>
+<h4>Krok 2. Trójkąt OQR</h4>
+<p>Odcinek \(OR\) jest prostopadły do \(KL\) i leży w płaszczyźnie \(\gamma\), a \(OQ\) jest prostopadły do \(KL\) i leży w podstawie. Kąt między płaszczyznami to \(|\angle ROQ|=30^\circ\).</p>
+<p>Płaszczyzna \(\gamma\) jest prostopadła do ściany \(CDS\), a krawędź \(KL\) jest równoległa do tej ściany, więc \(OR\) jest prostopadły do ściany \(CDS\), w szczególności do \(SQ\). Zatem \(|\angle ORQ|=90^\circ\).</p>
+<p>Stąd \(|\angle OQR|=180^\circ-90^\circ-30^\circ=60^\circ\).</p>
+<h4>Krok 3. Krawędź podstawy</h4>
+<p>W trójkącie prostokątnym \(SOQ\) (kąt prosty przy \(O\)):</p>
+\[\operatorname{tg}60^\circ=\frac{H}{a/2}\ \Rightarrow\ H=\frac{a\sqrt3}{2}\]
+\[36\sqrt3=\frac13a^2\cdot\frac{a\sqrt3}{2}=\frac{a^3\sqrt3}{6}\ \Rightarrow\ a^3=216\ \Rightarrow\ a=6\]
+<p>Stąd \(H=3\sqrt3\), \(|OQ|=3\), \(|SQ|=\sqrt{(3\sqrt3)^2+3^2}=\sqrt{36}=6\).</p>
+<h4>Krok 4. Wysokość trapezu</h4>
+\[|OR|=|OQ|\cdot\cos30^\circ=\frac{3\sqrt3}{2}\qquad |QR|=|OQ|\cdot\sin30^\circ=\frac32\]
+<h4>Krok 5. Krótsza podstawa MN</h4>
+<div class="rule"><p><b>Podobieństwo trójkątów:</b> prosta równoległa do boku trójkąta odcina trójkąt podobny.</p></div>
+<p>\(MN\parallel CD\), więc trójkąt \(SMN\) jest podobny do \(SCD\):</p>
+\[\frac{|MN|}{|CD|}=\frac{|SR|}{|SQ|}=\frac{6-\frac32}{6}=\frac34\ \Rightarrow\ |MN|=\frac92\]
+<h4>Krok 6. Pole</h4>
+\[P=\frac{\left(6+\frac92\right)\cdot\frac{3\sqrt3}{2}}{2}=\frac{21}{2}\cdot\frac{3\sqrt3}{4}=\frac{63\sqrt3}{8}\]
+<div class="wynik"><p><b>Odpowiedź:</b> pole trapezu \(KLMN\) jest równe \(\dfrac{63\sqrt3}{8}\).</p></div>
+
+=== 13.1
+<p>W układzie współrzędnych rozważamy trójkąty prostokątne \(ABC\), w których \(C=(0,0)\), \(B\) leży na dodatniej półosi \(Oy\), \(A\) na dodatniej półosi \(Ox\), a bok \(AB\) jest zawarty w prostej przechodzącej przez \(K=(1,2)\). Wykaż, że pole \(P\) trójkąta w zależności od współczynnika kierunkowego \(a\) prostej \(AB\) wyraża się wzorem \(P(a)=\dfrac{-a^2+4a-4}{2a}\).</p>
+--- rozw
+<div class="rule"><p><b>Równanie prostej</b> o współczynniku kierunkowym \(a\) przez punkt \((x_0,y_0)\): \(y-y_0=a(x-x_0)\).</p></div>
+<h4>Krok 1. Równanie prostej AB</h4>
+\[y-2=a(x-1)\ \Rightarrow\ y=ax+2-a\]
+<h4>Krok 2. Punkty przecięcia z osiami</h4>
+<p>\(B\): wstawiamy \(x=0\): \(B=(0,\,2-a)\).</p>
+<p>\(A\): wstawiamy \(y=0\): \(0=ax+2-a\), więc \(x=\frac{a-2}{a}\) i \(A=\left(\frac{a-2}{a},0\right)\).</p>
+<p>Oba punkty leżą na dodatnich półosiach tylko dla \(a\lt0\).</p>
+<h4>Krok 3. Pole</h4>
+\[P=\frac12\cdot|CA|\cdot|CB|=\frac12\cdot\frac{a-2}{a}\cdot(2-a)\]
+<p>\((a-2)(2-a)=-(a-2)^2=-a^2+4a-4\), więc</p>
+<div class="wynik">\[P(a)=\frac{-a^2+4a-4}{2a}\]<p>Co kończy dowód.</p></div>
+
+=== 13.2
+<p>Pole trójkąta \(ABC\) z poprzedniego zadania wyraża się wzorem \(P(a)=\dfrac{-a^2+4a-4}{2a}\) dla \(a\lt0\). Wyznacz równanie prostej zawierającej przeciwprostokątną \(AB\) tego trójkąta, który ma najmniejsze pole.</p>
+--- rozw
+<p><b>Plan:</b> szukamy minimum funkcji \(P\) za pomocą pochodnej.</p>
+<div class="rule"><p><b>Ekstremum:</b> jeśli pochodna zmienia znak z minusa na plus, funkcja ma w tym punkcie minimum.</p>
+<p>\(\left(\frac1a\right)'=-\frac1{a^2}\).</p></div>
+<h4>Krok 1. Upraszczamy wzór</h4>
+<p>Dzielimy każdy wyraz licznika przez \(2a\):</p>
+\[P(a)=-\frac a2+2-\frac2a\]
+<h4>Krok 2. Pochodna</h4>
+\[P'(a)=-\frac12+\frac2{a^2}=\frac{4-a^2}{2a^2}\]
+<h4>Krok 3. Miejsce zerowe i znak</h4>
+<p>\(P'(a)=0\) daje \(a^2=4\). W dziedzinie \(a\lt0\) zostaje \(a=-2\).</p>
+<p>Dla \(a\lt-2\): \(4-a^2\lt0\), więc \(P\) maleje. Dla \(-2\lt a\lt0\): \(4-a^2\gt0\), więc \(P\) rośnie. W \(a=-2\) jest więc najmniejsza wartość.</p>
+<h4>Krok 4. Równanie prostej</h4>
+<p>\(y=ax+2-a\) dla \(a=-2\):</p>
+\[y=-2x+4\]
+<p>(Pole wynosi wtedy \(P(-2)=4\).)</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(y=-2x+4\).</p></div>
