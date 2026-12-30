@@ -4,6 +4,7 @@ from a2023 import il, minus, pole_wielokata
 from a2024 import siatka
 
 pi, sq, s, c = math.pi, math.sqrt, math.sin, math.cos
+comb = math.comb
 P = "probna-nowa-era-2015#"
 Q = "probna-nowa-era-2016#"
 
@@ -255,3 +256,354 @@ def _():
 def _():
     h, _v = minimum(lambda h: -((16 - h) ** 2) * h, 0, 16)
     bliskie(h, 16 / 3, 1e-5)
+
+
+R = "probna-nowa-era-2017#"
+
+
+def przec(P1, u, P2, v):
+    w = minus(P2, P1)
+    t = (w[0] * v[1] - w[1] * v[0]) / (u[0] * v[1] - u[1] * v[0])
+    return (P1[0] + t * u[0], P1[1] + t * u[1])
+
+
+@sprawdza(R + "1")
+def _():
+    bliskie(math.log(5, 3) * math.log(7, 5) * math.log(3, 7), 1)
+
+
+@sprawdza(R + "2")
+def _():
+    bliskie(1.5**100 * (2 / 3) ** 100, 1)
+
+
+@sprawdza(R + "3")
+def _():
+    takie_same(zera(lambda x: x**5 + x**3 + x, -5, 5), [0])
+
+
+@sprawdza(R + "4")
+def _():
+    bliskie(2 * c(pi / 12) ** 2 - 1, sq(3) / 2)
+
+
+@sprawdza(R + "5")
+def _():
+    _x, v = minimum(lambda x: math.hypot(x + 1, (-5 - 3 * x) / 4 - 2), -10, 10)
+    bliskie(v, 2)
+
+
+@sprawdza(R + "6")
+def _():
+    a, b = 3 + sq(7), 3 - sq(7)
+    bliskie(a * b, 2)
+    bliskie(a**3 + b**3, 180)
+
+
+@sprawdza(R + "7")
+def _():
+    n = 10**7
+    bliskie((n - 1) ** 2 / ((2 * n - 2) ** 2 + (6 * n + 3) ** 2), 1 / 40, 1e-5)
+
+
+@sprawdza(R + "8")
+def _():
+    _x, v = minimum(lambda x: 2 * ((x + 4) ** 2 - 120) + 6, -20, 20)
+    bliskie(-v, 234)
+
+
+@sprawdza(R + "9")
+def _():
+    k = sq(5)
+    bliskie(sum(k * ((k - 1) / k) ** n for n in range(400)), 5)
+
+
+@sprawdza(R + "10")
+def _():
+    f = lambda x: 2 * c(2 * x) * c(5 * x) - c(7 * x) - 0.5
+    takie_same(zera(f, 0, pi), [pi / 9, 5 * pi / 9, 7 * pi / 9])
+
+
+@sprawdza(R + "11")
+def _():
+    def war(m):
+        d = (4 * m + 2) ** 2 - 4 * (4 * m * m + 4 * m - 3)
+        x1, x2 = (4 * m + 2 - sq(d)) / 2, (4 * m + 2 + sq(d)) / 2
+        return x1 + x2 - abs(x1 - x2)
+
+    takie_same(zera(war, -10, 10), [0.5])
+
+
+@sprawdza(R + "12")
+def _():
+    for _i in range(20000):
+        x, y, z = (random.uniform(-9, 9) for _j in range(3))
+        assert 3 * (x * x + y * y + z * z) + 4 * (x * y + x * z + y * z) >= -1e-9
+
+
+@sprawdza(R + "13")
+def _():
+    r = [x for x in itertools.product(range(1, 7), repeat=3) if x.count(6) == 1]
+    bliskie(sum(sum(x) % 2 == 0 for x in r) / len(r), 13 / 25)
+
+
+@sprawdza(R + "14")
+def _():
+    kat_ = lambda a, b: math.acos((a * a + b * b - 400) / (2 * a * b))
+    bliskie(kat_(24, 20) + kat_(15, 7), pi)
+
+
+@sprawdza(R + "15")
+def _():
+    B, C, D = (4, -2), (12, 4), (8, 6)
+    assert tuple(B[i] + D[i] for i in range(2)) == C
+    assert ((B[0] + C[0]) / 2, (B[1] + C[1]) / 2) == (8, 1)
+    assert ((D[0] + C[0]) / 2, (D[1] + C[1]) / 2) == (10, 5)
+
+
+@sprawdza(R + "16")
+def _():
+    w = [(0, 0, 12), (12, 0, 3), (12, 4, 0), (4, 12, 0), (0, 12, 3)]
+    for p in w:
+        bliskie(p[0] + p[1] + 4 * p[2] / 3, 16)
+    bliskie(sum(math.dist(w[i], w[(i + 1) % 5]) for i in range(5)), 40 + 8 * sq(2))
+
+
+@sprawdza(R + "17")
+def _():
+    x, v = minimum(lambda x: -x * (x + 3) * (10 - 2 * x), 0, 5)
+    bliskie(x, 3, 1e-5)
+    bliskie(-v, 72)
+
+
+S_ = "probna-nowa-era-2018#"
+
+
+@sprawdza(S_ + "1")
+def _():
+    f = lambda x: abs((x + 2) ** 2 - 3)
+    takie_same(zera(lambda x: f(x) - 3 - 1e-9, -10, 6), [-2 - sq(6), -2 + sq(6)])
+    bliskie(f(-2), 3)  # trzeci, styczny punkt
+
+
+@sprawdza(S_ + "2")
+def _():
+    f = lambda x: x**3 - 6 * x * x + 9 * x
+    assert all(f(1 + (i + 1) / 100) < f(1 + i / 100) for i in range(200))
+
+
+@sprawdza(S_ + "3")
+def _():
+    n = 10**6
+    bliskie(3 * n * (n * n - 1) / (2 * n + 1) ** 3, 3 / 8, 1e-5)
+
+
+@sprawdza(S_ + "4")
+def _():
+    bliskie(sum(4 * 0.5**n for n in range(80)), 8)
+
+
+@sprawdza(S_ + "5")
+def _():
+    for t in (0.3, 2.0, 4.1):
+        x, y = -2 + 2 * c(t) + 3, 1 + 2 * s(t) - 2
+        bliskie(x * x + y * y - 2 * x + 2 * y - 2, 0, 1e-9)
+
+
+@sprawdza(S_ + "6")
+def _():
+    C = pi - math.asin(4 / 5) - math.asin(2 * sq(2) / 3)
+    assert int(c(C) * 1000) == 554
+    bliskie(c(C), (8 * sq(2) - 3) / 15)
+
+
+@sprawdza(S_ + "7")
+def _():
+    r = 3 * sq(5) / 2
+    b = math.asin(sq(5) / 3)
+    A, C = (r, 0), (r * c(2 * b), r * s(2 * b))
+    bliskie(math.dist(A, C), 5)
+
+
+@sprawdza(S_ + "8")
+def _():
+    for _i in range(20000):
+        x = random.uniform(-10, 10)
+        assert x**4 - 4 * x**3 - 2 * x * x + 12 * x + 9 >= -1e-9
+
+
+@sprawdza(S_ + "9")
+def _():
+    a = lambda n: 1 / sum(1 / math.log(n + 1, k) for k in range(2, 2019))
+    bliskie(sum(a(n) for n in range(1, 2018)), 1, 1e-8)
+
+
+@sprawdza(S_ + "10")
+def _():
+    z = zera(lambda x: 2 * s(x) ** 2 - c(2 * x) - 1, 0, 32 * pi, 100000)
+    assert len(z) == 64
+    bliskie(sum(z), 1024 * pi, 1e-5)
+
+
+@sprawdza(S_ + "11")
+def _():
+    n = sum(w[-1] in "24" and w.count("3") == 3 and "5" in w for w in map("".join, itertools.product("12345", repeat=8)))
+    bliskie(n / 5**8, 98 / 3125)
+
+
+@sprawdza(S_ + "12")
+def _():
+    a = pi / 12
+    ab, ce = 8 * s(a), 4 * c(a)
+    # D: przecięcie CS (60° od C) z płaszczyzną przez AB (75° od E)
+    D = przec((0, 0), (c(pi / 3), s(pi / 3)), (ce, 0), (-c(5 * pi / 12), s(5 * pi / 12)))
+    bliskie(ab * math.dist(D, (ce, 0)) / 2, 2 * sq(6))
+
+
+@sprawdza(S_ + "13")
+def _():
+    def war(m):
+        a, b, cc = 2 * m - 1, -2 * (m + 1), m - 1
+        d = b * b - 4 * a * cc
+        return a != 0 and d > 0 and sq(d) / abs(a) <= 4 + 1e-9
+
+    siatka(war, lambda m: 0 < m <= 4 / 17 or 1 <= m < 5, -2, 7, [4 / 17, 1, 0.5], 1800)
+
+
+@sprawdza(S_ + "14")
+def _():
+    for t in (1, -1, sq(17), -sq(17)):
+        bliskie(abs(5 / 2 - t * t / 2) / math.hypot(t, 1), sq(2))
+
+
+@sprawdza(S_ + "15")
+def _():
+    def dl(a):
+        x1, x2 = 1 / a, -4 / a
+        for x in (x1, x2):
+            bliskie(a * a * x + 3 * a, 4 / x)
+        return math.dist((x1, 4 / x1), (x2, 4 / x2))
+
+    a, v = minimum(dl, -5, -0.2)
+    bliskie(a, -1, 1e-5)
+    bliskie(v, 5 * sq(2))
+
+
+T = "probna-nowa-era-2019#"
+
+
+@sprawdza(T + "1")
+def _():
+    bliskie(4 ** math.log(1 / (sq(2) - 1), 2), 3 + 2 * sq(2))
+
+
+@sprawdza(T + "2")
+def _():
+    w = [abs(x - abs(x)) / x for x in (-3, -0.5, 0.5, 7)]
+    assert max(w) == 0 and min(w) < 0
+
+
+@sprawdza(T + "3")
+def _():
+    a = 1.0
+    for _i in range(99):
+        a *= 99 ** (1 / 3)
+    bliskie(a / 99.0**33, 1)
+
+
+@sprawdza(T + "4")
+def _():
+    f = lambda d: abs(c(math.radians(d)) + c(math.radians(3 * d)) + c(math.radians(5 * d)))
+    takie_same([d for d in range(0, 721) if abs(f(d) - 3) < 1e-9], list(range(0, 721, 180)))
+
+
+@sprawdza(T + "5")
+def _():
+    n = 10**12
+    bliskie(2 * (sq(n + 100 * sq(n) + 5) - sq(n - sq(n) + 200)), 101, 0.01)
+
+
+@sprawdza(T + "6")
+def _():
+    for x in (-1, -5):
+        assert x**4 - 26 * x * x + 25 == 0
+
+
+@sprawdza(T + "7")
+def _():
+    # mały analog: 2k+1 liczb ma (k+1)!·k! dobrych permutacji
+    for k in (2, 3):
+        n = sum(all(a * b % 2 == 0 for a, b in zip(p, p[1:])) for p in itertools.permutations(range(1, 2 * k + 2)))
+        assert n == math.factorial(k + 1) * math.factorial(k)
+
+
+@sprawdza(T + "8")
+def _():
+    a = 1.7
+    bliskie(pole_wielokata([(0, 0), (a, 0), (a, 2 * a), (0, 2 * a)]), a * a + a * a)
+
+
+@sprawdza(T + "9")
+def _():
+    A, B, D = (0, 0), (2, 0), (0.5, sq(3) / 2)
+    bliskie(math.dist(B, D), sq(3))
+    bliskie(math.dist(A, (2, D[1])), sq(19) / 2)
+
+
+@sprawdza(T + "10")
+def _():
+    n = sum(a * q**4 <= 100 for a in range(1, 101) for q in range(2, 101))
+    assert n == 7 and comb(100, 5) == 75287520
+
+
+@sprawdza(T + "11")
+def _():
+    for al in range(1, 180):
+        for be in range(1, 180 - al):
+            if 90 in (al, be):
+                continue
+            x, y = math.radians(al), math.radians(be)
+            if abs(s(x) ** 2 / s(y) ** 2 - math.tan(x) / math.tan(y)) < 1e-9:
+                assert al == be or al + be == 90, (al, be)
+
+
+@sprawdza(T + "12")
+def _():
+    X = (2, -2)
+    f = lambda p: tuple(X[i] + 2 * (p[i] - X[i]) for i in range(2))
+    assert f((3, 2)) == (4, 6) and f((-3, 3)) == (-8, 8)
+    for t in (0.0, 1.0, 4.0):
+        x, y = f((5 + c(t), s(t)))
+        bliskie((x - 8) ** 2 + (y - 2) ** 2, 4)
+
+
+@sprawdza(T + "13")
+def _():
+    def war(m):
+        a, d = 1 - m, 16 + 4 * (1 - m) * (m + 2)
+        if a == 0 or d <= 0:
+            return False
+        return all((-4 + z * sq(d)) / (2 * a) > 0 for z in (-1, 1))
+
+    siatka(war, lambda m: 1 < m < 2, -5, 5, [1, 2], 2000)
+
+
+@sprawdza(T + "14")
+def _():
+    for C in ((3, -1), (-1, 1)):
+        bliskie(pole_wielokata([(5, 3), (1, 0), C]), 5)
+        bliskie(il(minus((1, 0), C), (1, 2)), 0)
+
+
+@sprawdza(T + "15")
+def _():
+    f = lambda p: (1 - 1 / (p + 1)) / (1 + 1 / (p + 1))
+    bliskie(f(-3), 3)
+    bliskie(pochodna(f, -3), 2, 1e-5)
+
+
+@sprawdza(T + "16")
+def _():
+    x, v = minimum(lambda x: -(3 * x * x - x**6), 0, sq(sq(3)))
+    bliskie(x, 1, 1e-5)
+    bliskie(-v, 2)

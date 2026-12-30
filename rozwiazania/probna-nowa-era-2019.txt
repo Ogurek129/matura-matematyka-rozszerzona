@@ -1,0 +1,174 @@
+=== 1
+<p>\(4^{\log_2\left(\frac1{\sqrt2-1}\right)}\) to: A. \(\sqrt2+1\), B. \(2+2\sqrt2\), C. \(3-2\sqrt2\), D. \(3+2\sqrt2\).</p>
+--- rozw
+<div class="rule"><p>\(4^{\log_2b}=b^2\), bo \(2^{\log_2b}=b\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\frac1{\sqrt2-1}=\sqrt2+1\).</p>
+<h4>Krok 2</h4>
+<p>\((\sqrt2+1)^2=3+2\sqrt2\).</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 2
+<p>\(\dfrac{\big|x-|x|\big|}x\) dla \(x\ne0\) jest: A. dodatnia, B. nieujemna, C. ujemna, D. niedodatnia.</p>
+--- rozw
+<div class="rule"><p>\(|x|=x\) dla \(x\ge0\), \(|x|=-x\) dla \(x\lt0\).</p></div>
+<h4>Krok 1</h4>
+<p>Dla \(x\gt0\) wynik to \(0\), dla \(x\lt0\) to \(\frac{-2x}x=-2\).</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 3
+<p>\(a_1=1\), \((a_{n+1})^3=99(a_n)^3\). \(a_{100}\) to: A. \(33^{33}\), B. \(33^{99}\), C. \(99^{33}\), D. \(99^{99}\).</p>
+--- rozw
+<div class="rule"><p>Ciąg geometryczny: \(a_n=a_1q^{n-1}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(q=\sqrt[3]{99}\), więc \(a_{100}=99^{99/3}=99^{33}\).</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 4
+<p>Zbiór rozwiązań \(|\cos\alpha+\cos3\alpha+\cos5\alpha|=3\): A. \(n\cdot60^\circ\), B. \(n\cdot90^\circ\), C. \(n\cdot180^\circ\), D. \(n\cdot360^\circ\).</p>
+--- rozw
+<div class="rule"><p>\(|\cos x|\le1\).</p></div>
+<h4>Krok 1</h4>
+<p>Suma o module \(3\) wymaga, by wszystkie cosinusy były równe \(1\) albo wszystkie \(-1\), czyli \(\cos\alpha=\pm1\). Wtedy pozostałe mają tę samą wartość.</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 5
+<p>Oblicz granicę \(a_n=2\left(\sqrt{n+100\sqrt n+5}-\sqrt{n-\sqrt n+200}\right)\).</p>
+--- rozw
+<div class="rule"><p>\(\sqrt a-\sqrt b=\dfrac{a-b}{\sqrt a+\sqrt b}\).</p></div>
+<h4>Krok 1</h4>
+\[a_n=\frac{2(101\sqrt n-195)}{\sqrt{n+100\sqrt n+5}+\sqrt{n-\sqrt n+200}}\]
+<h4>Krok 2. Dzielimy przez √n</h4>
+\[\lim a_n=\frac{2\cdot101}{1+1}=101\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(101\).</p></div>
+
+=== 6
+<p>Wyznacz \(p,q\), aby \(x^4+px^2+q\) był podzielny przez \(x^2+6x+5\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie Bézouta.</b> \(x^2+6x+5=(x+1)(x+5)\).</p></div>
+<h4>Krok 1</h4>
+<p>\(W(-1)=1+p+q=0\), \(W(-5)=625+25p+q=0\).</p>
+<h4>Krok 2</h4>
+<p>Odejmując: \(24p+624=0\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(p=-26\), \(q=25\).</p></div>
+
+=== 7
+<p>Ile jest permutacji \(\{1,\ldots,31\}\), w których iloczyn każdych dwóch sąsiednich liczb jest parzysty? Podaj jako \(m!\cdot n!\).</p>
+--- rozw
+<div class="rule"><p>Iloczyn jest parzysty, gdy co najmniej jeden czynnik jest parzysty.</p></div>
+<h4>Krok 1</h4>
+<p>Dwie nieparzyste nie mogą sąsiadować. Nieparzystych jest \(16\), parzystych \(15\), więc układ to N P N P … N.</p>
+<h4>Krok 2</h4>
+<p>Nieparzyste ustawiamy na \(16!\) sposobów, parzyste na \(15!\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(16!\cdot15!\).</p></div>
+
+=== 8
+<p>\(|AB|=a\), \(|BC|=2a\), \(|CD|=b\), \(|AD|=2b\), pole czworokąta wypukłego \(a^2+b^2\). Wykaż, że to prostokąt.</p>
+--- rozw
+<div class="rule"><p>Pole trójkąta: \(\frac12xy\sin\gamma\le\frac12xy\).</p></div>
+<h4>Krok 1. Dzielimy przekątną AC</h4>
+\[P=a^2\sin B+b^2\sin D\le a^2+b^2\]
+<h4>Krok 2. Równość</h4>
+<p>Skoro \(P=a^2+b^2\), to \(\sin B=\sin D=1\), czyli \(\angle B=\angle D=90^\circ\).</p>
+<h4>Krok 3</h4>
+<p>\(|AC|^2=5a^2=5b^2\), więc \(a=b\). Przeciwległe boki są równe (\(a,a\) i \(2a,2a\)), więc to równoległobok z kątem prostym.</p>
+<div class="wynik"><p>Czworokąt jest prostokątem. Co kończy dowód.</p></div>
+
+=== 9
+<p>Trapez z kątami prostymi przy \(B\) i \(C\), \(\angle DAB=60^\circ\), \(|AB|=2\), \(|BD|=\sqrt3\). Wyznacz \(|AC|\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie cosinusów</b> i <b>Pitagorasa</b>.</p></div>
+<h4>Krok 1. Trójkąt ABD</h4>
+\[3=4+|AD|^2-2|AD|\ \Rightarrow\ |AD|=1\]
+<h4>Krok 2. Wysokość trapezu</h4>
+<p>\(|BC|=|AD|\sin60^\circ=\frac{\sqrt3}2\).</p>
+<h4>Krok 3</h4>
+\[|AC|^2=4+\frac34=\frac{19}4\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{\sqrt{19}}2\).</p></div>
+
+=== 10
+<p>Z kul \(1\)–\(100\) losujemy jednocześnie \(5\). Prawdopodobieństwo, że tworzą rosnący ciąg geometryczny o całkowitym ilorazie?</p>
+--- rozw
+<div class="rule"><p>Wyrazy to \(a,aq,aq^2,aq^3,aq^4\) z \(q\ge2\) i \(aq^4\le100\).</p></div>
+<h4>Krok 1</h4>
+<p>\(q=2\): \(a\le6\) (\(6\) ciągów). \(q=3\): \(a=1\) (\(1\) ciąg). \(q\ge4\): \(q^4\gt100\).</p>
+<h4>Krok 2</h4>
+\[P=\frac7{\binom{100}5}=\frac7{75287520}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac7{75287520}\).</p></div>
+
+=== 11
+<p>\(\alpha,\beta,\gamma\) – kąty trójkąta i \(\dfrac{\sin^2\alpha}{\sin^2\beta}=\dfrac{\operatorname{tg}\alpha}{\operatorname{tg}\beta}\). Wykaż, że \(\alpha=\beta\) lub \(\gamma=90^\circ\).</p>
+--- rozw
+<div class="rule"><p>\(\operatorname{tg}x=\dfrac{\sin x}{\cos x}\), \(\sin2x=2\sin x\cos x\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{\sin^2\alpha}{\sin^2\beta}=\frac{\sin\alpha\cos\beta}{\cos\alpha\sin\beta}\ \Rightarrow\ \sin\alpha\cos\alpha=\sin\beta\cos\beta\]
+<h4>Krok 2</h4>
+<p>\(\sin2\alpha=\sin2\beta\), więc \(2\alpha=2\beta\) lub \(2\alpha+2\beta=180^\circ\).</p>
+<h4>Krok 3</h4>
+<p>Pierwszy przypadek: \(\alpha=\beta\). Drugi: \(\alpha+\beta=90^\circ\), czyli \(\gamma=90^\circ\).</p>
+<div class="wynik"><p>Co kończy dowód.</p></div>
+
+=== 12
+<p>Jednokładność o środku \(X\): \(A=(3,2)\to A'=(4,6)\), \(B=(-3,3)\to B'=(-8,8)\). Jaki okrąg przechodzi na \((x-8)^2+(y-2)^2=4\)?</p>
+--- rozw
+<div class="rule"><p>\(\vec{A'B'}=k\vec{AB}\); promień mnoży się przez \(|k|\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\vec{AB}=(-6,1)\), \(\vec{A'B'}=(-12,2)\), \(k=2\).</p>
+<h4>Krok 2</h4>
+<p>\(A'=X+2(A-X)\), więc \(X=2A-A'=(2,-2)\).</p>
+<h4>Krok 3</h4>
+<p>Środek szukanego: \(X+\frac12\big((8,2)-X\big)=(5,0)\), promień \(1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \((x-5)^2+y^2=1\).</p></div>
+
+=== 13
+<p>Dla jakich \(m\) równanie \((1-m)9^x+4\cdot3^x=m+2\) ma dwa różne rozwiązania?</p>
+--- rozw
+<div class="rule"><p>\(t=3^x\gt0\). Potrzebne dwa różne dodatnie pierwiastki: \(\Delta\gt0\), suma i iloczyn dodatnie.</p></div>
+<h4>Krok 1</h4>
+<p>\((1-m)t^2+4t-(m+2)=0\), \(m\ne1\).</p>
+<h4>Krok 2. Δ &gt; 0</h4>
+<p>\(4(6-m-m^2)\gt0\): \(m\in(-3,2)\).</p>
+<h4>Krok 3. Suma</h4>
+<p>\(\frac{-4}{1-m}\gt0\): \(m\gt1\).</p>
+<h4>Krok 4. Iloczyn</h4>
+<p>\(\frac{-(m+2)}{1-m}\gt0\): \(m\lt-2\) lub \(m\gt1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(1,2)\).</p></div>
+
+=== 14
+<p>Trójkąt o polu \(5\), \(A=(5,3)\), \(B=(1,0)\). Jedna z wysokości leży na prostej \(y=2x-7\). Wyznacz \(C\).</p>
+--- rozw
+<div class="rule"><p>\(P=\frac12|\det(\vec{AB},\vec{AC})|\). Proste prostopadłe: \(a_1a_2=-1\).</p></div>
+<h4>Krok 1. Która wysokość</h4>
+<p>\(A\) leży na tej prostej, więc to wysokość z \(A\), a \(BC\) jest do niej prostopadły.</p>
+<h4>Krok 2</h4>
+<p>\(BC\): \(y=-\frac12(x-1)\), \(C=\left(c,\frac{1-c}2\right)\).</p>
+<h4>Krok 3</h4>
+\[\tfrac12|5c-5|=5\ \Rightarrow\ c=3\ \text{lub}\ c=-1\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(C=(3,-1)\) lub \(C=(-1,1)\).</p></div>
+
+=== 15
+<p>\((m_0,n_0)\) rozwiązuje \(m+n=2\), \(m-n=\dfrac{-2}{p+1}\). a) Wzór, dziedzina i zbiór wartości \(f(p)=\dfrac{m_0}{n_0}\). b) Styczna w \(P(-3,f(-3))\).</p>
+--- rozw
+<div class="rule"><p>Styczna: \(y=f'(x_0)(x-x_0)+f(x_0)\).</p></div>
+<h4>Krok 1</h4>
+<p>\(m_0=\frac p{p+1}\), \(n_0=\frac{p+2}{p+1}\).</p>
+<h4>Krok 2</h4>
+<p>\(f(p)=\frac p{p+2}=1-\frac2{p+2}\), dziedzina: \(p\ne-1\) i \(p\ne-2\) (bo \(n_0\ne0\)).</p>
+<p>Wartość \(1\) nie jest przyjmowana, a \(-1\) wypada razem z \(p=-1\).</p>
+<h4>Krok 3. Styczna</h4>
+<p>\(f(-3)=3\), \(f'(p)=\frac2{(p+2)^2}\), \(f'(-3)=2\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(D=\mathbb R\setminus\{-2,-1\}\), \(ZW=\mathbb R\setminus\{-1,1\}\), styczna \(y=2x+9\).</p></div>
+
+=== 16
+<p>Prostopadłościan o podstawie kwadratowej \(x\). Przekrój przez krawędź podstawy i przekątne dwóch ścian bocznych ma pole \(\sqrt3\). Zapisz \(V^2\) jako funkcję \(x\) i wyznacz największy.</p>
+<img src="data/img/probna-nowa-era-2019-16.png" alt="Prostopadłościan z przekrojem">
+--- rozw
+<div class="rule"><p>Przekrój to prostokąt \(x\times y\). <b>Twierdzenie Pitagorasa:</b> \(y^2=x^2+h^2\).</p></div>
+<h4>Krok 1</h4>
+<p>\(xy=\sqrt3\), więc \(h^2=\frac3{x^2}-x^2\).</p>
+<h4>Krok 2. Dziedzina</h4>
+<p>\(h^2\gt0\): \(x\in(0,\sqrt[4]3)\).</p>
+<h4>Krok 3</h4>
+\[V^2=x^4h^2=3x^2-x^6\]
+<p>Pochodna \(6x(1-x^4)\) zmienia znak z plusa na minus w \(x=1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> krawędzie \(1,1,\sqrt2\).</p></div>

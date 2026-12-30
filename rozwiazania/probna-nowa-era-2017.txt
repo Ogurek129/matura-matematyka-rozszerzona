@@ -1,0 +1,159 @@
+=== 1
+<p>\(a=\log_35\), \(b=\log_57\), \(c=\log_73\). Iloczyn \(abc\) to: A. \(1\), B. \(3\), C. \(5\), D. \(7\).</p>
+--- rozw
+<div class="rule"><p>\(\log_ab\cdot\log_bc=\log_ac\).</p></div>
+<h4>Krok 1</h4>
+\[\log_35\cdot\log_57\cdot\log_73=\log_33=1\]
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 2
+<p>\(a_1=\left(\frac32\right)^{100}\), \(a_{n+1}=\frac23a_n\). Wówczas: A. \(a_{99}=1\), B. \(a_{100}=1\), C. \(a_{101}=1\), D. \(a_{102}=1\).</p>
+--- rozw
+<div class="rule"><p>\(a_n=a_1q^{n-1}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(a_n=1\), gdy \(\left(\frac23\right)^{n-1}=\left(\frac23\right)^{100}\), czyli \(n=101\).</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 3
+<p>Równanie \(x^5+x^3+x=0\): A. nie ma rozwiązań, B. ma jedno, C. trzy, D. pięć.</p>
+--- rozw
+<div class="rule"><p>Iloczyn jest zerem, gdy któryś czynnik jest zerem.</p></div>
+<h4>Krok 1</h4>
+<p>\(x(x^4+x^2+1)=0\), a nawias jest dodatni. Zostaje \(x=0\).</p>
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 4
+<p>\(2\cos^215^\circ-1\) to: A. \(-\frac{\sqrt3}2\), B. \(-\frac12\), C. \(\frac{\sqrt2}2\), D. \(\frac{\sqrt3}2\).</p>
+--- rozw
+<div class="rule"><p>\(\cos2\alpha=2\cos^2\alpha-1\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\cos30^\circ=\frac{\sqrt3}2\).</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 5
+<p>Okrąg o środku \((-1,2)\) jest styczny do prostej \(3x+4y+5=0\). Promień: A. \(1\), B. \(2\), C. \(4\), D. \(16\).</p>
+--- rozw
+<div class="rule"><p>Promień to odległość środka od stycznej.</p></div>
+<h4>Krok 1</h4>
+\[r=\frac{|-3+8+5|}5=2\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 6
+<p>\(a+b=6\), \(ab=2\). Oblicz \(a^3+b^3\).</p>
+--- rozw
+<div class="rule"><p>\(a^3+b^3=(a+b)^3-3ab(a+b)\).</p></div>
+<h4>Krok 1</h4>
+\[216-3\cdot2\cdot6=180\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(180\).</p></div>
+
+=== 7
+<p>Oblicz \(\displaystyle\lim_{n\to\infty}\frac{(n-1)^2}{(2n-2)^2+(6n+3)^2}\).</p>
+--- rozw
+<div class="rule"><p>Przy równych stopniach granica to iloraz współczynników przy najwyższej potędze.</p></div>
+<h4>Krok 1</h4>
+<p>Licznik: \(1\cdot n^2\). Mianownik: \((4+36)n^2\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac1{40}\).</p></div>
+
+=== 8
+<p>\(f(x)=x^2-120\). Oblicz największą wartość \(g(x)=-2f(x+4)-6\).</p>
+--- rozw
+<div class="rule"><p>Funkcja \(a(x-p)^2+q\) z \(a\lt0\) ma wartość największą \(q\).</p></div>
+<h4>Krok 1</h4>
+\[g(x)=-2\big((x+4)^2-120\big)-6=-2(x+4)^2+234\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(234\).</p></div>
+
+=== 9
+<p>Ciąg geometryczny: \(a_1=k\), \(a_2=k-1\), \(k\gt1\), suma wszystkich wyrazów \(5\). Oblicz \(k\).</p>
+--- rozw
+<div class="rule"><p>\(S=\dfrac{a_1}{1-q}\) dla \(|q|\lt1\).</p></div>
+<h4>Krok 1</h4>
+<p>\(q=\frac{k-1}k\in(0,1)\), więc \(1-q=\frac1k\).</p>
+<h4>Krok 2</h4>
+<p>\(S=k^2=5\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(k=\sqrt5\).</p></div>
+
+=== 10
+<p>Rozwiąż \(2\cos2x\cos5x=\cos7x+\frac12\) w \(\langle0,\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(2\cos a\cos b=\cos(a+b)+\cos(a-b)\).</p></div>
+<h4>Krok 1</h4>
+\[\cos7x+\cos3x=\cos7x+\tfrac12\ \Rightarrow\ \cos3x=\tfrac12\]
+<h4>Krok 2</h4>
+<p>\(3x\in\langle0,3\pi\rangle\): \(3x\in\{\frac\pi3,\frac{5\pi}3,\frac{7\pi}3\}\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac\pi9,\dfrac{5\pi}9,\dfrac{7\pi}9\right\}\).</p></div>
+
+=== 11
+<p>\(f(x)=x^2-(4m+2)x+4m^2+4m-3\). Dla jakich \(m\) ma dwa miejsca zerowe z \(x_1+x_2=|x_1-x_2|\)?</p>
+--- rozw
+<div class="rule"><p><b>Wzory Viète'a</b> i \(|x_1-x_2|=\dfrac{\sqrt\Delta}{|a|}\).</p></div>
+<h4>Krok 1</h4>
+\[\Delta=(4m+2)^2-4(4m^2+4m-3)=16\gt0\]
+<h4>Krok 2</h4>
+<p>\(x_1+x_2=4m+2\), \(|x_1-x_2|=4\), więc \(4m+2=4\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m=\dfrac12\).</p></div>
+
+=== 12
+<p>Udowodnij: \(3x^2+3y^2+3z^2+4xy+4xz+4yz\ge0\).</p>
+--- rozw
+<div class="rule"><p>\((x+y+z)^2=x^2+y^2+z^2+2xy+2xz+2yz\).</p></div>
+<h4>Krok 1</h4>
+\[L=2(x+y+z)^2+x^2+y^2+z^2\ge0\]
+<div class="wynik"><p>Suma kwadratów jest nieujemna. Co kończy dowód.</p></div>
+
+=== 13
+<p>Trzy kostki. \(A\): suma oczek parzysta, \(B\): dokładnie na jednej szóstka. Oblicz \(P(A\mid B)\).</p>
+--- rozw
+<div class="rule"><p>\(P(A\mid B)=\dfrac{|A\cap B|}{|B|}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(|B|=3\cdot5^2=75\).</p>
+<h4>Krok 2</h4>
+<p>Szóstka jest parzysta, więc dwie pozostałe (z \(1\)–\(5\)) muszą mieć parzystą sumę: obie nieparzyste (\(9\)) lub obie parzyste (\(4\)). \(|A\cap B|=3\cdot13=39\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{39}{75}=\dfrac{13}{25}\).</p></div>
+
+=== 14
+<p>Czworokąt wpisany w okrąg: \(|AB|=24\), \(|BC|=20\), \(|CD|=15\), \(|AD|=7\). Oblicz \(|AC|\).</p>
+--- rozw
+<div class="rule"><p>\(\cos D=-\cos B\). <b>Twierdzenie cosinusów.</b></p></div>
+<h4>Krok 1</h4>
+\[976-960\cos B=274+210\cos B\ \Rightarrow\ \cos B=\tfrac35\]
+<h4>Krok 2</h4>
+\[|AC|^2=976-576=400\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(20\).</p></div>
+
+=== 15
+<p>Równoległobok \(ABCD\), \(A=(0,0)\), \(M=(8,1)\) – środek \(BC\), \(N=(10,5)\) – środek \(CD\). Oblicz \(B,C,D\).</p>
+--- rozw
+<div class="rule"><p>W równoległoboku \(\vec{AC}=\vec{AB}+\vec{AD}\).</p></div>
+<h4>Krok 1</h4>
+<p>Niech \(\vec b=\vec{AB}\), \(\vec d=\vec{AD}\). Wtedy \(M=\vec b+\frac12\vec d\), \(N=\frac12\vec b+\vec d\).</p>
+<h4>Krok 2</h4>
+<p>\(\vec b=\frac43\left(M-\frac12N\right)=(4,-2)\), \(\vec d=\frac43\left(N-\frac12M\right)=(8,6)\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(B=(4,-2)\), \(C=(12,4)\), \(D=(8,6)\).</p></div>
+
+=== 16
+<p>Sześcian o krawędzi \(12\), \(X\in AB\), \(Y\in BC\), \(|BX|=|BY|=8\). Przekrój płaszczyzną \(XYH\) to pięciokąt \(HWXYZ\). Oblicz obwód.</p>
+<img src="data/img/probna-nowa-era-2017-16.png" alt="Sześcian z przekrojem pięciokątnym">
+--- rozw
+<div class="rule"><p>Punkty przekroju na krawędziach wyznaczamy z równania płaszczyzny. Odległość w przestrzeni: \(\sqrt{\Delta x^2+\Delta y^2+\Delta z^2}\).</p></div>
+<h4>Krok 1. Współrzędne</h4>
+<p>\(D=(0,0,0)\), \(A=(12,0,0)\), \(C=(0,12,0)\), \(H=(0,0,12)\), \(X=(12,4,0)\), \(Y=(4,12,0)\).</p>
+<h4>Krok 2. Płaszczyzna</h4>
+<p>Zawiera prostą \(x+y=16\) i punkt \(H\): \(x+y+\frac43z=16\).</p>
+<h4>Krok 3. Pozostałe wierzchołki</h4>
+<p>\(W=(12,0,3)\), \(Z=(0,12,3)\).</p>
+<h4>Krok 4. Boki</h4>
+<p>\(HW=15\), \(WX=5\), \(XY=8\sqrt2\), \(YZ=5\), \(ZH=15\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(40+8\sqrt2\).</p></div>
+
+=== 17
+<p>Prostopadłościany: suma krawędzi \(52\), podstawa \(x\) na \(x+3\). Zapisz objętość jako funkcję, podaj dziedzinę i wyznacz największy.</p>
+--- rozw
+<div class="rule"><p>Maksimum: pochodna zmienia znak z plusa na minus.</p></div>
+<h4>Krok 1. Wysokość</h4>
+<p>\(4(x+x+3+h)=52\), więc \(h=10-2x\).</p>
+<h4>Krok 2. Funkcja</h4>
+\[V(x)=x(x+3)(10-2x)=-2x^3+4x^2+30x,\quad x\in(0,5)\]
+<h4>Krok 3</h4>
+\[V'(x)=-6x^2+8x+30=-2(x-3)(3x+5)\]
+<p>Maksimum w \(x=3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> wymiary \(3\times6\times4\), \(V=72\).</p></div>
