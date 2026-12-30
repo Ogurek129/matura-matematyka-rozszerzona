@@ -1,0 +1,145 @@
+=== 1
+<p>Równanie \(\big||x-4|-2\big|=2\) ma dokładnie: A. dwa rozwiązania, B. jedno, C. cztery, D. trzy.</p>
+--- rozw
+<div class="rule"><p>\(|u|=2\iff u=2\) lub \(u=-2\).</p></div>
+<h4>Krok 1</h4>
+<p>\(|x-4|=4\) lub \(|x-4|=0\): \(x\in\{0,8,4\}\).</p>
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 2
+<p>\(\log_425+\log_210\) to: A. \(\log_215\), B. \(\log_250\), C. \(\log_2210\), D. \(\log_2635\).</p>
+--- rozw
+<div class="rule"><p>\(\log_{a^2}b^2=\log_ab\), \(\log x+\log y=\log xy\).</p></div>
+<h4>Krok 1</h4>
+\[\log_25+\log_210=\log_250\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 3
+<p>\(P'=(3,-3)\) jest obrazem \(P=(1,3)\) w jednokładności o środku \(S=(-2,12)\). Skala: A. \(\frac35\), B. \(\frac53\), C. \(2\), D. \(3\).</p>
+--- rozw
+<div class="rule"><p>\(\overrightarrow{SP'}=k\cdot\overrightarrow{SP}\).</p></div>
+<h4>Krok 1</h4>
+\[[5,-15]=k\cdot[3,-9]\ \Rightarrow\ k=\tfrac53\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 4
+<p>\(f(x)=\dfrac x{2x-8}\). \(f'(\sqrt2+4)\) to: A. \(-\frac16\), B. \(\frac{\sqrt2+2}{\sqrt2}\), C. \(-1\), D. \(2\sqrt2\).</p>
+--- rozw
+<div class="rule"><p>\(\left(\frac uv\right)'=\dfrac{u'v-uv'}{v^2}\).</p></div>
+<h4>Krok 1</h4>
+\[f'(x)=\frac{-8}{(2x-8)^2},\qquad f'(\sqrt2+4)=\frac{-8}8=-1\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 5
+<p>Iloraz ciągu geometrycznego jest trzy razy większy od pierwszego wyrazu, suma wszystkich wyrazów to \(\frac14\). Pierwszy wyraz: A. \(\frac37\), B. \(\frac17\), C. \(\frac73\), D. \(7\).</p>
+--- rozw
+<div class="rule"><p>\(S=\dfrac{a_1}{1-q}\), \(|q|\lt1\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{a}{1-3a}=\frac14\ \Rightarrow\ a=\tfrac17\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 6
+<p>\(f(x)=-x^2+bx+c\) ma miejsca zerowe \(-1\) i \(12\). Oblicz największą wartość; zakoduj cyfrę jedności i dwie po przecinku.</p>
+--- rozw
+<div class="rule"><p>Wierzchołek leży w połowie między miejscami zerowymi.</p></div>
+<h4>Krok 1</h4>
+\[f(x)=-(x+1)(x-12),\quad x_w=\tfrac{11}2,\quad f(x_w)=\tfrac{169}4=42{,}25\]
+<div class="wynik"><p><b>Odpowiedź:</b> cyfry \(2,2,5\).</p></div>
+
+=== 7
+<p>Udowodnij, że \(5x^2+y^2-4xy+6x+9\ge0\).</p>
+--- rozw
+<div class="rule"><p>Suma kwadratów jest nieujemna.</p></div>
+<h4>Krok 1</h4>
+\[(4x^2-4xy+y^2)+(x^2+6x+9)=(2x-y)^2+(x+3)^2\ge0\]
+<div class="wynik"><p>Co kończy dowód.</p></div>
+
+=== 8
+<p>\(S\) – środek okręgu wpisanego w trójkąt o kątach \(\alpha,\beta,\gamma\). Proste \(AS\), \(BS\) przecinają \(BC\), \(AC\) w \(D\), \(E\). Wykaż, że jeśli \(\alpha+\beta=2\gamma\), to na \(DCES\) można opisać okrąg.</p>
+<img src="data/img/2017-czerwiec-8.png" alt="Trójkąt z dwusiecznymi przecinającymi się w S">
+--- rozw
+<div class="rule"><p>Na czworokącie można opisać okrąg, gdy przeciwległe kąty sumują się do \(180^\circ\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\alpha+\beta+\gamma=180^\circ\) i \(\alpha+\beta=2\gamma\), więc \(\gamma=60^\circ\).</p>
+<h4>Krok 2</h4>
+\[\angle DSE=\angle ASB=180^\circ-\frac{\alpha+\beta}2=120^\circ\]
+<div class="wynik"><p>\(\angle DSE+\angle DCE=180^\circ\). Co kończy dowód.</p></div>
+
+=== 9
+<p>Ile pięciocyfrowych liczb podzielnych przez \(15\) można utworzyć z cyfr \(0,1,2\)?</p>
+--- rozw
+<div class="rule"><p>Podzielność przez \(15\) to przez \(5\) i przez \(3\).</p></div>
+<h4>Krok 1</h4>
+<p>Ostatnia cyfra \(0\) (piątki nie ma). Pierwsza \(1\) lub \(2\).</p>
+<h4>Krok 2</h4>
+<p>Po wyborze pierwszej, drugiej i trzeciej cyfry dokładnie jedna czwarta daje sumę podzielną przez \(3\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(2\cdot3\cdot3=18\).</p></div>
+
+=== 10
+<p>\((a_n)\) arytmetyczny o wyrazach całkowitych, \((b_n)\) geometryczny. \(a_1\) jest ilorazem \((b_n)\), \(b_1\) różnicą \((a_n)\), \(S_8=124\), \(b_1+b_2=18\). Wyznacz ciągi.</p>
+--- rozw
+<div class="rule"><p>\(S_8=8a_1+28r\), \(b_2=b_1q\).</p></div>
+<h4>Krok 1</h4>
+\[2a_1+7r=31,\qquad r(1+a_1)=18\]
+<h4>Krok 2</h4>
+\[7r^2-33r+36=0\ \Rightarrow\ r=3\ \text{lub}\ \tfrac{12}7\]
+<h4>Krok 3</h4>
+<p>Wyrazy całkowite: \(r=3\), \(a_1=5\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(a_n=3n+2\), \(b_n=3\cdot5^{n-1}\).</p></div>
+
+=== 11
+<p>Rozwiąż \(3\sin\left(x-\frac\pi4\right)+\cos\left(x+\frac\pi4\right)=1\) w \(\langle0,2\pi\rangle\).</p>
+--- rozw
+<div class="rule"><p>\(\cos\left(\frac\pi2-t\right)=\sin t\).</p></div>
+<h4>Krok 1</h4>
+<p>\(\cos\left(x+\frac\pi4\right)=\sin\left(\frac\pi4-x\right)=-\sin\left(x-\frac\pi4\right)\).</p>
+<h4>Krok 2</h4>
+\[\sin\left(x-\tfrac\pi4\right)=\tfrac12\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{\dfrac{5\pi}{12},\dfrac{13\pi}{12}\right\}\).</p></div>
+
+=== 12
+<p>Prosta przez \(P=(8,2)\) tworzy z dodatnimi półosiami trójkąt o polu \(36\). Wyznacz prostą.</p>
+--- rozw
+<div class="rule"><p>Postać odcinkowa: \(\dfrac xa+\dfrac yb=1\).</p></div>
+<h4>Krok 1</h4>
+\[ab=72,\qquad\frac8a+\frac2b=1\ \Rightarrow\ 2a+8b=72\]
+<h4>Krok 2</h4>
+<p>\(b^2-9b+18=0\): \(b=3,a=24\) lub \(b=6,a=12\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(y=-\dfrac18x+3\) lub \(y=-\dfrac12x+6\).</p></div>
+
+=== 13
+<p>Dla jakich \(m\) równanie \(x^2-3mx+2m^2+1=0\) ma dwa różne rozwiązania mniejsze od \(3\)?</p>
+--- rozw
+<div class="rule"><p>Oba pierwiastki mniejsze od \(k\): \(\Delta\gt0\), \(f(k)\gt0\), wierzchołek \(\lt k\).</p></div>
+<h4>Krok 1</h4>
+\[\Delta=m^2-4\gt0\ \Rightarrow\ |m|\gt2\]
+<h4>Krok 2</h4>
+\[f(3)=2m^2-9m+10=(2m-5)(m-2)\gt0\]
+<h4>Krok 3</h4>
+<p>\(\frac{3m}2\lt3\Rightarrow m\lt2\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(-\infty,-2)\).</p></div>
+
+=== 14
+<p>Trapez równoramienny o ramieniu \(6\) wpisany w okrąg, podstawa \(AB=12\) jest średnicą. Przekątne przecinają się w \(P\). Oblicz pole koła wpisanego w \(ABP\).</p>
+--- rozw
+<div class="rule"><p>\(r=\dfrac{P_\triangle}{p}\), \(p\) – połowa obwodu.</p></div>
+<h4>Krok 1. Kąty</h4>
+<p>Promień \(6\) równa się ramieniu, więc łuki \(AD\), \(DC\), \(CB\) mają po \(60^\circ\). \(\angle PAB=\angle PBA=30^\circ\).</p>
+<h4>Krok 2. Trójkąt ABP</h4>
+<p>Wysokość \(6\operatorname{tg}30^\circ=2\sqrt3\), ramiona \(4\sqrt3\), pole \(12\sqrt3\).</p>
+<h4>Krok 3. Promień</h4>
+\[r=\frac{12\sqrt3}{6+4\sqrt3}=12-6\sqrt3\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\pi r^2=36\pi(7-4\sqrt3)\).</p></div>
+
+=== 15
+<p>Prostopadłościany o objętości \(8\), dwie krawędzie z jednego wierzchołka w stosunku \(1:2\), suma krawędzi mniejsza od \(28\). Wyznacz pole jako funkcję krawędzi, dziedzinę i wymiary o najmniejszym polu.</p>
+--- rozw
+<div class="rule"><p>Minimum: pochodna zmienia znak z minusa na plus.</p></div>
+<h4>Krok 1</h4>
+<p>Krawędzie \(x\), \(2x\), \(h=\frac4{x^2}\).</p>
+\[P(x)=4x^2+\frac{24}x\]
+<h4>Krok 2. Dziedzina</h4>
+\[4\left(3x+\tfrac4{x^2}\right)\lt28\iff(x-1)(x-2)(3x+2)\lt0\ \Rightarrow\ x\in(1,2)\]
+<h4>Krok 3</h4>
+\[P'(x)=8x-\frac{24}{x^2}=0\ \Rightarrow\ x=\sqrt[3]3\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\sqrt[3]3\times2\sqrt[3]3\times\dfrac{4\sqrt[3]3}3\).</p></div>
