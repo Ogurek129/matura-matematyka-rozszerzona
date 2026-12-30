@@ -35,6 +35,27 @@ for (const s of SZABLONY) {
 }
 for (const s of SPRAWDZIANY) for (const x of s.zadania) assert(nawiasyOk(x.tresc + x.rozw), `${s.id} zad. ${x.nr}: nawiasy`);
 
+const { TEORIA } = require("../teoria.js");
+assert.strictEqual(Object.keys(TEORIA).length, 10);
+for (const [d, t] of Object.entries(TEORIA)) assert(nawiasyOk(t) && !/undefined/.test(t), `teoria: ${d}`);
+
+const { scal, synchronizuj, PLIK_GISTA } = require("../synchro.js");
+assert.deepStrictEqual(scal({ a: { umiem: true, t: 5 }, b: { nie: true, t: 1 } }, { a: { umiem: false, t: 3 }, b: { nie: false, t: 9 } }), { a: { umiem: true, t: 5 }, b: { nie: false, t: 9 } });
+(async () => {
+  let gist = null;
+  const udawany = async (url, o) => {
+    const json = o.method
+      ? (gist = JSON.parse(o.body).files[PLIK_GISTA].content, {})
+      : url.includes("per_page") ? (gist ? [{ id: "1", files: { [PLIK_GISTA]: {} } }] : []) : { files: { [PLIK_GISTA]: { content: gist } } };
+    return { ok: true, json: async () => json };
+  };
+  await synchronizuj("x", { a: { umiem: true, t: 1 } }, udawany); // pierwsze urządzenie tworzy gist
+  const drugie = await synchronizuj("x", { b: { nie: true, t: 2 } }, udawany);
+  assert.deepStrictEqual(Object.keys(drugie).sort(), ["a", "b"]);
+  assert.deepStrictEqual(JSON.parse(gist), drugie);
+  console.log("synchro OK");
+})().catch((e) => { console.error(e); process.exit(1); });
+
 const data = path.join(__dirname, "..", "data");
 // pliki mają postać DANE["nazwa"]={...};
 const czytajJs = (plik) => JSON.parse(fs.readFileSync(plik, "utf8").replace(/^DANE\[[^\]]+\]=/, "").replace(/;\s*$/, ""));

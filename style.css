@@ -123,9 +123,16 @@ summary:hover { transform: translateY(-2px); filter: brightness(1.08); }
 .kafel.priorytet { border: 2px solid #e5354b; }
 .losuj { font: inherit; font-weight: 650; color: #fff; border: 0; cursor: pointer; border-radius: 99px; padding: 9px 20px; background: linear-gradient(120deg, var(--akcent), var(--akcent2)); }
 .losuj:active { transform: scale(.96); }
+a.motyw { text-decoration: none; text-align: center; color: inherit; }
+.teoria { max-width: 820px; --h: 250; }
+.teoria h2 { margin: 1.4em 0 .5em; border-bottom: 3px solid hsl(var(--h) 75% 60%); padding-bottom: 4px; }
+.przyklad, .metoda { border-radius: 14px; padding: 2px 16px; margin: 14px 0; border: 1px solid var(--linia); background: var(--pelna); }
+.metoda { border-color: #e8930c66; background: #e8930c12; }
+.teoria-link { display: inline-block; font-weight: 650; text-decoration: none; border: 1.5px solid var(--akcent); border-radius: 99px; padding: 9px 18px; margin: 6px 0; }
 .wstecz { display: inline-block; margin-bottom: 10px; text-decoration: none; font-weight: 600; }
 .pusto, .ladowanie { color: var(--szary); padding: 30px 0; }
 mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
+.teoria mjx-container:not([display]) { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; }
 .konfetti { position: fixed; width: 8px; height: 12px; border-radius: 2px; pointer-events: none; z-index: 20; }
 
 /* telefon */
@@ -134,7 +141,7 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: 6
   .menu { position: fixed; z-index: 10; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); grid-template-columns: repeat(5, 1fr); background: var(--pelna); border: 1px solid var(--linia); border-radius: 20px; padding: 6px; box-shadow: 0 12px 40px -8px #0006; }
   .menu a { flex-direction: column; gap: 2px; padding: 7px 1px; font-size: .66rem; min-width: 0; }
   .menu a:hover { transform: none; }
-  .opcje { grid-template-columns: 1fr auto; align-items: end; gap: 10px; }
+  .opcje { grid-template-columns: 1fr auto auto; align-items: end; gap: 10px; }
   .przelacznik { grid-column: 1 / -1; grid-row: 2; }
   .motyw span, .postep-calosc { display: none; }
   .motyw { padding: 9px 13px; }

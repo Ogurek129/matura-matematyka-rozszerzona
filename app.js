@@ -82,10 +82,11 @@ function przyciski(k, artykul) {
   };
   for (const b of lista) b.addEventListener("click", () => {
     const pole = b.dataset.pole;
-    postep[k] = przelacz(postep[k], pole);
+    postep[k] = { ...przelacz(postep[k], pole), t: Date.now() };
     pokaz();
     zapisz("postep", postep);
     odswiezPostep();
+    zaplanujSynchro();
     if (pole === "umiem" && postep[k].umiem) {
       const r = b.getBoundingClientRect();
       konfetti(r.x + r.width / 2, r.y);
@@ -278,6 +279,85 @@ function stronaGeneratora() {
   ];
 }
 
+// Synchronizacja między urządzeniami (synchro.js).
+let token = czytaj("token", "");
+let stanSynchro = token ? "Jeszcze nie zsynchronizowano." : "Wyłączona: wklej token.";
+let czekaSynchro;
+let kolejkaSynchro = Promise.resolve();
+
+function pokazStan(tekst) {
+  stanSynchro = tekst;
+  for (const e of document.querySelectorAll(".stan-synchro")) e.textContent = tekst;
+}
+
+// jedna synchronizacja naraz, żeby dwie nie nadpisały sobie gista
+function synchroTeraz(przerysuj) {
+  return (kolejkaSynchro = kolejkaSynchro.then(async () => {
+    if (!token) return;
+    pokazStan("Synchronizuję…");
+    try {
+      const razem = await synchronizuj(token, postep);
+      const inne = JSON.stringify(razem) !== JSON.stringify(postep);
+      postep = scal(razem, postep); // kliknięcia z czasu synchronizacji nie giną
+      zapisz("postep", postep);
+      pokazStan(`Zsynchronizowano ${new Date().toLocaleTimeString("pl")}.`);
+      if (inne && przerysuj) odswiez();
+    } catch (e) {
+      pokazStan(`Błąd synchronizacji: ${e.message}`);
+    }
+  }));
+}
+
+function zaplanujSynchro() {
+  clearTimeout(czekaSynchro);
+  czekaSynchro = setTimeout(() => synchroTeraz(false), 1500);
+}
+
+function stronaSynchro() {
+  const pole = el("input", { type: "password", class: "szukaj", placeholder: "Wklej token z GitHuba", "aria-label": "Token GitHub", autocomplete: "off" });
+  const wlacz = () => {
+    token = pole.value.trim();
+    if (!token) return;
+    zapisz("token", token);
+    pole.value = "";
+    synchroTeraz(true);
+  };
+  const wylacz = () => {
+    token = "";
+    zapisz("token", "");
+    pokazStan("Wyłączona: token usunięty z tej przeglądarki.");
+  };
+  return [
+    el("h1", {}, "Synchronizacja"),
+    el("p", { class: "podtytul" }, "Oceny zapisują się w prywatnym giście na Twoim koncie GitHub i łączą się między urządzeniami. Na każdym urządzeniu wklejasz token raz."),
+    el("ol", {},
+      el("li", {}, "Otwórz ", el("a", { href: "https://github.com/settings/personal-access-tokens/new", target: "_blank", rel: "noopener" }, "GitHub: nowy token (fine-grained)"), "."),
+      el("li", {}, "Nazwa dowolna, np. matura. Ustaw datę ważności."),
+      el("li", {}, "W „Account permissions” ustaw „Gists” na „Read and write”. Nic więcej nie zaznaczaj."),
+      el("li", {}, "Kliknij „Generate token”, skopiuj i wklej poniżej.")),
+    el("div", { class: "pasek-narzedzi" }, pole, el("button", { type: "button", class: "losuj", onclick: wlacz }, "Włącz")),
+    el("p", { class: "stan-synchro", role: "status" }, stanSynchro),
+    el("div", { class: "pasek-narzedzi" },
+      el("button", { type: "button", class: "motyw", onclick: () => synchroTeraz(true) }, "Synchronizuj teraz"),
+      el("button", { type: "button", class: "motyw", onclick: wylacz }, "Wyłącz na tym urządzeniu")),
+    el("p", { class: "brak" }, "Token daje dostęp do Twoich gistów. Nie wklejaj go na cudzym komputerze i nikomu go nie wysyłaj."),
+  ];
+}
+
+function stronaTeorii(dzial) {
+  const tresc = el("div", { class: "teoria rozwiazanie", style: `--h:${ODCIENIE[dzial]}` });
+  tresc.innerHTML = TEORIA[dzial];
+  const cwicz = () => { zapisz("losujDzial", dzial); location.hash = "#/generator"; };
+  return [
+    wstecz(adres("dzial", dzial), dzial),
+    el("h1", {}, `Teoria: ${dzial}`),
+    tresc,
+    el("div", { class: "pasek-narzedzi" },
+      el("button", { type: "button", class: "losuj", onclick: cwicz }, "Poćwicz na generatorze"),
+      el("a", { class: "teoria-link", href: adres("dzial", dzial) }, "Zadania z arkuszy")),
+  ];
+}
+
 const OPIS_PROCENTOW = "Procent mówi, w ilu arkuszach z wybranego zakresu było takie zadanie. To statystyka z przeszłości, nie gwarancja.";
 const wstecz = (href, tekst) => el("a", { class: "wstecz", href }, `← ${tekst}`);
 
@@ -294,7 +374,7 @@ async function zbuduj(strona, param) {
   if (strona === "dzial") {
     const typy = statystyki(lista, "typ").filter((s) => s.dzial === param);
     const s = statystyki(lista, "dzial").find((x) => x.nazwa === param);
-    return [wstecz("#/dzialy", "Działy"), el("h1", {}, param), el("h2", {}, "Typy zadań"), siatkaStat(typy, "typy"),
+    return [wstecz("#/dzialy", "Działy"), el("h1", {}, param), TEORIA[param] ? el("a", { class: "teoria-link", href: adres("teoria", param) }, "Naucz się: teoria i sprytne metody") : null, el("h2", {}, "Typy zadań"), siatkaStat(typy, "typy"),
       el("h2", {}, `Wszystkie zadania (${s ? s.zadania.length : 0})`), await listaZadan(s ? s.zadania : [])];
   }
   if (strona === "pewniaczki") {
@@ -314,6 +394,8 @@ async function zbuduj(strona, param) {
     return [wstecz("#/sprawdziany", "Sprawdziany"), el("h1", {}, s.nazwa), await listaZadan(s.zadania.map((z) => ({ a: s, z })), false)];
   }
   if (strona === "generator") return stronaGeneratora();
+  if (strona === "teoria" && TEORIA[param]) return stronaTeorii(param);
+  if (strona === "synchro") return stronaSynchro();
   return stronaArkuszy(lista);
 }
 
@@ -321,7 +403,7 @@ let numerRysowania = 0;
 async function rysuj(zPrzejsciem) {
   const numer = ++numerRysowania;
   const [, strona = "arkusze", param] = location.hash.split("/").map(decodeURIComponent);
-  const zakladka = { arkusz: "arkusze", dzial: "dzialy", typ: "pewniaczki", sprawdzian: "sprawdziany" }[strona] || strona;
+  const zakladka = { arkusz: "arkusze", dzial: "dzialy", typ: "pewniaczki", sprawdzian: "sprawdziany", teoria: "dzialy" }[strona] || strona;
   for (const a of document.querySelectorAll(".menu a")) a.toggleAttribute("aria-current", false);
   document.querySelector(`.menu a[data-strona="${zakladka}"]`)?.setAttribute("aria-current", "page");
 
@@ -358,7 +440,8 @@ window.addEventListener("hashchange", () => odswiez(true));
 
 if (DANE.index) {
   arkusze = DANE.index;
-  odswiez();
+  odswiez().then(() => synchroTeraz(true));
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) synchroTeraz(true); });
 } else {
   widok.textContent = "Błąd wczytywania: brak pliku data/index.js.";
 }
