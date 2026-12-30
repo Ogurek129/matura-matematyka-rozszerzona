@@ -33,14 +33,18 @@ const ODCIENIE = {
   "Kombinatoryka i prawdopodobieństwo": 315, "Analiza: granice i pochodne": 280,
 };
 
-async function pobierzSzczegoly(id) {
-  if (!szczegoly.has(id)) {
-    const r = await fetch(`data/${id}.json`);
-    // 404 = ten arkusz nie ma jeszcze rozwiązań
-    if (!r.ok && r.status !== 404) throw new Error(`data/${id}.json: ${r.status}`);
-    szczegoly.set(id, r.ok ? await r.json() : {});
+function wczytajSkrypt(src) {
+  return new Promise((ok, blad) => {
+    document.head.append(el("script", { src, onload: ok, onerror: () => blad(new Error(`nie wczytał się plik ${src}`)) }));
+  });
+}
+
+async function pobierzSzczegoly(a) {
+  if (!a.rozwiazane) return {}; // ten arkusz nie ma jeszcze rozwiązań
+  if (!szczegoly.has(a.id)) {
+    szczegoly.set(a.id, wczytajSkrypt(`data/${a.id}.js`).then(() => DANE[a.id]).catch((e) => { szczegoly.delete(a.id); throw e; }));
   }
-  return szczegoly.get(id);
+  return szczegoly.get(a.id);
 }
 
 function odswiezPostep() {
@@ -84,7 +88,7 @@ function przycisk(k, pole, tekst) {
 }
 
 async function karta(a, z) {
-  const s = (await pobierzSzczegoly(a.id))[z.nr] || {};
+  const s = (await pobierzSzczegoly(a))[z.nr] || {};
   const k = klucz(a, z);
   const tresc = el("div", { class: "tresc" });
   tresc.innerHTML = s.tresc || "<p><i>Treść zadania jest w arkuszu PDF (link niżej).</i></p>";
@@ -264,7 +268,9 @@ document.getElementById("motyw").addEventListener("click", () => {
 });
 window.addEventListener("hashchange", () => odswiez(true));
 
-fetch("data/index.json")
-  .then((r) => { if (!r.ok) throw new Error(`data/index.json: ${r.status}`); return r.json(); })
-  .then((d) => { arkusze = d; odswiez(); })
-  .catch((e) => { widok.textContent = `Błąd wczytywania: ${e.message}`; });
+if (DANE.index) {
+  arkusze = DANE.index;
+  odswiez();
+} else {
+  widok.textContent = "Błąd wczytywania: brak pliku data/index.js.";
+}

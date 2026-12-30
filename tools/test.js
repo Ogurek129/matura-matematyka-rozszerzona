@@ -18,8 +18,10 @@ assert.deepStrictEqual(statystyki(zPunktami, "dzial").map((s) => s.udzial).sort(
 assert.deepStrictEqual(statystyki(probka, "dzial").map((s) => [s.nazwa, s.procent, s.zadania.length]), [["Ciągi", 50, 2], ["Funkcje", 50, 1]]);
 
 const data = path.join(__dirname, "..", "data");
-if (fs.existsSync(path.join(data, "index.json"))) {
-  const index = JSON.parse(fs.readFileSync(path.join(data, "index.json"), "utf8"));
+// pliki mają postać DANE["nazwa"]={...};
+const czytajJs = (plik) => JSON.parse(fs.readFileSync(plik, "utf8").replace(/^DANE\[[^\]]+\]=/, "").replace(/;\s*$/, ""));
+if (fs.existsSync(path.join(data, "index.js"))) {
+  const index = czytajJs(path.join(data, "index.js"));
   const ids = new Set();
   for (const a of index) {
     assert(!ids.has(a.id), `powtórzone id ${a.id}`);
@@ -29,8 +31,8 @@ if (fs.existsSync(path.join(data, "index.json"))) {
     const nry = new Set(a.zadania.map((x) => x.nr));
     assert.strictEqual(nry.size, a.zadania.length, `${a.id}: powtórzone numery zadań`);
     for (const x of a.zadania) assert(x.dzial && x.typ, `${a.id} zad. ${x.nr}: brak działu lub typu`);
-    const plik = path.join(data, `${a.id}.json`);
-    const s = fs.existsSync(plik) ? JSON.parse(fs.readFileSync(plik, "utf8")) : {};
+    const plik = path.join(data, `${a.id}.js`);
+    const s = fs.existsSync(plik) ? czytajJs(plik) : {};
     for (const [nr, v] of Object.entries(s)) {
       assert(nry.has(nr), `${a.id}: rozwiązanie do nieznanego zadania ${nr}`);
       assert(v.tresc && v.rozw, `${a.id} zad. ${nr}: brak treści lub rozwiązania`);

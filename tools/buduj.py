@@ -1,7 +1,7 @@
-"""Buduje data/index.json z indeksu PDF-ów, numerów zadań i klasyfikacji.
+"""Buduje data/index.js z indeksu PDF-ów, numerów zadań i klasyfikacji.
 
 Użycie: python -I tools/buduj.py <katalog_z_pdf>   (potrzebny pdftotext)
-Treści i rozwiązania leżą w data/<id>.json i są tu tylko liczone.
+Treści i rozwiązania leżą w data/<id>.js i są tu tylko liczone.
 """
 import json, os, re, subprocess, sys
 
@@ -93,6 +93,14 @@ def rozwiazania(ident):
     return wynik
 
 
+def zapisz_js(nazwa, dane):
+    """Dane jako skrypt, nie JSON: fetch nie działa, gdy index.html jest otwarty z dysku."""
+    with open(os.path.join(DATA, nazwa + ".js"), "w", encoding="utf-8") as f:
+        f.write(f"DANE[{json.dumps(nazwa)}]=")
+        json.dump(dane, f, ensure_ascii=False, separators=(",", ":"))
+        f.write(";\n")
+
+
 def main(katalog):
     ix = json.load(open(os.path.join(katalog, "indeks.json"), encoding="utf-8"))
     kody = {}
@@ -111,8 +119,7 @@ def main(katalog):
         rozw = rozwiazania(ident)
         if rozw:
             os.makedirs(DATA, exist_ok=True)
-            with open(os.path.join(DATA, ident + ".json"), "w", encoding="utf-8") as f:
-                json.dump(rozw, f, ensure_ascii=False, separators=(",", ":"))
+            zapisz_js(ident, rozw)
         wynik.append({
             "id": ident, "rok": rok, "nazwa": nazwa, "formula": formula,
             "pdf": [{"nazwa": "Arkusz PDF" if j == 0 else "Odpowiedzi PDF", "url": p["url"]} for j, p in enumerate(pliki)],
@@ -122,8 +129,7 @@ def main(katalog):
     if bledy:
         sys.exit("\n".join(bledy))
     os.makedirs(DATA, exist_ok=True)
-    with open(os.path.join(DATA, "index.json"), "w", encoding="utf-8") as f:
-        json.dump(wynik, f, ensure_ascii=False, separators=(",", ":"))
+    zapisz_js("index", wynik)
 
 
 if __name__ == "__main__":
