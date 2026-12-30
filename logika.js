@@ -22,8 +22,10 @@ function statystyki(arkusze, pole) {
       s.zadania.push({ a, z });
     }
   }
+  const punkty = (lista) => lista.reduce((n, z) => n + (z.pkt || 0), 0);
+  const wszystkie = punkty(policzone.flatMap((a) => a.zadania));
   return [...mapa.values()]
-    .map((s) => ({ ...s, procent: Math.round((100 * s.arkusze.size) / policzone.length), ile: s.arkusze.size, z: policzone.length }))
+    .map((s) => ({ ...s, udzial: wszystkie ? Math.round((100 * punkty(s.zadania.map((p) => p.z))) / wszystkie) : 0, procent: Math.round((100 * s.arkusze.size) / policzone.length), ile: s.arkusze.size, z: policzone.length }))
     .sort((x, y) => y.procent - x.procent || y.zadania.length - x.zadania.length || x.nazwa.localeCompare(y.nazwa, "pl"));
 }
 

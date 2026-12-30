@@ -2,32 +2,49 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6d5efc">
 <title>Matura z matematyki rozszerzonej</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236d5efc'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='white' font-family='serif'%3E%E2%88%AB%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<script>window.MathJax = { svg: { fontCache: "global" } };</script>
+<script>
+  try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem("motyw")) || ""; } catch {}
+  window.MathJax = { svg: { fontCache: "global" } };
+</script>
 <script src="vendor/tex-svg.js" defer></script>
 <script src="logika.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
-<header>
-  <nav>
-    <a href="#/arkusze">Arkusze</a>
-    <a href="#/dzialy">Działy</a>
-    <a href="#/pewniaczki">Pewniaczki</a>
+<div class="tlo" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<aside class="panel">
+  <a class="logo" href="#/arkusze"><span class="znak">∫</span><span>Matura <b>rozszerzona</b></span></a>
+
+  <nav class="menu" aria-label="Główne">
+    <a href="#/arkusze" data-strona="arkusze"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg><span>Arkusze</span></a>
+    <a href="#/dzialy" data-strona="dzialy"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span>Działy</span></a>
+    <a href="#/pewniaczki" data-strona="pewniaczki"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg><span>Pewniaczki</span></a>
   </nav>
+
   <div class="opcje">
-    <label>Zakres
+    <label class="pole"><span>Zakres</span>
       <select id="filtr">
         <option value="2023">Obecna formuła (od 2023)</option>
         <option value="2015">Od 2015</option>
         <option value="all">Wszystkie (od 2005)</option>
       </select>
     </label>
-    <label><input type="checkbox" id="ukryj"> Ukryj te, które umiem</label>
+    <label class="przelacznik"><input type="checkbox" id="ukryj"><i></i><span>Ukryj te, które umiem</span></label>
+    <button type="button" id="motyw" class="motyw" aria-label="Zmień motyw jasny lub ciemny">◐ <span>Motyw</span></button>
   </div>
-</header>
-<main id="widok">Wczytywanie…</main>
+
+  <div class="postep-calosc">
+    <div class="pierscien" id="pierscien"><b id="procent-calosc">0%</b></div>
+    <p><strong id="ile-umiem">0</strong> umiem<br><strong id="ile-zrobione">0</strong> zrobione</p>
+  </div>
+</aside>
+
+<main id="widok" aria-live="polite"><div class="ladowanie">Wczytywanie…</div></main>
 </body>
 </html>

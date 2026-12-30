@@ -1,6 +1,7 @@
 const widok = document.getElementById("widok");
 const wyborFiltra = document.getElementById("filtr");
 const ukryjUmiem = document.getElementById("ukryj");
+const bezRuchu = matchMedia("(prefers-reduced-motion: reduce)");
 
 function czytaj(klucz, domyslnie) {
   try { return JSON.parse(localStorage.getItem(klucz)) ?? domyslnie; } catch { return domyslnie; }
@@ -20,7 +21,17 @@ const el = (tag, atrybuty = {}, ...dzieci) => {
   return e;
 };
 const klucz = (a, z) => `${a.id}#${z.nr}`;
-const link = (href, tekst, klasa) => el("a", { href, class: klasa || "" }, tekst);
+const adres = (strona, nazwa) => `#/${strona}/${encodeURIComponent(nazwa)}`;
+const pdfy = (a) => el("p", { class: "pdfy" }, ...a.pdf.map((p) => el("a", { href: p.url, target: "_blank", rel: "noopener" }, p.nazwa)));
+const tor = (procent) => el("div", { class: "tor" }, el("i", { style: `--w:${procent}%` }));
+const ile = (pary, pole) => pary.filter(({ a, z }) => postep[klucz(a, z)]?.[pole]).length;
+
+// Każdy dział ma swój kolor (odcień HSL).
+const ODCIENIE = {
+  "Liczby, wyrażenia, logarytmy": 250, "Równania i nierówności": 210, "Funkcje": 185, "Ciągi": 150,
+  "Trygonometria": 95, "Planimetria": 38, "Geometria analityczna": 18, "Stereometria": 350,
+  "Kombinatoryka i prawdopodobieństwo": 315, "Analiza: granice i pochodne": 280,
+};
 
 async function pobierzSzczegoly(id) {
   if (!szczegoly.has(id)) {
@@ -32,6 +43,30 @@ async function pobierzSzczegoly(id) {
   return szczegoly.get(id);
 }
 
+function odswiezPostep() {
+  const pary = filtruj(arkusze, wyborFiltra.value).flatMap((a) => a.zadania.map((z) => ({ a, z })));
+  const umiem = ile(pary, "umiem");
+  const procent = pary.length ? (100 * umiem) / pary.length : 0;
+  document.getElementById("pierscien").style.setProperty("--p", umiem ? Math.max(1, procent) : 0);
+  document.getElementById("procent-calosc").textContent = umiem && procent < 1 ? "<1%" : `${Math.round(procent)}%`;
+  document.getElementById("ile-umiem").textContent = umiem;
+  document.getElementById("ile-zrobione").textContent = ile(pary, "zrobione");
+}
+
+function konfetti(x, y) {
+  if (bezRuchu.matches) return;
+  for (let i = 0; i < 24; i++) {
+    const k = el("i", { class: "konfetti", style: `left:${x}px;top:${y}px;background:hsl(${i * 47} 85% 60%)` });
+    document.body.append(k);
+    const kat = (Math.PI * 2 * i) / 24;
+    const moc = 60 + Math.random() * 80;
+    k.animate(
+      [{ transform: "none", opacity: 1 }, { transform: `translate(${Math.cos(kat) * moc}px, ${Math.sin(kat) * moc + 90}px) rotate(${Math.random() * 720}deg)`, opacity: 0 }],
+      { duration: 800 + Math.random() * 400, easing: "cubic-bezier(.15,.7,.3,1)" },
+    ).onfinish = () => k.remove();
+  }
+}
+
 function przycisk(k, pole, tekst) {
   const b = el("button", { type: "button", "aria-pressed": String(!!postep[k]?.[pole]) }, tekst);
   b.addEventListener("click", () => {
@@ -39,6 +74,11 @@ function przycisk(k, pole, tekst) {
     postep[k] = stan;
     b.setAttribute("aria-pressed", String(stan[pole]));
     zapisz("postep", postep);
+    odswiezPostep();
+    if (pole === "umiem" && stan.umiem) {
+      const r = b.getBoundingClientRect();
+      konfetti(r.x + r.width / 2, r.y);
+    }
   });
   return b;
 }
@@ -50,103 +90,179 @@ async function karta(a, z) {
   tresc.innerHTML = s.tresc || "<p><i>Treść zadania jest w arkuszu PDF (link niżej).</i></p>";
   let rozw;
   if (s.rozw) {
-    const srodek = el("div");
+    const srodek = el("div", { class: "rozwiazanie" });
     srodek.innerHTML = s.rozw;
-    rozw = el("details", {}, el("summary", {}, "Pokaż rozwiązanie krok po kroku"), srodek);
+    rozw = el("details", {}, el("summary", {}, "Rozwiązanie krok po kroku"), srodek);
   } else {
     rozw = el("p", { class: "brak" }, "Rozwiązanie jeszcze nie jest dodane.");
   }
-  return el("article", { class: "zadanie" },
-    el("h3", {}, `Zadanie ${z.nr}`, z.pkt ? ` (${z.pkt} pkt)` : ""),
-    el("p", { class: "meta" }, link(`#/arkusz/${a.id}`, a.nazwa), ` · ${z.dzial} · ${z.typ}`),
+  return el("article", { class: "zadanie", style: `--h:${ODCIENIE[z.dzial]}` },
+    el("header", {}, el("h3", {}, `Zadanie ${z.nr}`), z.pkt ? el("span", { class: "tag" }, `${z.pkt} pkt`) : null, s.rozw ? el("span", { class: "tag ok" }, "z rozwiązaniem") : null),
+    el("p", { class: "meta" }, el("a", { href: `#/arkusz/${a.id}` }, a.nazwa), ` · ${z.dzial} · ${z.typ}`),
     z.poza ? el("p", { class: "poza" }, "Poza obecnymi wymaganiami maturalnymi.") : null,
     tresc,
-    el("p", { class: "pdfy" }, ...a.pdf.map((p) => el("a", { href: p.url, target: "_blank", rel: "noopener" }, p.nazwa))),
+    pdfy(a),
     rozw,
-    el("div", { class: "postep" }, przycisk(k, "zrobione", "Zrobione"), przycisk(k, "umiem", "Umiem")),
+    el("div", { class: "przyciski" }, przycisk(k, "zrobione", "Zrobione"), przycisk(k, "umiem", "Umiem")),
   );
 }
 
-async function listaZadan(tytul, pary) {
+async function listaZadan(pary) {
   const widoczne = ukryjUmiem.checked ? pary.filter(({ a, z }) => !postep[klucz(a, z)]?.umiem) : pary;
-  const karty = await Promise.all(widoczne.map(({ a, z }) => karta(a, z)));
-  return [el("h2", {}, tytul), el("p", {}, `Zadań: ${widoczne.length}`), ...karty];
+  // najpierw arkusze z rozwiązaniami, w obu grupach od najnowszych
+  const posortowane = [...widoczne].sort((x, y) => (y.a.rozwiazane > 0) - (x.a.rozwiazane > 0) || y.a.rok - x.a.rok);
+  const karty = await Promise.all(posortowane.map(({ a, z }) => karta(a, z)));
+  return karty.length ? el("div", { class: "zadania" }, ...karty) : el("p", { class: "pusto" }, "Nic tu nie zostało. Wszystko umiesz albo zakres jest pusty.");
 }
 
-function wierszStat(s, href) {
-  const umiem = s.zadania.filter(({ a, z }) => postep[klucz(a, z)]?.umiem).length;
-  const zrobione = s.zadania.filter(({ a, z }) => postep[klucz(a, z)]?.zrobione).length;
-  return el("li", {},
-    el("a", { href, class: "wiersz" },
-      el("span", { class: "nazwa" }, s.nazwa),
-      el("strong", {}, `${s.procent}%`),
-      el("progress", { max: "100", value: String(s.procent) }),
-      el("small", {}, `w ${s.ile} z ${s.z} arkuszy · zadań ${s.zadania.length} · zrobione ${zrobione} · umiem ${umiem}`),
-    ),
+function kafel({ href, h, i, klasa = "" }, ...dzieci) {
+  const a = el("a", { href, class: `kafel ${klasa}`, style: `--h:${h}` }, ...dzieci);
+  a.addEventListener("pointermove", (e) => {
+    const r = a.getBoundingClientRect();
+    a.style.setProperty("--x", `${e.clientX - r.x}px`);
+    a.style.setProperty("--y", `${e.clientY - r.y}px`);
+  });
+  return el("li", { class: "wejscie", style: `--i:${Math.min(i, 20)}` }, a);
+}
+
+function kafelStat(s, strona, i) {
+  return kafel({ href: adres(strona === "dzialy" ? "dzial" : "typ", s.nazwa), h: ODCIENIE[s.dzial], i },
+    el("div", { class: "wiersz-gora" }, el("span", { class: "duzy" }, `${s.procent}%`), strona === "typy" && s.procent >= 70 ? el("span", { class: "tag hit" }, "pewniak") : null),
+    el("span", { class: "nazwa" }, s.nazwa),
+    el("small", {}, `w ${s.ile} z ${s.z} arkuszy · zadań: ${s.zadania.length}`),
+    el("small", {}, `około ${s.udzial}% punktów arkusza`),
+    el("small", {}, `umiem ${ile(s.zadania, "umiem")} · zrobione ${ile(s.zadania, "zrobione")}`),
+    tor(s.procent),
   );
 }
 
-function listaArkuszy(lista) {
-  const lata = [...new Set(lista.map((a) => a.rok))].sort((x, y) => y - x);
+const siatkaStat = (lista, strona) => el("ul", { class: "siatka" }, ...lista.map((s, i) => kafelStat(s, strona, i)));
+
+function liczba(wartosc, opis) {
+  const b = el("b", {}, String(wartosc));
+  if (!bezRuchu.matches) {
+    const start = performance.now();
+    const krok = (t) => {
+      const p = Math.min(1, (t - start) / 700);
+      b.textContent = Math.round(wartosc * (1 - (1 - p) ** 3));
+      if (p < 1) requestAnimationFrame(krok);
+    };
+    requestAnimationFrame(krok);
+  }
+  return el("div", { class: "liczba" }, b, el("span", {}, opis));
+}
+
+function szukajka(podpowiedz) {
+  const pole = el("input", { class: "szukaj", type: "search", placeholder: podpowiedz, "aria-label": podpowiedz });
+  pole.addEventListener("input", () => {
+    const fraza = pole.value.trim().toLocaleLowerCase("pl");
+    for (const li of widok.querySelectorAll(".siatka > li")) li.hidden = !li.textContent.toLocaleLowerCase("pl").includes(fraza);
+  });
+  return el("div", { class: "pasek-narzedzi" }, pole);
+}
+
+function stronaArkuszy(lista) {
   const cke = "https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informatory/";
-  const informatory = el("p", { class: "pdfy" },
-    el("a", { href: `${cke}2024/Informator_EM2024_matematyka_pr.pdf`, target: "_blank", rel: "noopener" }, "Informator CKE (rozszerzona)"),
-    el("a", { href: `${cke}wybrane_wzory_matematyczne_EM2023.pdf`, target: "_blank", rel: "noopener" }, "Karta wzorów CKE"),
-  );
-  return [el("h2", {}, "Arkusze"), informatory, ...lata.flatMap((rok) => [
-    el("h3", {}, String(rok)),
-    el("ul", { class: "lista" }, ...lista.filter((a) => a.rok === rok).map((a) => {
-      const zrobione = a.zadania.filter((z) => postep[klucz(a, z)]?.zrobione).length;
-      return el("li", {}, el("a", { href: `#/arkusz/${a.id}`, class: "wiersz" },
-        el("span", { class: "nazwa" }, a.nazwa),
-        el("small", {}, a.zadania.length ? `zrobione ${zrobione} z ${a.zadania.length} · z rozwiązaniem ${a.rozwiazane}` : "tylko PDF"),
-      ));
-    })),
-  ])];
+  const lata = [...new Set(lista.map((a) => a.rok))].sort((x, y) => y - x);
+  return [
+    el("h1", {}, "Arkusze"),
+    el("p", { class: "podtytul" }, "Matury, próbne i arkusze przykładowe. Rozwiązania krok po kroku dochodzą od najnowszych."),
+    el("div", { class: "liczby" },
+      liczba(lista.length, "arkuszy"),
+      liczba(lista.reduce((n, a) => n + a.zadania.length, 0), "zadań"),
+      liczba(lista.reduce((n, a) => n + a.rozwiazane, 0), "z rozwiązaniem"),
+    ),
+    el("p", { class: "pdfy" },
+      el("a", { href: `${cke}2024/Informator_EM2024_matematyka_pr.pdf`, target: "_blank", rel: "noopener" }, "Informator CKE (rozszerzona)"),
+      el("a", { href: `${cke}wybrane_wzory_matematyczne_EM2023.pdf`, target: "_blank", rel: "noopener" }, "Karta wzorów CKE"),
+    ),
+    szukajka("Szukaj arkusza, np. 2025 albo próbna"),
+    ...lata.flatMap((rok) => [
+      el("h2", {}, String(rok)),
+      el("ul", { class: "siatka" }, ...lista.filter((a) => a.rok === rok).map((a, i) => {
+        const pary = a.zadania.map((z) => ({ a, z }));
+        const zrobione = ile(pary, "zrobione");
+        return kafel({ href: `#/arkusz/${a.id}`, h: a.formula === "2023" ? 250 : a.formula === "2015" ? 200 : 28, i },
+          el("span", { class: "nazwa" }, a.nazwa),
+          el("div", {}, a.rozwiazane ? el("span", { class: "tag ok" }, `rozwiązania: ${a.rozwiazane}`) : el("span", { class: "tag" }, a.zadania.length ? "bez rozwiązań" : "tylko PDF")),
+          el("small", {}, a.zadania.length ? `zrobione ${zrobione} z ${a.zadania.length}` : "otwórz, żeby pobrać"),
+          tor(a.zadania.length ? (100 * zrobione) / a.zadania.length : 0),
+        );
+      })),
+    ]),
+  ];
 }
 
 const OPIS_PROCENTOW = "Procent mówi, w ilu arkuszach z wybranego zakresu było takie zadanie. To statystyka z przeszłości, nie gwarancja.";
+const wstecz = (href, tekst) => el("a", { class: "wstecz", href }, `← ${tekst}`);
 
-async function rysuj() {
-  const [, strona = "arkusze", param] = location.hash.split("/").map(decodeURIComponent);
+async function zbuduj(strona, param) {
   const lista = filtruj(arkusze, wyborFiltra.value);
-  let dzieci;
   if (strona === "arkusz") {
     const a = arkusze.find((x) => x.id === param);
-    if (!a) dzieci = [el("p", {}, "Nie ma takiego arkusza.")];
-    else dzieci = [
-      ...(await listaZadan(a.nazwa, a.zadania.map((z) => ({ a, z })))),
-      el("p", { class: "pdfy" }, ...a.pdf.map((p) => el("a", { href: p.url, target: "_blank", rel: "noopener" }, p.nazwa))),
-    ];
-  } else if (strona === "dzialy") {
-    dzieci = [el("h2", {}, "Działy"), el("p", {}, OPIS_PROCENTOW),
-      el("ul", { class: "lista" }, ...statystyki(lista, "dzial").map((s) => wierszStat(s, `#/dzial/${encodeURIComponent(s.nazwa)}`)))];
-  } else if (strona === "dzial") {
+    if (!a) return [el("p", { class: "pusto" }, "Nie ma takiego arkusza.")];
+    return [wstecz("#/arkusze", "Arkusze"), el("h1", {}, a.nazwa), pdfy(a), await listaZadan(a.zadania.map((z) => ({ a, z })))];
+  }
+  if (strona === "dzialy") {
+    return [el("h1", {}, "Działy"), el("p", { class: "podtytul" }, OPIS_PROCENTOW), siatkaStat(statystyki(lista, "dzial").sort((x, y) => y.udzial - x.udzial), "dzialy")];
+  }
+  if (strona === "dzial") {
     const typy = statystyki(lista, "typ").filter((s) => s.dzial === param);
     const s = statystyki(lista, "dzial").find((x) => x.nazwa === param);
-    dzieci = [el("h2", {}, `${param}: typy zadań`),
-      el("ul", { class: "lista" }, ...typy.map((t) => wierszStat(t, `#/typ/${encodeURIComponent(t.nazwa)}`))),
-      ...(await listaZadan(`${param}: wszystkie zadania`, s ? s.zadania : []))];
-  } else if (strona === "pewniaczki") {
-    dzieci = [el("h2", {}, "Pewniaczki"), el("p", {}, `Typy zadań od najczęstszego. ${OPIS_PROCENTOW}`),
-      el("ul", { class: "lista" }, ...statystyki(lista, "typ").map((s) => wierszStat(s, `#/typ/${encodeURIComponent(s.nazwa)}`)))];
-  } else if (strona === "typ") {
-    const s = statystyki(lista, "typ").find((x) => x.nazwa === param);
-    dzieci = await listaZadan(param, s ? s.zadania : []);
-  } else {
-    dzieci = listaArkuszy(lista);
+    return [wstecz("#/dzialy", "Działy"), el("h1", {}, param), el("h2", {}, "Typy zadań"), siatkaStat(typy, "typy"),
+      el("h2", {}, `Wszystkie zadania (${s ? s.zadania.length : 0})`), await listaZadan(s ? s.zadania : [])];
   }
-  widok.replaceChildren(...dzieci);
+  if (strona === "pewniaczki") {
+    return [el("h1", {}, "Pewniaczki"), el("p", { class: "podtytul" }, `Typy zadań od najczęstszego. ${OPIS_PROCENTOW}`),
+      szukajka("Szukaj typu, np. ciąg albo okrąg"), siatkaStat(statystyki(lista, "typ"), "typy")];
+  }
+  if (strona === "typ") {
+    const s = statystyki(lista, "typ").find((x) => x.nazwa === param);
+    return [wstecz("#/pewniaczki", "Pewniaczki"), el("h1", {}, param),
+      el("p", { class: "podtytul" }, s ? `${s.procent}% arkuszy · zadań: ${s.zadania.length}` : "Brak takich zadań w tym zakresie."),
+      await listaZadan(s ? s.zadania : [])];
+  }
+  return stronaArkuszy(lista);
+}
+
+let numerRysowania = 0;
+async function rysuj(zPrzejsciem) {
+  const numer = ++numerRysowania;
+  const [, strona = "arkusze", param] = location.hash.split("/").map(decodeURIComponent);
+  const zakladka = { arkusz: "arkusze", dzial: "dzialy", typ: "pewniaczki" }[strona] || strona;
+  for (const a of document.querySelectorAll(".menu a")) a.toggleAttribute("aria-current", false);
+  document.querySelector(`.menu a[data-strona="${zakladka}"]`)?.setAttribute("aria-current", "page");
+
+  const dzieci = await zbuduj(strona, param);
+  if (numer !== numerRysowania) return; // użytkownik kliknął już gdzie indziej
+
+  const podmien = () => {
+    widok.replaceChildren(...dzieci);
+    scrollTo({ top: 0, behavior: "instant" });
+  };
+  if (zPrzejsciem && document.startViewTransition && !bezRuchu.matches && !document.hidden) {
+    await document.startViewTransition(podmien).updateCallbackDone;
+  } else {
+    podmien();
+  }
+  odswiezPostep();
+  await window.MathJax?.startup?.promise;
   window.MathJax?.typesetPromise?.([widok]);
 }
 
-const odswiez = () => rysuj().catch((e) => { widok.textContent = `Błąd wczytywania: ${e.message}`; });
+const odswiez = (zPrzejsciem = false) => rysuj(zPrzejsciem).catch((e) => { widok.textContent = `Błąd wczytywania: ${e.message}`; });
 
 wyborFiltra.value = czytaj("filtr", "2015");
 ukryjUmiem.checked = czytaj("ukryj", false);
 wyborFiltra.addEventListener("change", () => { zapisz("filtr", wyborFiltra.value); odswiez(); });
 ukryjUmiem.addEventListener("change", () => { zapisz("ukryj", ukryjUmiem.checked); odswiez(); });
-window.addEventListener("hashchange", () => { scrollTo(0, 0); odswiez(); });
+document.getElementById("motyw").addEventListener("click", () => {
+  const root = document.documentElement;
+  const ciemny = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = ciemny ? "light" : "dark";
+  zapisz("motyw", root.dataset.theme);
+});
+window.addEventListener("hashchange", () => odswiez(true));
 
 fetch("data/index.json")
   .then((r) => { if (!r.ok) throw new Error(`data/index.json: ${r.status}`); return r.json(); })

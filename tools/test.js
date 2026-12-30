@@ -13,6 +13,8 @@ const probka = [
 assert.deepStrictEqual(filtruj(probka, "2023").map((a) => a.id), ["a"]);
 assert.deepStrictEqual(filtruj(probka, "2015").map((a) => a.id), ["a", "b"]);
 assert.strictEqual(filtruj(probka, "all").length, 3);
+const zPunktami = [{ id: "p", formula: "2023", zadania: [{ ...z("1", "Ciągi", "t"), pkt: 3 }, { ...z("2", "Funkcje", "u"), pkt: 1 }] }];
+assert.deepStrictEqual(statystyki(zPunktami, "dzial").map((s) => s.udzial).sort(), [25, 75]);
 assert.deepStrictEqual(statystyki(probka, "dzial").map((s) => [s.nazwa, s.procent, s.zadania.length]), [["Ciągi", 50, 2], ["Funkcje", 50, 1]]);
 
 const data = path.join(__dirname, "..", "data");
