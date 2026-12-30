@@ -368,3 +368,131 @@ def _():
 def _():
     w, v = minimum(lambda w: (w + 0.6) * (60 / w + 1), 0.5, 50)
     bliskie(w, 6, 1e-4)
+
+
+# --- próbna kwiecień 2020
+@sprawdza("probna-2020-kwiecien#1")
+def _():
+    bliskie(math.log(2, sq(2)) * math.log(sq(3), 2) * math.log(4, sq(3)), 4)
+
+
+@sprawdza("probna-2020-kwiecien#2")
+def _():
+    bliskie(math.dist((3, -7), (12, 5)), 25 - 10)
+
+
+@sprawdza("probna-2020-kwiecien#3")
+def _():
+    bliskie(sq((1 - sq(2)) ** 2) + sq((2 - sq(2)) ** 2), 1)
+
+
+@sprawdza("probna-2020-kwiecien#4")
+def _():
+    ile = [sum(abs(a * x + b) < 2 for x in range(-99, 99)) for a, b in ((0.75, 5), (4 / 3, 5), (0.6, 4), (0.8, 3))]
+    assert [i == 3 for i in ile] == [False, True, False, False], ile
+
+
+@sprawdza("probna-2020-kwiecien#5")
+def _():
+    bliskie(pochodna(lambda x: x * x / (x - 1), 6), 0.96, 1e-5)
+
+
+@sprawdza("probna-2020-kwiecien#6")
+def _():
+    for beta in (0.2, 0.6, 1.0):
+        a, b, c = math.sin(2 * beta), math.sin(beta), math.sin(pi - 3 * beta)
+        bliskie(a * a - b * b, c * b)
+
+
+@sprawdza("probna-2020-kwiecien#7")
+def _():
+    for i in range(1, 1000):
+        al = i / 1000 * pi / 2
+        assert math.sin(pi / 12 - al) * math.cos(pi / 12 + al) < 0.25
+
+
+@sprawdza("probna-2020-kwiecien#8")
+def _():
+    takie_same(zera(lambda x: -(x**8 + x * x - 2 * (x**4 + x - 1)), -3, 3), [])
+    assert 1 + 1 == 2 * (1 + 1 - 1)
+    for x in (-2, -1, 0, 0.5, 0.999, 1.001, 3):
+        assert x**8 + x * x > 2 * (x**4 + x - 1)
+
+
+@sprawdza("probna-2020-kwiecien#9")
+def _():
+    # liczba liczb o danej sumie cyfr, cyfra po cyfrze
+    d = {0: 1}
+    for poz in range(8):
+        e = {}
+        for s, v in d.items():
+            for c in (0, 1, 3, 5, 7, 9):
+                if poz or c:
+                    e[s + c] = e.get(s + c, 0) + v
+        d = e
+    assert d[3] == 22 and sum(d.values()) == 1399680
+
+
+@sprawdza("probna-2020-kwiecien#10")
+def _():
+    wyn = set()
+    for a in range(-99, 100, 2):
+        for q in range(-21, 22, 2):
+            w = (a, a * q, a * q * q)
+            if w[0] < w[1] < w[2] and w[1] - w[0] == w[2] - 4 - w[1]:
+                wyn.add(a * q)
+    assert wyn == {3}
+
+
+@sprawdza("probna-2020-kwiecien#11")
+def _():
+    bliskie(sum(pi * (2.0 ** (11 - (2 * k - 1)) - 2.0 ** (11 - 2 * k)) for k in range(1, 60)), 2048 * pi / 3)
+
+
+@sprawdza("probna-2020-kwiecien#12")
+def _():
+    W = [(0, 0), (12, 0), (6, 8), (0, 8)]
+    bliskie(math.dist(W[1], W[2]), 10)
+    bliskie(12 + 6, 8 + 10)
+    bliskie(pole_wielokata(W), 72)
+
+
+@sprawdza("probna-2020-kwiecien#13")
+def _():
+    A, B, C = (0, 25), (0, 0), (12, 9)
+    a, b, c = math.dist(B, C), math.dist(C, A), math.dist(A, B)
+    bliskie(a * a + b * b, c * c)
+
+    def styk(P, Q, do_P):
+        return (P[0] + (Q[0] - P[0]) * do_P / math.dist(P, Q), P[1] + (Q[1] - P[1]) * do_P / math.dist(P, Q))
+
+    s = (a + b + c) / 2
+    for punkt, P, Q, d in (((0, 10), A, B, s - a), ((8, 6), B, C, s - b), ((9, 13), C, A, s - c)):
+        bliskie(math.dist(styk(P, Q, d), punkt), 0)
+
+
+@sprawdza("probna-2020-kwiecien#14")
+def _():
+    def war(m):
+        _d, x = kw(1, -3 * m, (m + 1) * (2 * m - 1))
+        if not x or len(x) < 2 or abs(x[0] - x[1]) < 1e-9 or abs(x[0] * x[1]) < 1e-9:
+            return False
+        return 0 < 1 / x[0] + 1 / x[1] <= 2 / 3 + 1e-12
+
+    siatka(war, lambda m: -0.25 <= m < 0 or m > 2, -5, 8, pomin=(-1, -0.25, 0, 0.5, 2))
+
+
+@sprawdza("probna-2020-kwiecien#15")
+def _():
+    def V(x):
+        return 6 * 6 * (10 - 2 * x) - (
+            (6 - 2 * x) * (10 - 4 * x) * 6 + (6 - 2 * x) * (10 - 4 * x) * 6 + (6 - 2 * x) ** 2 * (10 - 2 * x)
+            - 2 * (6 - 2 * x) ** 2 * (10 - 4 * x)
+        )
+
+    # prostopadłościan minus trzy tunele (wzór włączeń i wyłączeń)
+    for x in (0.5, 1.3, 2.2):
+        bliskie(V(x), 88 * x * x - 24 * x**3)
+    x, v = minimum(lambda x: -(88 * x * x - 24 * x**3), 0, 2.5)
+    bliskie(x, 22 / 9, 1e-5)
+    bliskie(-v, 42592 / 243)
