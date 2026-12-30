@@ -22,6 +22,19 @@ const zPunktami = [{ id: "p", formula: "2023", zadania: [{ ...z("1", "Ciągi", "
 assert.deepStrictEqual(statystyki(zPunktami, "dzial").map((s) => s.udzial).sort(), [25, 75]);
 assert.deepStrictEqual(statystyki(probka, "dzial").map((s) => [s.nazwa, s.procent, s.zadania.length]), [["Ciągi", 50, 2], ["Funkcje", 50, 1]]);
 
+const { SZABLONY } = require("../generator.js");
+const { SPRAWDZIANY } = require("../sprawdziany.js");
+const nawiasyOk = (t) => (t.match(/\\\(/g) || []).length === (t.match(/\\\)/g) || []).length && (t.match(/\\\[/g) || []).length === (t.match(/\\\]/g) || []).length;
+for (const s of SZABLONY) {
+  for (let i = 0; i < 500; i++) {
+    const x = s.gen();
+    const t = x.tresc + x.rozw;
+    assert(x.spr(), `generator, ${s.typ}: zły wynik w ${x.tresc}`);
+    assert(nawiasyOk(t) && !/undefined|NaN|Infinity|\+-|--|\+\+|=>/.test(t), `generator, ${s.typ}: zepsuty tekst w ${x.tresc}`);
+  }
+}
+for (const s of SPRAWDZIANY) for (const x of s.zadania) assert(nawiasyOk(x.tresc + x.rozw), `${s.id} zad. ${x.nr}: nawiasy`);
+
 const data = path.join(__dirname, "..", "data");
 // pliki mają postać DANE["nazwa"]={...};
 const czytajJs = (plik) => JSON.parse(fs.readFileSync(plik, "utf8").replace(/^DANE\[[^\]]+\]=/, "").replace(/;\s*$/, ""));

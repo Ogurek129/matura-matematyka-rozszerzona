@@ -110,10 +110,10 @@ async function karta(a, z) {
   }
   const artykul = el("article", { class: "zadanie", style: `--h:${ODCIENIE[z.dzial]}` },
     el("header", {}, el("h3", {}, `Zadanie ${z.nr}`), z.pkt ? el("span", { class: "tag" }, `${z.pkt} pkt`) : null, s.rozw ? el("span", { class: "tag ok" }, "z rozwiązaniem") : null),
-    el("p", { class: "meta" }, el("a", { href: `#/arkusz/${a.id}` }, a.nazwa), ` · ${z.dzial} · ${z.typ}`),
+    el("p", { class: "meta" }, el("a", { href: a.adres || `#/arkusz/${a.id}` }, a.nazwa), ` · ${z.dzial} · ${z.typ}`),
     z.poza ? el("p", { class: "poza" }, "Poza obecnymi wymaganiami maturalnymi.") : null,
     tresc,
-    pdfy(a),
+    a.pdf.length ? pdfy(a) : null,
     rozw,
   );
   artykul.append(przyciski(k, artykul));
@@ -222,6 +222,62 @@ function stronaDzialow(lista) {
   return [el("div", { class: "pasek-narzedzi" }, sortowanie), siatkaStat(statystyki(lista, "dzial").sort(porzadki[sortowanie.value] || nauka), "dzialy")];
 }
 
+// Własne sprawdziany udają arkusze, żeby korzystać z tych samych kart i ocen.
+const sprawdziany = SPRAWDZIANY.map((s) => {
+  szczegoly.set(s.id, Promise.resolve(Object.fromEntries(s.zadania.map((z) => [z.nr, z]))));
+  return { ...s, pdf: [], rozwiazane: s.zadania.length, adres: `#/sprawdzian/${s.id}` };
+});
+
+function stronaSprawdzianow() {
+  return [
+    el("h1", {}, "Sprawdziany"),
+    el("p", { class: "podtytul" }, "Pięć sprawdzianów ułożonych dla tej strony, od podstaw. Rozwiąż na kartce, potem otwórz rozwiązanie. To nie są arkusze CKE."),
+    el("ul", { class: "siatka" }, ...sprawdziany.map((s, i) => {
+      const pary = s.zadania.map((z) => ({ a: s, z }));
+      const zrobione = ile(pary, "zrobione");
+      return kafel({ href: s.adres, h: 250 - i * 40, i },
+        el("span", { class: "nazwa" }, s.nazwa),
+        el("small", {}, `zadań: ${s.zadania.length} · punktów: ${s.zadania.reduce((n, z) => n + z.pkt, 0)}`),
+        el("small", {}, `zrobione ${zrobione} z ${s.zadania.length} · nie umiem: ${ile(pary, "nie")}`),
+        tor((100 * zrobione) / s.zadania.length),
+      );
+    })),
+  ];
+}
+
+function kartaLosowa(z) {
+  const tresc = el("div", { class: "tresc" });
+  tresc.innerHTML = z.tresc;
+  const srodek = el("div", { class: "rozwiazanie" });
+  srodek.innerHTML = z.rozw;
+  return el("article", { class: "zadanie", style: `--h:${ODCIENIE[z.dzial]}` },
+    el("header", {}, el("h3", {}, z.typ), el("span", { class: "tag" }, `${z.pkt} pkt`)),
+    el("p", { class: "meta" }, z.dzial),
+    tresc,
+    el("details", {}, el("summary", {}, "Rozwiązanie krok po kroku"), srodek),
+  );
+}
+
+function stronaGeneratora() {
+  const dzial = el("select", { "aria-label": "Dział" }, el("option", { value: "" }, "Wszystkie działy"),
+    ...DZIALY.map((d, i) => el("option", { value: d }, `${i + 1}. ${d}`)));
+  dzial.value = czytaj("losujDzial", "");
+  const pole = el("div", { class: "zadania" });
+  const losuj = () => {
+    zapisz("losujDzial", dzial.value);
+    pole.replaceChildren(kartaLosowa(losujZadanie(dzial.value)));
+    window.MathJax?.typesetPromise?.([pole]);
+  };
+  dzial.addEventListener("change", losuj);
+  pole.append(kartaLosowa(losujZadanie(dzial.value)));
+  return [
+    el("h1", {}, "Generator"),
+    el("p", { class: "podtytul" }, `${SZABLONY.length} typów zadań z losowanymi liczbami. Za każdym razem nowe dane i nowe rozwiązanie.`),
+    el("div", { class: "pasek-narzedzi" }, dzial, el("button", { type: "button", class: "losuj", onclick: losuj }, "Losuj nowe zadanie")),
+    pole,
+  ];
+}
+
 const OPIS_PROCENTOW = "Procent mówi, w ilu arkuszach z wybranego zakresu było takie zadanie. To statystyka z przeszłości, nie gwarancja.";
 const wstecz = (href, tekst) => el("a", { class: "wstecz", href }, `← ${tekst}`);
 
@@ -251,6 +307,13 @@ async function zbuduj(strona, param) {
       el("p", { class: "podtytul" }, s ? `${s.procent}% arkuszy · zadań: ${s.zadania.length}` : "Brak takich zadań w tym zakresie."),
       await listaZadan(s ? s.zadania : [])];
   }
+  if (strona === "sprawdziany") return stronaSprawdzianow();
+  if (strona === "sprawdzian") {
+    const s = sprawdziany.find((x) => x.id === param);
+    if (!s) return [el("p", { class: "pusto" }, "Nie ma takiego sprawdzianu.")];
+    return [wstecz("#/sprawdziany", "Sprawdziany"), el("h1", {}, s.nazwa), await listaZadan(s.zadania.map((z) => ({ a: s, z })), false)];
+  }
+  if (strona === "generator") return stronaGeneratora();
   return stronaArkuszy(lista);
 }
 
@@ -258,7 +321,7 @@ let numerRysowania = 0;
 async function rysuj(zPrzejsciem) {
   const numer = ++numerRysowania;
   const [, strona = "arkusze", param] = location.hash.split("/").map(decodeURIComponent);
-  const zakladka = { arkusz: "arkusze", dzial: "dzialy", typ: "pewniaczki" }[strona] || strona;
+  const zakladka = { arkusz: "arkusze", dzial: "dzialy", typ: "pewniaczki", sprawdzian: "sprawdziany" }[strona] || strona;
   for (const a of document.querySelectorAll(".menu a")) a.toggleAttribute("aria-current", false);
   document.querySelector(`.menu a[data-strona="${zakladka}"]`)?.setAttribute("aria-current", "page");
 
