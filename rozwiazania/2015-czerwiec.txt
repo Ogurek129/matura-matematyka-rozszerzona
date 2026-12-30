@@ -1,0 +1,158 @@
+=== 1
+<p>\(a_{n+1}=a_n+n-6\), \(a_3=-1\). \(a_2\) to: A. \(-3\), B. \(-2\), C. \(2\), D. \(3\).</p>
+--- rozw
+<div class="rule"><p>Podstawiamy \(n=2\).</p></div>
+<h4>Krok 1</h4>
+\[-1=a_2+2-6\ \Rightarrow\ a_2=3\]
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 2
+<p>Liczba punktów wspólnych wykresów \(y=-x+1\) i \(y=\log_2x\): A. \(0\), B. \(1\), C. \(2\), D. \(3\).</p>
+--- rozw
+<div class="rule"><p>Funkcja malejąca i rosnąca przecinają się najwyżej raz.</p></div>
+<h4>Krok 1</h4>
+<p>Dla \(x=1\) obie dają \(0\).</p>
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 3
+<p>Która funkcja nie ma ekstremum lokalnego? A. \(4x^2+5x\), B. \(3x^3+2x^2\), C. \(\frac13x^3+2x\), D. \((4x+1)^2\).</p>
+--- rozw
+<div class="rule"><p>Ekstremum wymaga zmiany znaku pochodnej.</p></div>
+<h4>Krok 1</h4>
+<p>C: \(f'(x)=x^2+2\gt0\) zawsze.</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 4
+<p>\(\sin\alpha+\sin(180^\circ-\alpha)\) to: A. \(\sin2\alpha\), B. \(-\sin\alpha\), C. \(2\sin\alpha\), D. \(0\).</p>
+--- rozw
+<div class="rule"><p>\(\sin(180^\circ-\alpha)=\sin\alpha\).</p></div>
+<h4>Krok 1</h4>
+<p>Suma to \(2\sin\alpha\).</p>
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 5
+<p>\(K\) – zbiór \(x\), dla których \(\sqrt{x(x^2-9)}\) jest rzeczywisty. A. \(\langle-3,0\rangle\cup\langle3,\infty)\), B. \((-\infty,-3\rangle\cup\langle0,3\rangle\), C. \((-3,0)\cup(3,\infty)\), D. \((-\infty,-3)\cup(0,3)\).</p>
+--- rozw
+<div class="rule"><p>Pod pierwiastkiem liczba nieujemna.</p></div>
+<h4>Krok 1</h4>
+<p>\(x(x-3)(x+3)\ge0\) daje \(\langle-3,0\rangle\cup\langle3,\infty)\).</p>
+<div class="wynik"><p><b>Odpowiedź: A</b>.</p></div>
+
+=== 6
+<p>Największa liczba całkowita spełniająca \(|x|\lt|x-1025|\).</p>
+--- rozw
+<div class="rule"><p>\(|x-a|\) to odległość na osi.</p></div>
+<h4>Krok 1</h4>
+<p>\(x\) bliżej \(0\) niż \(1025\): \(x\lt512{,}5\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(512\).</p></div>
+
+=== 7
+<p>Prosta \(y=\frac34x-\frac{61}{14}\) jest styczna do okręgu o środku \(S=(1,-4)\). Wyznacz promień.</p>
+--- rozw
+<div class="rule"><p>Promień to odległość środka od stycznej.</p></div>
+<h4>Krok 1</h4>
+<p>Postać ogólna: \(21x-28y-122=0\).</p>
+<h4>Krok 2</h4>
+\[r=\frac{|21+112-122|}{\sqrt{441+784}}=\frac{11}{35}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{11}{35}\).</p></div>
+
+=== 8
+<p>\(a=\log_{12}2\). Wykaż, że \(\log_664=\dfrac{6a}{1-a}\).</p>
+--- rozw
+<div class="rule"><p>Zamiana podstawy: \(\log_bc=\dfrac{\log_{12}c}{\log_{12}b}\).</p></div>
+<h4>Krok 1</h4>
+\[\log_664=\frac{6\log_{12}2}{\log_{12}6}\]
+<h4>Krok 2</h4>
+\[\log_{12}6=\log_{12}\tfrac{12}2=1-a\]
+<div class="wynik"><p>\(\log_664=\frac{6a}{1-a}\). Co kończy dowód.</p></div>
+
+=== 9
+<p>\(\angle A=50^\circ\), \(\angle C=60^\circ\). Okrąg \(o_1\) przez \(A\) przecina \(AB\), \(AC\) w \(D\), \(E\). Okrąg \(o_2\) przez \(B\) przecina \(o_1\) w \(D\) i \(F\), a \(BC\) w \(G\). Udowodnij, że na \(CEFG\) można opisać okrąg.</p>
+<img src="data/img/2015-czerwiec-9.png" alt="Trójkąt z dwoma okręgami">
+--- rozw
+<div class="rule"><p>W czworokącie wpisanym przeciwległe kąty sumują się do \(180^\circ\).</p></div>
+<h4>Krok 1. ADFE</h4>
+\[\angle DFE=180^\circ-50^\circ=130^\circ\]
+<h4>Krok 2. BDFG</h4>
+<p>\(\angle B=70^\circ\), więc \(\angle DFG=110^\circ\).</p>
+<h4>Krok 3</h4>
+\[\angle EFG=360^\circ-130^\circ-110^\circ=120^\circ\]
+<div class="wynik"><p>\(\angle EFG+\angle C=180^\circ\). Co kończy dowód.</p></div>
+
+=== 10
+<p>Rozwiąż \((4\sin^2x-1)\sin x=\cos^2x-3\sin^2x\) dla \(x\in(-\pi,0)\).</p>
+--- rozw
+<div class="rule"><p>\(\cos^2x=1-\sin^2x\).</p></div>
+<h4>Krok 1</h4>
+\[(4s^2-1)s=1-4s^2\ \Rightarrow\ (4s^2-1)(s+1)=0\]
+<h4>Krok 2</h4>
+<p>W przedziale \(\sin x\lt0\): \(s=-\frac12\) lub \(s=-1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(x\in\left\{-\dfrac{5\pi}6,-\dfrac\pi2,-\dfrac\pi6\right\}\).</p></div>
+
+=== 11
+<p>W trójkąt prostokątny o przyprostokątnych \(15\) i \(20\) wpisano okrąg. Oblicz długość odcinka z wierzchołka kąta prostego do punktu styczności na przeciwprostokątnej.</p>
+--- rozw
+<div class="rule"><p>Odcinek stycznej z wierzchołka: \(s-\) przeciwległy bok. <b>Twierdzenie cosinusów.</b></p></div>
+<h4>Krok 1</h4>
+<p>Przeciwprostokątna \(25\), \(s=30\). \(|CA|=15\), punkt \(D\) na \(AB\): \(|AD|=30-20=10\).</p>
+<h4>Krok 2</h4>
+\[|CD|^2=225+100-2\cdot15\cdot10\cdot\tfrac35=145\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\sqrt{145}\).</p></div>
+
+=== 12
+<p>\(|BC|=a\), \(BD\) – środkowa, \(S\) – środek \(BD\). Prosta \(AS\) przecina \(BC\) w \(P\). Wykaż, że \(|CP|=\frac23a\).</p>
+--- rozw
+<div class="rule"><p>Prosta przez środek boku równoległa do drugiego boku połowi trzeci.</p></div>
+<h4>Krok 1</h4>
+<p>Prowadzimy \(DQ\parallel AP\), \(Q\in BC\).</p>
+<h4>Krok 2</h4>
+<p>W \(\triangle BDQ\): \(S\) środek \(BD\), \(SP\parallel DQ\), więc \(|BP|=|PQ|\).</p>
+<h4>Krok 3</h4>
+<p>W \(\triangle CAP\): \(D\) środek \(AC\), \(DQ\parallel AP\), więc \(|PQ|=|QC|\).</p>
+<div class="wynik"><p>Trzy równe części: \(|CP|=\frac23a\). Co kończy dowód.</p></div>
+
+=== 13
+<p>Ile jest pięciocyfrowych liczb parzystych z co najwyżej dwiema dwójkami?</p>
+--- rozw
+<div class="rule"><p>Od wszystkich odejmujemy te z co najmniej trzema dwójkami.</p></div>
+<h4>Krok 1. Wszystkie parzyste</h4>
+\[9\cdot10^3\cdot5=45000\]
+<h4>Krok 2. Ostatnia cyfra 2</h4>
+<p>Wśród pierwszych czterech co najmniej dwie dwójki. Dokładnie dwie: \(3\cdot81+3\cdot8\cdot9=459\). Trzy: \(3\cdot9+8=35\). Cztery: \(1\). Razem \(495\).</p>
+<h4>Krok 3. Ostatnia cyfra 0, 4, 6, 8</h4>
+<p>Wśród pierwszych czterech co najmniej trzy dwójki: \(4\cdot36=144\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(45000-639=44361\).</p></div>
+
+=== 14
+<p>Podstawa to trapez \(ABCD\): \(|AC|=8\sqrt3\), \(AC\perp BC\), \(\angle CAB=30^\circ\). Krawędzie boczne mają długość \(4\sqrt5\). Oblicz odległość spodka wysokości od \(SD\).</p>
+--- rozw
+<div class="rule"><p>Równe krawędzie boczne: spodek wysokości to środek okręgu opisanego na podstawie.</p></div>
+<h4>Krok 1</h4>
+<p>\(|AB|=\frac{8\sqrt3}{\cos30^\circ}=16\). Kąt przy \(C\) prosty, więc środek okręgu \(O\) to środek \(AB\), \(R=8\).</p>
+<h4>Krok 2</h4>
+<p>\(|SO|=\sqrt{80-64}=4\).</p>
+<h4>Krok 3. Trójkąt SOD</h4>
+\[d=\frac{|SO|\cdot|OD|}{|SD|}=\frac{4\cdot8}{4\sqrt5}\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac{8\sqrt5}5\).</p></div>
+
+=== 15
+<p>\(f(x)=\dfrac{m^2+m-6}{m-5}x^2-(m-2)x+m-5\). Wyznacz całkowite \(m\), dla których \(f\) ma wartość największą i dwa różne miejsca zerowe jednakowych znaków.</p>
+--- rozw
+<div class="rule"><p>Wartość największa: \(a\lt0\). Jednakowe znaki: \(\Delta\gt0\), \(\frac ca\gt0\).</p></div>
+<h4>Krok 1</h4>
+<p>\(a\lt0\): \(m\in(-\infty,-3)\cup(2,5)\).</p>
+<h4>Krok 2</h4>
+\[\Delta=(m-2)(-3m-14)\gt0\ \Rightarrow\ m\in\left(-\tfrac{14}3,2\right)\]
+<h4>Krok 3</h4>
+<p>\(\frac ca=\frac{(m-5)^2}{m^2+m-6}\gt0\): \(m\lt-3\) lub \(m\gt2\).</p>
+<div class="wynik"><p>Część wspólna \(\left(-\frac{14}3,-3\right)\). <b>Odpowiedź:</b> \(m=-4\).</p></div>
+
+=== 16
+<p>Stożki, w których tworząca i promień dają sumę \(2\). Wyznacz wysokość i objętość największego.</p>
+--- rozw
+<div class="rule"><p>Maksimum: pochodna zmienia znak z plusa na minus.</p></div>
+<h4>Krok 1</h4>
+<p>\(h=\sqrt{(2-r)^2-r^2}=2\sqrt{1-r}\), \(r\in(0,1)\).</p>
+<h4>Krok 2</h4>
+<p>\(V^2\) proporcjonalne do \(r^4-r^5\), pochodna \(r^3(4-5r)\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(r=\frac45\), \(h=\dfrac{2\sqrt5}5\), \(V=\dfrac{32\sqrt5\,\pi}{375}\).</p></div>
