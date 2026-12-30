@@ -2,7 +2,12 @@
 const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
-const { filtruj, statystyki } = require("../logika.js");
+const { filtruj, statystyki, przelacz, ocena, waga } = require("../logika.js");
+
+const niewiem = przelacz({ zrobione: true, umiem: true }, "nie");
+assert.deepStrictEqual([niewiem.zrobione, niewiem.umiem, ocena(niewiem)], [true, false, "nie"]);
+assert.strictEqual(ocena(przelacz(niewiem, "nie")), "");
+assert(waga(niewiem) < waga({ pomoc: true }) && waga({ pomoc: true }) < waga(undefined) && waga(undefined) < waga({ umiem: true }));
 
 const z = (nr, dzial, typ) => ({ nr, dzial, typ });
 const probka = [

@@ -26,12 +26,13 @@ const pdfy = (a) => el("p", { class: "pdfy" }, ...a.pdf.map((p) => el("a", { hre
 const tor = (procent) => el("div", { class: "tor" }, el("i", { style: `--w:${procent}%` }));
 const ile = (pary, pole) => pary.filter(({ a, z }) => postep[klucz(a, z)]?.[pole]).length;
 
-// Każdy dział ma swój kolor (odcień HSL).
+// Każdy dział ma swój kolor (odcień HSL). Kolejność kluczy = kolejność nauki działów.
 const ODCIENIE = {
   "Liczby, wyrażenia, logarytmy": 250, "Równania i nierówności": 210, "Funkcje": 185, "Ciągi": 150,
   "Trygonometria": 95, "Planimetria": 38, "Geometria analityczna": 18, "Stereometria": 350,
   "Kombinatoryka i prawdopodobieństwo": 315, "Analiza: granice i pochodne": 280,
 };
+const DZIALY = Object.keys(ODCIENIE);
 
 function wczytajSkrypt(src) {
   return new Promise((ok, blad) => {
@@ -55,6 +56,7 @@ function odswiezPostep() {
   document.getElementById("procent-calosc").textContent = umiem && procent < 1 ? "<1%" : `${Math.round(procent)}%`;
   document.getElementById("ile-umiem").textContent = umiem;
   document.getElementById("ile-zrobione").textContent = ile(pary, "zrobione");
+  document.getElementById("ile-nie").textContent = ile(pary, "nie");
 }
 
 function konfetti(x, y) {
@@ -71,20 +73,26 @@ function konfetti(x, y) {
   }
 }
 
-function przycisk(k, pole, tekst) {
-  const b = el("button", { type: "button", "aria-pressed": String(!!postep[k]?.[pole]) }, tekst);
-  b.addEventListener("click", () => {
-    const stan = { ...postep[k], [pole]: !postep[k]?.[pole] };
-    postep[k] = stan;
-    b.setAttribute("aria-pressed", String(stan[pole]));
+function przyciski(k, artykul) {
+  const lista = [["zrobione", "Zrobione"], ["umiem", "Umiem"], ["pomoc", "Umiem z rozwiązaniem"], ["nie", "Nie umiem"]]
+    .map(([pole, tekst]) => el("button", { type: "button", "data-pole": pole }, tekst));
+  const pokaz = () => {
+    for (const b of lista) b.setAttribute("aria-pressed", String(!!postep[k]?.[b.dataset.pole]));
+    artykul.dataset.ocena = ocena(postep[k]);
+  };
+  for (const b of lista) b.addEventListener("click", () => {
+    const pole = b.dataset.pole;
+    postep[k] = przelacz(postep[k], pole);
+    pokaz();
     zapisz("postep", postep);
     odswiezPostep();
-    if (pole === "umiem" && stan.umiem) {
+    if (pole === "umiem" && postep[k].umiem) {
       const r = b.getBoundingClientRect();
       konfetti(r.x + r.width / 2, r.y);
     }
   });
-  return b;
+  pokaz();
+  return el("div", { class: "przyciski" }, ...lista);
 }
 
 async function karta(a, z) {
@@ -100,21 +108,23 @@ async function karta(a, z) {
   } else {
     rozw = el("p", { class: "brak" }, "Rozwiązanie jeszcze nie jest dodane.");
   }
-  return el("article", { class: "zadanie", style: `--h:${ODCIENIE[z.dzial]}` },
+  const artykul = el("article", { class: "zadanie", style: `--h:${ODCIENIE[z.dzial]}` },
     el("header", {}, el("h3", {}, `Zadanie ${z.nr}`), z.pkt ? el("span", { class: "tag" }, `${z.pkt} pkt`) : null, s.rozw ? el("span", { class: "tag ok" }, "z rozwiązaniem") : null),
     el("p", { class: "meta" }, el("a", { href: `#/arkusz/${a.id}` }, a.nazwa), ` · ${z.dzial} · ${z.typ}`),
     z.poza ? el("p", { class: "poza" }, "Poza obecnymi wymaganiami maturalnymi.") : null,
     tresc,
     pdfy(a),
     rozw,
-    el("div", { class: "przyciski" }, przycisk(k, "zrobione", "Zrobione"), przycisk(k, "umiem", "Umiem")),
   );
+  artykul.append(przyciski(k, artykul));
+  return artykul;
 }
 
-async function listaZadan(pary) {
+async function listaZadan(pary, priorytetNaGorze = true) {
   const widoczne = ukryjUmiem.checked ? pary.filter(({ a, z }) => !postep[klucz(a, z)]?.umiem) : pary;
-  // najpierw arkusze z rozwiązaniami, w obu grupach od najnowszych
-  const posortowane = [...widoczne].sort((x, y) => (y.a.rozwiazane > 0) - (x.a.rozwiazane > 0) || y.a.rok - x.a.rok);
+  // najpierw priorytety (poza widokiem arkusza), potem arkusze z rozwiązaniami, od najnowszych
+  const priorytet = ({ a, z }) => (priorytetNaGorze ? waga(postep[klucz(a, z)]) : 0);
+  const posortowane = [...widoczne].sort((x, y) => priorytet(x) - priorytet(y) || (y.a.rozwiazane > 0) - (x.a.rozwiazane > 0) || y.a.rok - x.a.rok);
   const karty = await Promise.all(posortowane.map(({ a, z }) => karta(a, z)));
   return karty.length ? el("div", { class: "zadania" }, ...karty) : el("p", { class: "pusto" }, "Nic tu nie zostało. Wszystko umiesz albo zakres jest pusty.");
 }
@@ -130,12 +140,15 @@ function kafel({ href, h, i, klasa = "" }, ...dzieci) {
 }
 
 function kafelStat(s, strona, i) {
-  return kafel({ href: adres(strona === "dzialy" ? "dzial" : "typ", s.nazwa), h: ODCIENIE[s.dzial], i },
+  const priorytet = ile(s.zadania, "nie");
+  const numer = strona === "dzialy" ? `${DZIALY.indexOf(s.nazwa) + 1}. ` : "";
+  return kafel({ href: adres(strona === "dzialy" ? "dzial" : "typ", s.nazwa), h: ODCIENIE[s.dzial], i, klasa: priorytet ? "priorytet" : "" },
     el("div", { class: "wiersz-gora" }, el("span", { class: "duzy" }, `${s.procent}%`), strona === "typy" && s.procent >= 70 ? el("span", { class: "tag hit" }, "pewniak") : null),
-    el("span", { class: "nazwa" }, s.nazwa),
+    el("span", { class: "nazwa" }, numer + s.nazwa),
+    priorytet ? el("div", {}, el("span", { class: "tag pilne" }, `priorytet: ${priorytet}`)) : null,
     el("small", {}, `w ${s.ile} z ${s.z} arkuszy · zadań: ${s.zadania.length}`),
     el("small", {}, `około ${s.udzial}% punktów arkusza`),
-    el("small", {}, `umiem ${ile(s.zadania, "umiem")} · zrobione ${ile(s.zadania, "zrobione")}`),
+    el("small", {}, `umiem ${ile(s.zadania, "umiem")} · z rozwiązaniem ${ile(s.zadania, "pomoc")} · zrobione ${ile(s.zadania, "zrobione")}`),
     tor(s.procent),
   );
 }
@@ -197,6 +210,18 @@ function stronaArkuszy(lista) {
   ];
 }
 
+function stronaDzialow(lista) {
+  const sortowanie = el("select", { "aria-label": "Kolejność działów" },
+    el("option", { value: "nauka" }, "Kolejność nauki (od podstaw)"),
+    el("option", { value: "punkty" }, "Najwięcej punktów na maturze"),
+    el("option", { value: "priorytet" }, "Najwięcej priorytetów"));
+  sortowanie.value = czytaj("dzialy", "nauka");
+  sortowanie.addEventListener("change", () => { zapisz("dzialy", sortowanie.value); odswiez(); });
+  const nauka = (x, y) => DZIALY.indexOf(x.nazwa) - DZIALY.indexOf(y.nazwa);
+  const porzadki = { nauka, punkty: (x, y) => y.udzial - x.udzial, priorytet: (x, y) => ile(y.zadania, "nie") - ile(x.zadania, "nie") || nauka(x, y) };
+  return [el("div", { class: "pasek-narzedzi" }, sortowanie), siatkaStat(statystyki(lista, "dzial").sort(porzadki[sortowanie.value] || nauka), "dzialy")];
+}
+
 const OPIS_PROCENTOW = "Procent mówi, w ilu arkuszach z wybranego zakresu było takie zadanie. To statystyka z przeszłości, nie gwarancja.";
 const wstecz = (href, tekst) => el("a", { class: "wstecz", href }, `← ${tekst}`);
 
@@ -205,10 +230,10 @@ async function zbuduj(strona, param) {
   if (strona === "arkusz") {
     const a = arkusze.find((x) => x.id === param);
     if (!a) return [el("p", { class: "pusto" }, "Nie ma takiego arkusza.")];
-    return [wstecz("#/arkusze", "Arkusze"), el("h1", {}, a.nazwa), pdfy(a), await listaZadan(a.zadania.map((z) => ({ a, z })))];
+    return [wstecz("#/arkusze", "Arkusze"), el("h1", {}, a.nazwa), pdfy(a), await listaZadan(a.zadania.map((z) => ({ a, z })), false)];
   }
   if (strona === "dzialy") {
-    return [el("h1", {}, "Działy"), el("p", { class: "podtytul" }, OPIS_PROCENTOW), siatkaStat(statystyki(lista, "dzial").sort((x, y) => y.udzial - x.udzial), "dzialy")];
+    return [el("h1", {}, "Działy"), el("p", { class: "podtytul" }, OPIS_PROCENTOW), ...stronaDzialow(lista)];
   }
   if (strona === "dzial") {
     const typy = statystyki(lista, "typ").filter((s) => s.dzial === param);

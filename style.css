@@ -106,12 +106,21 @@ summary:hover { transform: translateY(-2px); filter: brightness(1.08); }
 .rule, .wynik { border-radius: 14px; padding: 2px 16px; margin: 14px 0; border: 1px solid; }
 .rule { border-color: #6d5efc40; background: #6d5efc12; }
 .wynik { border-color: #12a66a55; background: #12a66a16; }
-.przyciski { display: flex; gap: 10px; margin-top: 16px; }
-.przyciski button { flex: 1; font: inherit; font-weight: 650; color: inherit; background: none; border: 1.5px solid var(--linia); border-radius: 12px; padding: 9px; cursor: pointer; transition: transform .12s, background .25s, border-color .25s, color .25s; }
+.przyciski { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 16px; }
+.przyciski button { font: inherit; font-weight: 650; color: inherit; background: none; border: 1.5px solid var(--linia); border-radius: 12px; padding: 9px; cursor: pointer; transition: transform .12s, background .25s, border-color .25s, color .25s; }
 .przyciski button:hover { border-color: var(--ok); }
 .przyciski button:active { transform: scale(.96); }
 .przyciski button[aria-pressed="true"] { background: var(--ok); border-color: var(--ok); color: #fff; }
 .przyciski button[aria-pressed="true"]::before { content: "✓ "; }
+.przyciski button[data-pole="pomoc"][aria-pressed="true"] { background: #b86e00; border-color: #b86e00; }
+.przyciski button[data-pole="nie"][aria-pressed="true"] { background: #d02b3f; border-color: #d02b3f; }
+.zadanie[data-ocena="pomoc"] { border: 2px solid #e8930c; border-left-width: 8px; }
+.zadanie[data-ocena="nie"] { border: 3px solid #e5354b; border-left-width: 10px; box-shadow: 0 0 0 4px #e5354b33, var(--cien); }
+.zadanie[data-ocena="nie"]::before, .zadanie[data-ocena="pomoc"]::before { display: block; width: fit-content; margin-bottom: 10px; border-radius: 99px; padding: 4px 12px; font-size: .8rem; font-weight: 750; color: #fff; }
+.zadanie[data-ocena="nie"]::before { content: "PRIORYTET: nie umiem"; background: #d02b3f; }
+.zadanie[data-ocena="pomoc"]::before { content: "Do powtórki"; background: #b86e00; }
+.tag.pilne { background: #d02b3f; color: #fff; }
+.kafel.priorytet { border: 2px solid #e5354b; }
 .wstecz { display: inline-block; margin-bottom: 10px; text-decoration: none; font-weight: 600; }
 .pusto, .ladowanie { color: var(--szary); padding: 30px 0; }
 mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
@@ -132,6 +141,7 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: 6
   .siatka.szeroka { grid-template-columns: 1fr; }
   .kafel { padding: 14px; }
   .zadanie { padding: 14px; }
+  .przyciski { grid-template-columns: repeat(2, 1fr); gap: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

@@ -29,4 +29,17 @@ function statystyki(arkusze, pole) {
     .sort((x, y) => y.procent - x.procent || y.zadania.length - x.zadania.length || x.nazwa.localeCompare(y.nazwa, "pl"));
 }
 
-if (typeof module !== "undefined") module.exports = { FILTRY, filtruj, statystyki };
+// Oceny zadania wykluczają się nawzajem; "zrobione" jest niezależne.
+const OCENY = ["umiem", "pomoc", "nie"];
+
+function przelacz(stan, pole) {
+  const nowy = { ...stan, [pole]: !stan?.[pole] };
+  if (nowy[pole] && OCENY.includes(pole)) for (const inna of OCENY) if (inna !== pole) nowy[inna] = false;
+  return nowy;
+}
+
+const ocena = (stan) => OCENY.find((o) => stan?.[o]) || "";
+// mniejsza liczba = wyżej na liście: nie umiem, z rozwiązaniem, nieocenione, umiem
+const waga = (stan) => ({ nie: 0, pomoc: 1, "": 2, umiem: 3 })[ocena(stan)];
+
+if (typeof module !== "undefined") module.exports = { FILTRY, filtruj, statystyki, przelacz, ocena, waga };
