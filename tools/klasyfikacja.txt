@@ -1,0 +1,73 @@
+# nr_arkusza_w_indeksie: kod typu dla kolejnych zadań (rosnąco po numerze). Kody w buduj.py.
+0: La Kk Ap Ln Pd Kw Cs Cm Pc Tr Rp Sp Ao Ao
+1: Cs Ap La Tt Ag Kk Ap Ln Pd Kw Cm Pc Tr Rp Sp Ao
+2: Ag Kp Ln Pd Rm Cm Tr So Gp Rp Pc Ao Ao
+3: Ap Cs Rm La Cr Kp Ln Pd Cm Tr So Gp Rp Pc Ao
+4: Kb La Kk Pd Rp Tr Po Rw Cm So Go Ao Ao
+5: Lw Fk Fp Ag Kw La Pd Rp Tr Po Rw Cm So Go Ao
+6: Fl Ln Pt Kb Rm Cs Pc Go Tr So Rp Ao Ao
+7: Rw Fw Tt Ag Pt Ln Pd Kb Rm Cs Go Tr So Rp Ao
+9: Fl Pd Sb La Kw Rm Go Ag Tr Cm Rp Pt Ao Ao
+10: Fl Ag Ap Kb Ln Pd Cs Po Tr Sg Gp Rp Ao Ao
+11: La Lw Po Ap Ag Kb Ln Pd Cs Po Tr Sg Gp Rp Ao
+12: Fl Ag Kw Ap La Kk Cm Pd Pc Tr Go Rp Ao Ao
+13: Gp Rm Fw Ag Rw La Pd Kk Ap Kp Cm Tr Pt Go Rp Ao
+15: La Kk Kb Ap Ln Pd Cs Tr Go Rp Cm Pc Ao
+16: La Pt Rw Fw Ag Ap Ln Pd Cs Tr Kp Rp Pc Ao Go
+17: Fl Kb Ap Ln Pd Tr Sg Pc Rm Cs Rp La Ao Gp
+18: Ag Gw Po Kk Rw Ln Pd Kw Ap Rm Cs Tr Pc Sg Rp Ao
+19: La Fw Fp Ln Kb Tr Pd Ao Rf Rp So Pc Gp
+22: La Ag Gw Pt Kp Ln Kk Rf Pd Cs Tr Sg Rp Go Ao
+23: La Ap Tt Kw Ag Ln Rm Pd Rw Cm Tr Rp Sg Gp Ao
+24: La Ap Cs Rp Ld Ao Ao Tr Pc Gp So Kb
+26: Lw Ag Gw Fw Rw La Pd Tr Gp Sg Kk Rp Ap Pc Ao
+27: Tt Fw Rw Rm Ag La Rf Pd Kp Go Rp Tr Pt Ao Ao
+28: La Kw Ap Cs Kk Ln Tr Pd Pc Rw Sg Ca Gp Rp Ao
+30: Rw Ag Ap Lw Cs Cr Pd Ld Tr La Rp Gp Kk Pc Ao
+31: Rw Ag Kw Lw Pt Fp Po Ln Tr Cm Rp Go Kk So Ao
+32: Rf Fp Ln Po Cm Tr Rp Pt Go Ao Kk So
+33: La Go Lw Rm Ap Pd Tt Rw Kp Cg Cs Pc Gp Rp Ao
+37: Ru Gp Rw Cs Kp Kk Ap Pd Ld Po So Rp Gp Tr Ao
+38: La Tt Fw Kp Ag Kk Ap Ln Pd Pt Go Cm Rw Tr Ao
+39: Fw Ln Pd Cm Go Rw Tr Pt Rp Kp So
+40: La Lw Cr Tr Ag Rw Kk Pd Pt Kp Tt Gw Fl Gp Ru Ao
+41: La Go Lw Rm Ap Pd Tt Rw Kp Cg Cs Pc Gp Rp Ao
+42: La Rm La Ag Fw Ap Pd Ld Kp Sb Tr Rp Cg Go Ao
+43: Rm Cm Pc Kp Pd Ld Tr Rw Rp Go So
+44: Fp Ap Ag Fw Go Pt Pt Ln La Tr Kp So Rp Go Gp
+45: Rm La Gw Ap Cs Fk Ln Pd Kk Cm Tr Gp Rp Pc Ao
+46: Lw Ag Po Gw Rw Ap Ln Pd Sb Tr Kp Rp Go Cm Ao
+47: Rm Rw Rp Cm Ln Pd Kk Kw Pt Sg Go
+48: La Cr Rw Tt Go Lw Ag Fk Cs Tr Rp Ln Kw Po Gw Sp Ao
+49: Fl Tt Pt So Ag Cs Kp Ln Rm Cr Sp Fw Tn Pt Kk Gp Ao
+50: Lw Rw Fw Ap Ag Kp Cs Ln Pd Fw Tn Rp Go Kk So Ao
+51: La Rw Tr Cm Pc Gp Ld So Po Kp Kk
+52: Rm Cr Rw La Kk Ag Cs Pt Rw Tr Ap Kp Pc Gw Rp Sp
+53: Cr Fw Ap Tt Fw Rf Go La Po Tr Po Pc Kk So Rp Ao
+54: Rm Fw Lw Tr Gp Ag Fk Ln Pd Pc Kw Ap Rp So Rw Ao
+55: La Rw Rp Cm Tr Rm Pc Pt Go So Kp
+56: Ap Ag La Tt Go Rw Ag Cs Kk Tt Ld Pt Fl Ap Kp Fk Sp Ao
+57: Rw Go Ap Tt Fk Lw Pt Ag Ap Ap Tr Cs Ln Tt Pd Kw Go Ao
+58: Kw Cs La Go Tt Rm Ag Ap La Pd Ln Kp Go Ap So Pd Kk Ao
+59: Fw Rp Tr Ln Po Pd Cs Go So Rp Kp
+60: Rm Pd Kk Tr Cm Rp Go Rw Pt So Kp Fl
+61: Tr Pd Fw Rm Cm So Rw Fw Kp Gp Ln Pc
+62: Rm Rw Tt Rp Ca Ln Go Pc Kk Ao So Kp
+63: Ld Rw Tr Rp Cm Ao Ln Kk Pc So Kp
+64: Rm Rp Cm Tr Pt Rw Pt Gp Pc Ao Kp So
+65: Ld Ln Rp Tr Cg Pt Go Ao Kk Pd So Kp
+66: Tr Rm Gp Rp Fp Ln Sg Po Kp Gp Cm
+67: Rm Tr Ao Rw Cm Rp Gp Gp Pd Kp So
+68: Ld Cr Cg Rp Pd Sg Gw Ap La Tn Kp
+69: Fw Rw Fl Ca La Fl Cs Pd Go Kp So
+70: Fl Rm Ln Kp Fw La Rp Pc Go Cg So
+71: Rw Rm Rp Tr Fl Cm Gp Gw Fl Kp So Pt
+72: Ao Fl Rw Go Fw Ru Pc Sg Pt Cg Kp
+73: Gp Fw Fl Pt Ag Rw Tr So Kk Cr Cg
+74: Rm Fl Sb Pt Gp Kp Ru Tt Rw Pc Ca
+75: Fw Cm Fl Pt Fw Gp Tr Ap Kp Cr Rf Po
+76: Lz Cr Tt Ks Pt Pc Ao Cs Fl Ap
+77: Rp Ru La Cs Tr Kp Ap Gp So Lz
+78: Fk Rw Fw Kp Cs Tr Pt Po Lz
+79: Fl Tr Kb Ag Pd Sp Lw Gp Rp
+80: Rw Pt Tr Cr Ap Fk Go Sb Kb

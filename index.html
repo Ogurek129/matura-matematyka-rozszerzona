@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matura z matematyki rozszerzonej</title>
+<link rel="stylesheet" href="style.css">
+<script>window.MathJax = { svg: { fontCache: "global" } };</script>
+<script src="vendor/tex-svg.js" defer></script>
+<script src="logika.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#/arkusze">Arkusze</a>
+    <a href="#/dzialy">Działy</a>
+    <a href="#/pewniaczki">Pewniaczki</a>
+  </nav>
+  <div class="opcje">
+    <label>Zakres
+      <select id="filtr">
+        <option value="2023">Obecna formuła (od 2023)</option>
+        <option value="2015">Od 2015</option>
+        <option value="all">Wszystkie (od 2005)</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="ukryj"> Ukryj te, które umiem</label>
+  </div>
+</header>
+<main id="widok">Wczytywanie…</main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+// node tools/test.js — sprawdza statystyki, filtr i spójność danych w data/
+const assert = require("assert");
+const fs = require("fs");
+const path = require("path");
+const { filtruj, statystyki } = require("../logika.js");
+
+const z = (nr, dzial, typ) => ({ nr, dzial, typ });
+const probka = [
+  { id: "a", formula: "2023", zadania: [z("1", "Ciągi", "t1"), z("2", "Ciągi", "t1")] },
+  { id: "b", formula: "2015", zadania: [z("1", "Funkcje", "t2")] },
+  { id: "c", formula: "2005", zadania: [] }, // tylko PDF: nie zaniża procentów
+];
+assert.deepStrictEqual(filtruj(probka, "2023").map((a) => a.id), ["a"]);
+assert.deepStrictEqual(filtruj(probka, "2015").map((a) => a.id), ["a", "b"]);
+assert.strictEqual(filtruj(probka, "all").length, 3);
+assert.deepStrictEqual(statystyki(probka, "dzial").map((s) => [s.nazwa, s.procent, s.zadania.length]), [["Ciągi", 50, 2], ["Funkcje", 50, 1]]);
+
+const data = path.join(__dirname, "..", "data");
+if (fs.existsSync(path.join(data, "index.json"))) {
+  const index = JSON.parse(fs.readFileSync(path.join(data, "index.json"), "utf8"));
+  const ids = new Set();
+  for (const a of index) {
+    assert(!ids.has(a.id), `powtórzone id ${a.id}`);
+    ids.add(a.id);
+    assert(["2023", "2015", "2005"].includes(a.formula), `${a.id}: formula`);
+    assert(a.pdf.length, `${a.id}: brak PDF`);
+    const nry = new Set(a.zadania.map((x) => x.nr));
+    assert.strictEqual(nry.size, a.zadania.length, `${a.id}: powtórzone numery zadań`);
+    for (const x of a.zadania) assert(x.dzial && x.typ, `${a.id} zad. ${x.nr}: brak działu lub typu`);
+    const plik = path.join(data, `${a.id}.json`);
+    const s = fs.existsSync(plik) ? JSON.parse(fs.readFileSync(plik, "utf8")) : {};
+    for (const [nr, v] of Object.entries(s)) {
+      assert(nry.has(nr), `${a.id}: rozwiązanie do nieznanego zadania ${nr}`);
+      assert(v.tresc && v.rozw, `${a.id} zad. ${nr}: brak treści lub rozwiązania`);
+      for (const pole of [v.tresc, v.rozw]) {
+        assert.strictEqual((pole.match(/\\\(/g) || []).length, (pole.match(/\\\)/g) || []).length, `${a.id} zad. ${nr}: niedomknięty \\(`);
+        assert.strictEqual((pole.match(/\\\[/g) || []).length, (pole.match(/\\\]/g) || []).length, `${a.id} zad. ${nr}: niedomknięty \\[`);
+        assert(!/[\u0000-\u0008\u000b\u000c]|\t(?=ext|imes|frac)/.test(pole), `${a.id} zad. ${nr}: zgubiony backslash w LaTeX`);
+      }
+    }
+    assert.strictEqual(a.rozwiazane, Object.keys(s).length, `${a.id}: licznik rozwiązanych`);
+  }
+  console.log(`arkuszy ${index.length}, zadań ${index.reduce((n, a) => n + a.zadania.length, 0)}, z rozwiązaniem ${index.reduce((n, a) => n + a.rozwiazane, 0)}`);
+}
+console.log("OK");
