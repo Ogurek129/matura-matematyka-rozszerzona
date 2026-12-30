@@ -279,3 +279,248 @@ def _():
     r, v = minimum(lambda r: -pi * r * r * sq((2 - r) ** 2 - r * r) / 3, 0, 1)
     bliskie(r, 0.8, 1e-5)
     bliskie(-v, 32 * sq(5) * pi / 375)
+
+
+# --- próbna grudzień 2014
+@sprawdza("probna-2014-grudzien#1")
+def _():
+    takie_same([b for b in range(-9, 10) if 2 * (-1) ** 3 - b - 1 == 0], [-3])
+
+
+@sprawdza("probna-2014-grudzien#2")
+def _():
+    d = [2, 2, 0, 4 / sq(2)]  # odległości (-2,2) od x=0, y=0, y=-x, y=x
+    assert [x < 2 for x in d] == [False, False, True, False]
+
+
+@sprawdza("probna-2014-grudzien#3")
+def _():
+    f = lambda x: x**5 + 5 * x - 1
+    assert all(f((i + 1) / 10) > f(i / 10) for i in range(-50, 50))
+
+
+@sprawdza("probna-2014-grudzien#4")
+def _():
+    s, c, t = math.sin, math.cos, math.tan
+    x = [pi / 2 + (i / 1000) * pi / 4 for i in range(1, 1000)]
+    w = [all(t(v) > s(v) for v in x), all(c(v) > s(v) for v in x), all(c(v) > t(v) for v in x), all(t(v) > c(v) for v in x)]
+    assert w == [False, False, True, False]
+
+
+@sprawdza("probna-2014-grudzien#5")
+def _():
+    takie_same(zera(lambda x: 3 ** (x - 2) - 0.3, -20, 20), [2 + math.log(0.3, 3)])
+
+
+@sprawdza("probna-2014-grudzien#6")
+def _():
+    b = -2 + sq(11)
+    a = b + 4
+    bliskie(a * b, 7)
+    bliskie(a**3 * b + a * b**3, 210)
+
+
+@sprawdza("probna-2014-grudzien#7")
+def _():
+    bliskie(math.sin(2 * math.atan(3 / 5)), 15 / 17)
+
+
+@sprawdza("probna-2014-grudzien#8")
+def _():
+    n = 10**7
+    bliskie(n**2 / (n + 2) - (n + 2) ** 2 / (n + 444), 438, 0.05)
+
+
+@sprawdza("probna-2014-grudzien#9")
+def _():
+    bliskie(pochodna(lambda x: x * x / (x - 4), 12), 0.75, 1e-5)
+
+
+@sprawdza("probna-2014-grudzien#10")
+def _():
+    takie_same(zera(lambda x: 4 * x**3 - 4, -5, 5), [1])
+    assert 4 * 1 - 3 == 1
+
+
+@sprawdza("probna-2014-grudzien#11")
+def _():
+    pkt = {k * pi / 2 for k in range(0, 5)} | {pi / 6 + k * pi / 3 for k in range(6)}
+    f = lambda x: math.sin(5 * x) - math.sin(x)
+    for p in pkt:
+        bliskie(f(p), 0, 1e-9)
+    for i in range(0, 200000):
+        x = i / 200000 * 2 * pi
+        assert abs(f(x)) > 1e-6 or min(abs(x - p) for p in pkt | {2 * pi}) < 1e-3, x
+
+
+@sprawdza("probna-2014-grudzien#12")
+def _():
+    bliskie(sum(pi / 4**n for n in range(1, 60)), pi / 3)
+
+
+@sprawdza("probna-2014-grudzien#13")
+def _():
+    f = lambda a: a / (2 + a**3)
+    assert all(f(1 + (i + 1) / 100) < f(1 + i / 100) for i in range(2000))
+
+
+@sprawdza("probna-2014-grudzien#14")
+def _():
+    for _i in range(5000):
+        a, b = random.uniform(0.01, 3.1), random.uniform(0.01, 3.1)
+        g = pi - a - b
+        if g > 0 and math.sin(a) ** 2 + math.sin(b) ** 2 < math.sin(g) ** 2 - 1e-12:
+            assert math.cos(g) < 0
+
+
+@sprawdza("probna-2014-grudzien#15")
+def _():
+    A, B, E = (0, 0), (10, 0), (10, 3)
+    fx = 10 - 3 * 3 / 10  # F=(fx,6), EF prostopadłe do AE
+    F = (fx, 6)
+    bliskie(il(minus(A, E), minus(F, E)), 0)
+    bliskie(kat(A, B, E), kat(A, E, F))
+
+
+@sprawdza("probna-2014-grudzien#16")
+def _():
+    r = list(itertools.product(range(1, 7), repeat=3))
+    B = [x for x in r if 6 in x]
+    bliskie(sum(1 in x for x in B) / len(B), 30 / 91)
+
+
+@sprawdza("probna-2014-grudzien#17")
+def _():
+    for r in (1, 9):
+        bliskie(math.dist((r, r), (3, 1)), r + 1)
+    takie_same(zera(lambda r: math.dist((r, r), (3, 1)) - r - 1, 0.01, 50), [1, 9])
+
+
+@sprawdza("probna-2014-grudzien#18")
+def _():
+    x, v = minimum(lambda x: -(4 + x) * sq(16 - x * x), 0, 4)
+    bliskie(x, 2, 1e-5)
+    bliskie(-v, 12 * sq(3))
+
+
+# --- przykładowy arkusz CKE 2015
+P = "2015-przykladowy-arkusz-cke#"
+
+
+@sprawdza(P + "1")
+def _():
+    s = sum((1 / 5 if k <= 2 else 3 / 5) / 6 for k in range(1, 7))
+    bliskie(s, 7 / 15)
+
+
+@sprawdza(P + "2")
+def _():
+    bliskie(sum(3 / sq(2) ** n for n in range(1, 120)), 3 / (sq(2) - 1))
+
+
+@sprawdza(P + "3")
+def _():
+    bliskie(665 * 3 - 92 / 3 + 152 / 3, 2015)
+
+
+@sprawdza(P + "4")
+def _():
+    assert math.dist((0, 1), (1, 0)) < 5 - 3
+
+
+@sprawdza(P + "5")
+def _():
+    for a in (0.3, 1.7, 4.0):
+        bliskie(math.sin(a) + math.sin(3 * a), 2 * math.sin(2 * a) * math.cos(a))
+
+
+@sprawdza(P + "6")
+def _():
+    assert min(x for x in range(-1000, 1000) if 2 * abs(x + 57) == abs(x - 39)) == -153
+
+
+@sprawdza(P + "7")
+def _():
+    n = 10**8
+    bliskie((3 * n * n - 5 * n + 2) / ((8 * n + 7) * (n + 4)), 0.375, 1e-6)
+
+
+@sprawdza(P + "8")
+def _():
+    bliskie(pochodna(lambda x: (x - 8) / (x * x + 6), 0.5), 0.352, 1e-6)
+
+
+@sprawdza(P + "9")
+def _():
+    bliskie(math.log(27**0.25, 3) - math.log(math.log(3 ** (1 / 9), 3), 3), 2.75)
+
+
+@sprawdza(P + "10")
+def _():
+    O = lambda k: (math.sin(2 * pi * k / 24), math.cos(2 * pi * k / 24))
+    P11, P22, P1, P16 = O(11), O(22), O(1), O(16)
+    u, v = minus(P22, P11), minus(P16, P1)
+    w = minus(P1, P11)
+    t = (w[0] * v[1] - w[1] * v[0]) / (u[0] * v[1] - u[1] * v[0])
+    A = (P11[0] + t * u[0], P11[1] + t * u[1])
+    bliskie(kat(A, P16, P11), 60)
+
+
+@sprawdza(P + "11")
+def _():
+    for _i in range(20000):
+        x, m = random.uniform(-9, 9), random.uniform(-9, 9)
+        assert 20 * x * x - 24 * m * x + 18 * m * m >= 4 * x + 12 * m - 5 - 1e-9
+
+
+@sprawdza(P + "12")
+def _():
+    p = [comb(6, k) / 64 for k in range(7)]
+    bliskie((p[3] + p[5]) / sum(p[2:]), 26 / 57)
+
+
+@sprawdza(P + "13")
+def _():
+    siatka(lambda m: abs(2 * m + 3) / sq(m * m + 1) < 3, lambda m: m < 0 or m > 2.4, -10, 10, [0, 2.4], 2000)
+
+
+@sprawdza(P + "14")
+def _():
+    bliskie(pochodna(lambda x: x * x + 1, 3), 6, 1e-5)
+    assert 6 * 3 - 8 == 10
+
+
+@sprawdza(P + "15")
+def _():
+    a, al = 2.0, 1.2
+    S = (0, 0, a * sq(math.tan(al) ** 2 - 1) / 2)
+    A, B = (-1, -1, 0), (1, -1, 0)
+    u, v = minus(S, A), minus(B, A)
+    bliskie(math.acos(il(u, v) / math.hypot(*u) / math.hypot(*v)), al)
+    bliskie(a * a * S[2] / 3, a**3 * sq(math.tan(al) ** 2 - 1) / 6)
+
+
+@sprawdza(P + "16")
+def _():
+    A, B, C = (0, 0), (60, 0), (10, 22)
+    M, L = (20, 0), (2.5, 5.5)
+    u, v = minus(L, B), minus(M, C)
+    w = minus(C, B)
+    t = (w[0] * v[1] - w[1] * v[0]) / (u[0] * v[1] - u[1] * v[0])
+    S = (B[0] + t * u[0], B[1] + t * u[1])
+    for trojkat, pole in (((A, B, C), 660), ((A, M, S), 40), ((A, L, S), 45), ((B, M, S), 80), ((C, L, S), 135)):
+        bliskie(pole_wielokata(list(trojkat)), pole)
+
+
+@sprawdza(P + "17")
+def _():
+    # rozmieszczenia czterech "jedności" na 100 cyfrach, co najmniej jedna na pierwszej
+    s = sum(1 for c in itertools.combinations_with_replacement(range(100), 4) if 0 in c)
+    assert s == 171700
+
+
+@sprawdza(P + "18")
+def _():
+    x, v = minimum(lambda x: -x * (80 - 2 * x) * (50 - 2 * x), 0, 25)
+    bliskie(x, 10, 1e-5)
+    bliskie(-v, 18000)
