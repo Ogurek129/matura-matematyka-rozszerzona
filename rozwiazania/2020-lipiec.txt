@@ -1,0 +1,149 @@
+=== 1
+<p>\(W(x)=x^3-x^2-x-2\) jest podzielny przez: A. \(x+2\), B. \(x+1\), C. \(x-1\), D. \(x-2\).</p>
+--- rozw
+<div class="rule"><p><b>Twierdzenie Bézouta:</b> \((x-a)\) dzieli \(W\) gdy \(W(a)=0\).</p></div>
+<h4>Krok 1</h4>
+\[W(2)=8-4-2-2=0\]
+<div class="wynik"><p><b>Odpowiedź: D</b>.</p></div>
+
+=== 2
+<p>\(\displaystyle\lim_{x\to+\infty}\left(\frac{x^3+8}{x^2-4}-x\right)\) to: A. \(-\infty\), B. \(+\infty\), C. \(0\), D. \(-2\).</p>
+--- rozw
+<div class="rule"><p>\(a^3+b^3=(a+b)(a^2-ab+b^2)\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{x^2-2x+4}{x-2}-x=\frac{4}{x-2}\to0\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 3
+<p>\(f(x)=\dfrac{3x+1}{x^2+1}\). Pochodna to: A. \(\frac3{2x}\), B. \(\frac{-3x^2-2x+3}{2x}\), C. \(\frac{-3x^2-2x+3}{(x^2+1)^2}\), D. \(\frac{9x^2+2x+3}{(x^2+1)^2}\).</p>
+--- rozw
+<div class="rule"><p>\(\left(\frac uv\right)'=\dfrac{u'v-uv'}{v^2}\).</p></div>
+<h4>Krok 1</h4>
+\[f'=\frac{3(x^2+1)-(3x+1)\cdot2x}{(x^2+1)^2}=\frac{-3x^2-2x+3}{(x^2+1)^2}\]
+<div class="wynik"><p><b>Odpowiedź: C</b>.</p></div>
+
+=== 4
+<p>\(\dfrac1{\sqrt3+\sqrt2+1}\) to: A. \(\sqrt3+\sqrt2-1\), B. \(\frac{2+\sqrt2-\sqrt6}4\), C. \(\frac14\), D. \(\frac{\sqrt3+\sqrt2-1}6\).</p>
+--- rozw
+<div class="rule"><p>Usuwanie niewymierności: \((a+b)(a-b)=a^2-b^2\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{(\sqrt2+1)-\sqrt3}{(\sqrt2+1)^2-3}=\frac{\sqrt2+1-\sqrt3}{2\sqrt2}=\frac{2+\sqrt2-\sqrt6}4\]
+<div class="wynik"><p><b>Odpowiedź: B</b>.</p></div>
+
+=== 5
+<p>Suma nieskończonego ciągu geometrycznego to \(2\), a suma kwadratów wyrazów to \(3\). Oblicz iloraz; podaj cyfrę jedności, dziesiątych i setnych.</p>
+--- rozw
+<div class="rule"><p>Kwadraty wyrazów tworzą ciąg geometryczny o ilorazie \(q^2\).</p></div>
+<h4>Krok 1</h4>
+\[\frac{a}{1-q}=2,\qquad\frac{a^2}{1-q^2}=3\]
+<h4>Krok 2</h4>
+\[\frac{4(1-q)^2}{(1-q)(1+q)}=3\ \Rightarrow\ 4(1-q)=3(1+q)\ \Rightarrow\ q=\tfrac17\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\frac17\approx0{,}14\), cyfry \(0,1,4\).</p></div>
+
+=== 6
+<p>\(a_1=2\), \(a_n=3a_{n+1}+n^2\). Oblicz \(a_1+a_2+a_3\).</p>
+--- rozw
+<div class="rule"><p>Z wzoru rekurencyjnego wyliczamy kolejny wyraz: \(a_{n+1}=\dfrac{a_n-n^2}3\).</p></div>
+<h4>Krok 1</h4>
+\[a_2=\frac{2-1}3=\frac13,\qquad a_3=\frac{\frac13-4}{3}=-\frac{11}9\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(2+\frac13-\frac{11}9=\dfrac{10}9\).</p></div>
+
+=== 7
+<p>Czworokąt wypukły \(ABCD\). Wykaż, że jeżeli \(\angle ADB=\angle ACB\), to \(\angle BAC=\angle BDC\).</p>
+--- rozw
+<div class="rule"><p>Jeśli dwa punkty po tej samej stronie odcinka widzą go pod równymi kątami, to cztery punkty leżą na okręgu. Kąty wpisane na tym samym łuku są równe.</p></div>
+<h4>Krok 1</h4>
+<p>\(C\) i \(D\) leżą po tej samej stronie \(AB\) i widzą \(AB\) pod równymi kątami, więc \(A,B,C,D\) leżą na jednym okręgu.</p>
+<h4>Krok 2</h4>
+<div class="wynik"><p>Kąty \(BAC\) i \(BDC\) są wpisane i oparte na łuku \(BC\), więc są równe. Co kończy dowód.</p></div>
+
+=== 8
+<p>Wykaż, że dla nieparzystych \(n\) liczba \(n^5-3n^4-n+3\) dzieli się przez \(16\).</p>
+--- rozw
+<div class="rule"><p>Rozkład przez grupowanie.</p></div>
+<h4>Krok 1</h4>
+\[n^4(n-3)-(n-3)=(n-3)(n-1)(n+1)(n^2+1)\]
+<h4>Krok 2. n = 2k+1</h4>
+\[(2k-2)\cdot2k\cdot(2k+2)\cdot(4k^2+4k+2)=16(k-1)k(k+1)(2k^2+2k+1)\]
+<div class="wynik"><p>Liczba dzieli się przez \(16\). Co kończy dowód.</p></div>
+
+=== 9
+<p>Rozwiąż \(4\sin^3x+\sin2x=2\sin^2x(2\cos x+1)\).</p>
+--- rozw
+<div class="rule"><p>\(\sin2x=2\sin x\cos x\); wyłączamy wspólny czynnik.</p></div>
+<h4>Krok 1</h4>
+\[2\sin x\left(2\sin^2x+\cos x-2\sin x\cos x-\sin x\right)=0\]
+<h4>Krok 2. Grupowanie w nawiasie</h4>
+\[2\sin x(\sin x-\cos x)-(\sin x-\cos x)=(\sin x-\cos x)(2\sin x-1)\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(x=k\pi\), \(x=\dfrac\pi4+k\pi\), \(x=\dfrac\pi6+2k\pi\), \(x=\dfrac{5\pi}6+2k\pi\).</p></div>
+
+=== 10
+<p>\(a,b,N\gt1\), \(\log_{a^2b}N=\dfrac3{20}(\log_aN+\log_bN)\). Wyznacz wszystkie wartości \(\log_ab\).</p>
+--- rozw
+<div class="rule"><p>\(\log_cN=\dfrac{\ln N}{\ln c}\).</p></div>
+<h4>Krok 1</h4>
+<p>\(t=\log_ab\). Dzieląc przez \(\log_aN\ne0\):</p>
+\[\frac1{2+t}=\frac3{20}\left(1+\frac1t\right)\]
+<h4>Krok 2</h4>
+\[20t=3(t+1)(t+2)\ \Rightarrow\ 3t^2-11t+6=0\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\log_ab\in\left\{\dfrac23,\,3\right\}\).</p></div>
+
+=== 11
+<p>Dla jakich \(m\) nierówność \((m^2+4m-5)x^2+2x\gt2mx-2\) jest prawdziwa dla każdego \(x\)?</p>
+--- rozw
+<div class="rule"><p>\(ax^2+bx+c\gt0\) zawsze, gdy \(a\gt0\) i \(\Delta\lt0\), albo \(a=b=0\) i \(c\gt0\).</p></div>
+<h4>Krok 1. a = 0</h4>
+<p>\(m=1\): \(2\gt0\) – prawda. \(m=-5\): \(12x+2\gt0\) – nie zawsze.</p>
+<h4>Krok 2. a ≠ 0</h4>
+<p>\(a=(m+5)(m-1)\gt0\). \(\Delta=-4(m-1)(m+11)\lt0\) daje \(m\lt-11\) lub \(m\gt1\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(m\in(-\infty,-11)\cup\langle1,\infty)\).</p></div>
+
+=== 12
+<p>\(A=(-2,6)\) jest wierzchołkiem rombu o polu \(82{,}5\), przekątna \(BD\) leży na \(2x-y-5=0\). Wyznacz pozostałe wierzchołki.</p>
+--- rozw
+<div class="rule"><p>Przekątne rombu są prostopadłe i dzielą się na połowy; \(P=\frac{d_1d_2}2\).</p></div>
+<h4>Krok 1. Środek O</h4>
+<p>Rzut \(A\) na prostą: \((-2+2t,\,6-t)\), warunek \(2(-2+2t)-(6-t)-5=0\) daje \(t=3\): \(O=(4,3)\).</p>
+<h4>Krok 2. C</h4>
+<p>\(C=2O-A=(10,0)\), \(|AC|=6\sqrt5\).</p>
+<h4>Krok 3. Druga przekątna</h4>
+\[|BD|=\frac{165}{6\sqrt5}=\frac{55}{2\sqrt5},\qquad|OB|=\frac{55}{4\sqrt5}\]
+<h4>Krok 4</h4>
+<p>Wektor kierunkowy \([1,2]\) ma długość \(\sqrt5\), więc przesuwamy o \(\pm\frac{11}4[1,2]\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(B,D=\left(\dfrac{27}4,\dfrac{17}2\right),\left(\dfrac54,-\dfrac52\right)\), \(C=(10,0)\).</p></div>
+
+=== 13
+<p>Ile jest liczb siedmiocyfrowych o iloczynie cyfr \(28\)?</p>
+--- rozw
+<div class="rule"><p>\(28=2\cdot2\cdot7\); pozostałe cyfry to jedynki.</p></div>
+<h4>Krok 1. Cyfry 7, 4 i pięć jedynek</h4>
+\[7\cdot6=42\]
+<h4>Krok 2. Cyfry 7, 2, 2 i cztery jedynki</h4>
+\[7\cdot\binom62=105\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(147\).</p></div>
+
+=== 14
+<p>Romb \(ABCD\). Przez \(B\) i \(D\) poprowadzono równoległe proste przecinające \(CD\) i \(AB\) w \(M\) i \(N\); dzielą romb na trzy figury o równych polach, \(|MB|=|ND|=|BD|\). Oblicz cosinus kąta ostrego.</p>
+<img src="data/img/2020-lipiec-14.png" alt="Romb z dwiema równoległymi prostymi">
+--- rozw
+<div class="rule"><p>W trójkącie równoramiennym wysokość dzieli podstawę na połowy.</p></div>
+<h4>Krok 1. Punkt N</h4>
+<p>Bok \(a\), wysokość rombu \(h\). \(P_{AND}=\frac12|AN|h=\frac13ah\), więc \(|AN|=\frac23a\), \(|NB|=\frac a3\).</p>
+<h4>Krok 2. Trójkąt NBD</h4>
+<p>\(|DN|=|DB|\), więc rzut \(D\) na \(AB\) to środek \(NB\): leży w odległości \(\frac23a+\frac16a=\frac56a\) od \(A\).</p>
+<h4>Krok 3</h4>
+\[\cos\angle A=\frac{\frac56a}{a}=\frac56\]
+<div class="wynik"><p><b>Odpowiedź:</b> \(\dfrac56\).</p></div>
+
+=== 15
+<p>Ostrosłupy prawidłowe czworokątne, w których suma promienia okręgu opisanego na podstawie i krawędzi bocznej to \(d\). Znajdź krawędź podstawy dla największej objętości i tę objętość.</p>
+--- rozw
+<div class="rule"><p>\(V=\frac13a^2H\). Maksimum: zmiana znaku pochodnej z plusa na minus.</p></div>
+<h4>Krok 1. Zmienne</h4>
+<p>\(x\) – promień, \(a=x\sqrt2\), krawędź boczna \(d-x\), \(H^2=(d-x)^2-x^2=d^2-2dx\), \(x\in(0,\frac d2)\).</p>
+<h4>Krok 2</h4>
+\[V=\tfrac23x^2\sqrt{d^2-2dx}\]
+<p>\(V^2\) jest proporcjonalne do \(x^4d^2-2dx^5\), pochodna \(2dx^3(2d-5x)\).</p>
+<h4>Krok 3</h4>
+<p>Maksimum w \(x=\frac{2d}5\), \(H=\frac{d}{\sqrt5}\).</p>
+<div class="wynik"><p><b>Odpowiedź:</b> \(a=\dfrac{2\sqrt2}5d\), \(V=\dfrac{8\sqrt5}{375}d^3\).</p></div>
