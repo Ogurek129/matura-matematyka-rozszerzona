@@ -20,11 +20,10 @@ h2 { font-size: 1.15rem; margin: 2em 0 .7em; }
 
 /* tło */
 .tlo { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.tlo i { position: absolute; width: 46vmax; aspect-ratio: 1; border-radius: 50%; filter: blur(90px); opacity: .16; animation: dryf 26s ease-in-out infinite alternate; }
-.tlo i:nth-child(1) { background: var(--akcent); top: -18vmax; left: -10vmax; }
-.tlo i:nth-child(2) { background: var(--akcent2); top: 30%; right: -22vmax; animation-delay: -9s; }
-.tlo i:nth-child(3) { background: #19c3d6; bottom: -24vmax; left: 20%; animation-delay: -17s; }
-@keyframes dryf { to { transform: translate(8vmax, 5vmax) scale(1.18); } }
+.tlo i { position: absolute; width: 70vmax; aspect-ratio: 1; opacity: .16; }
+.tlo i:nth-child(1) { background: radial-gradient(closest-side, var(--akcent), transparent); top: -30vmax; left: -22vmax; }
+.tlo i:nth-child(2) { background: radial-gradient(closest-side, var(--akcent2), transparent); top: 18%; right: -34vmax; }
+.tlo i:nth-child(3) { background: radial-gradient(closest-side, #19c3d6, transparent); bottom: -36vmax; left: 8%; }
 
 /* panel boczny (komputer) */
 .panel { position: fixed; inset: 0 auto 0 0; width: 272px; display: flex; flex-direction: column; gap: 22px; padding: 22px 18px; background: var(--karta); backdrop-filter: blur(18px); border-right: 1px solid var(--linia); overflow-y: auto; z-index: 5; }

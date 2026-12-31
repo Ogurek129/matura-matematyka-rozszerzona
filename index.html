@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 <script>
   try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem("motyw")) || ""; } catch {}
-  window.MathJax = { svg: { fontCache: "global" } };
+  window.MathJax = { svg: { fontCache: "global" }, startup: { typeset: false } };
 </script>
 <script>window.DANE = {};</script>
 <script src="vendor/tex-svg.js" defer></script>

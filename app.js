@@ -96,6 +96,34 @@ function przyciski(k, artykul) {
   return el("div", { class: "przyciski" }, ...lista);
 }
 
+// Wzory składamy dopiero, gdy karta zbliża się do ekranu, a rozwiązanie po otwarciu:
+// składanie całego działu naraz zacina telefon.
+let skladanie = Promise.resolve();
+function sklad(e) {
+  skladanie = skladanie
+    .then(() => window.MathJax?.startup?.promise)
+    .then(() => (e.isConnected ? window.MathJax?.typesetPromise?.([e]) : null))
+    .catch(console.error);
+}
+const blisko = new IntersectionObserver((wpisy) => {
+  for (const w of wpisy) {
+    if (!w.isIntersecting) continue;
+    blisko.unobserve(w.target);
+    sklad(w.target);
+  }
+}, { rootMargin: "600px" });
+
+function rozwiazanie(html) {
+  const srodek = el("div", { class: "rozwiazanie" });
+  const calosc = el("details", {}, el("summary", {}, "Rozwiązanie krok po kroku"), srodek);
+  calosc.addEventListener("toggle", () => {
+    if (!calosc.open || srodek.firstChild) return;
+    srodek.innerHTML = html;
+    sklad(srodek);
+  });
+  return calosc;
+}
+
 async function karta(a, z) {
   const s = (await pobierzSzczegoly(a))[z.nr] || {};
   const k = klucz(a, z);
@@ -103,9 +131,7 @@ async function karta(a, z) {
   tresc.innerHTML = s.tresc || "<p><i>Treść zadania jest w arkuszu PDF (link niżej).</i></p>";
   let rozw;
   if (s.rozw) {
-    const srodek = el("div", { class: "rozwiazanie" });
-    srodek.innerHTML = s.rozw;
-    rozw = el("details", {}, el("summary", {}, "Rozwiązanie krok po kroku"), srodek);
+    rozw = rozwiazanie(s.rozw);
   } else {
     rozw = el("p", { class: "brak" }, "Rozwiązanie jeszcze nie jest dodane.");
   }
@@ -249,13 +275,11 @@ function stronaSprawdzianow() {
 function kartaLosowa(z) {
   const tresc = el("div", { class: "tresc" });
   tresc.innerHTML = z.tresc;
-  const srodek = el("div", { class: "rozwiazanie" });
-  srodek.innerHTML = z.rozw;
   return el("article", { class: "zadanie", style: `--h:${ODCIENIE[z.dzial]}` },
     el("header", {}, el("h3", {}, z.typ), el("span", { class: "tag" }, `${z.pkt} pkt`)),
     el("p", { class: "meta" }, z.dzial),
     tresc,
-    el("details", {}, el("summary", {}, "Rozwiązanie krok po kroku"), srodek),
+    rozwiazanie(z.rozw),
   );
 }
 
@@ -267,7 +291,7 @@ function stronaGeneratora() {
   const losuj = () => {
     zapisz("losujDzial", dzial.value);
     pole.replaceChildren(kartaLosowa(losujZadanie(dzial.value)));
-    window.MathJax?.typesetPromise?.([pole]);
+    sklad(pole);
   };
   dzial.addEventListener("change", losuj);
   pole.append(kartaLosowa(losujZadanie(dzial.value)));
@@ -414,14 +438,17 @@ async function rysuj(zPrzejsciem) {
     widok.replaceChildren(...dzieci);
     scrollTo({ top: 0, behavior: "instant" });
   };
-  if (zPrzejsciem && document.startViewTransition && !bezRuchu.matches && !document.hidden) {
+  // przejście fotografuje całą stronę: na telefonie pomijamy
+  if (zPrzejsciem && document.startViewTransition && !bezRuchu.matches && !document.hidden && matchMedia("(min-width: 900px)").matches) {
     await document.startViewTransition(podmien).updateCallbackDone;
   } else {
     podmien();
   }
   odswiezPostep();
-  await window.MathJax?.startup?.promise;
-  window.MathJax?.typesetPromise?.([widok]);
+  blisko.disconnect();
+  const karty = widok.querySelectorAll(".zadanie");
+  if (karty.length) for (const k of karty) blisko.observe(k);
+  else sklad(widok);
 }
 
 const odswiez = (zPrzejsciem = false) => rysuj(zPrzejsciem).catch((e) => { widok.textContent = `Błąd wczytywania: ${e.message}`; });
